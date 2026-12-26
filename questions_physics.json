@@ -1,0 +1,557 @@
+{
+ "physics": {
+  "title": "Physics — Viscosity, Surface Tension & Kinetic Theory of Gases",
+  "questions": [
+   {
+    "q": "The SI unit of coefficient of viscosity (eta) is:",
+    "options": [
+     "Pa s",
+     "m^2 s^-1",
+     "kg m s^-1",
+     "N m^-2"
+    ],
+    "answer": 0,
+    "explain": "eta = F/(A x velocity gradient), so its SI unit is N s m^-2 = Pa s."
+   },
+   {
+    "q": "The dimensional formula of coefficient of viscosity is:",
+    "options": [
+     "[L^2 T^-1]",
+     "[M L^-1 T^-1]",
+     "[M L T^-1]",
+     "[M L^-2 T^-2]"
+    ],
+    "answer": 1,
+    "explain": "eta = stress/(velocity gradient) gives [M L^-1 T^-1]."
+   },
+   {
+    "q": "Newton's law of viscous force is F = eta A (dv/dx). If the velocity gradient is doubled, keeping area and eta same, the viscous force:",
+    "options": [
+     "Remains same",
+     "Becomes half",
+     "Doubles",
+     "Becomes four times"
+    ],
+    "answer": 2,
+    "explain": "F is directly proportional to the velocity gradient dv/dx."
+   },
+   {
+    "q": "According to Stokes' law, the viscous drag on a sphere of radius r moving with velocity v in a fluid of viscosity eta is:",
+    "options": [
+     "F = 6 pi eta r^2 v",
+     "F = 6 pi eta r v^2",
+     "F = (6 pi eta v)/r",
+     "F = 6 pi eta r v"
+    ],
+    "answer": 3,
+    "explain": "Stokes' law: F = 6 pi eta r v, valid for small spheres at low speed."
+   },
+   {
+    "q": "A small sphere falls through a viscous liquid. Its terminal velocity is reached when:",
+    "options": [
+     "Weight = upthrust + viscous drag",
+     "Upthrust = viscous drag",
+     "Weight = upthrust only",
+     "Weight = viscous drag only"
+    ],
+    "answer": 0,
+    "explain": "At terminal velocity net force is zero: weight balances upthrust plus Stokes drag."
+   },
+   {
+    "q": "Terminal velocity of a sphere of radius r is proportional to:",
+    "options": [
+     "r",
+     "r^2",
+     "1/r",
+     "1/r^2"
+    ],
+    "answer": 1,
+    "explain": "v_t = 2 r^2 (rho - sigma) g / (9 eta), so v_t is proportional to r^2."
+   },
+   {
+    "q": "Two raindrops have radii in the ratio 1 : 2. The ratio of their terminal velocities in air is:",
+    "options": [
+     "1 : 2",
+     "1 : 8",
+     "1 : 4",
+     "2 : 1"
+    ],
+    "answer": 2,
+    "explain": "v_t is proportional to r^2, so the ratio is 1^2 : 2^2 = 1 : 4."
+   },
+   {
+    "q": "In Poiseuille's equation, the volume of liquid flowing per second through a capillary tube is proportional to:",
+    "options": [
+     "r^2",
+     "r^3",
+     "r",
+     "r^4"
+    ],
+    "answer": 3,
+    "explain": "Q = pi P r^4 / (8 eta l); flow depends on the fourth power of radius."
+   },
+   {
+    "q": "The radius of a capillary tube is halved, keeping pressure difference, length and viscosity same. The rate of flow becomes:",
+    "options": [
+     "1/16 of original",
+     "1/2 of original",
+     "1/4 of original",
+     "1/8 of original"
+    ],
+    "answer": 0,
+    "explain": "Q is proportional to r^4, so (1/2)^4 = 1/16."
+   },
+   {
+    "q": "For a capillary tube, if its radius is doubled and length is also doubled, the rate of flow (same pressure difference) becomes:",
+    "options": [
+     "4 times",
+     "8 times",
+     "16 times",
+     "2 times"
+    ],
+    "answer": 1,
+    "explain": "Q is proportional to r^4/l: 2^4/2 = 8 times."
+   },
+   {
+    "q": "Reynolds number Re = rho v D / eta is a:",
+    "options": [
+     "Measure of surface tension",
+     "Quantity with unit Pa s",
+     "Dimensionless number",
+     "Quantity with dimension [L T^-1]"
+    ],
+    "answer": 2,
+    "explain": "Reynolds number is a pure ratio of inertial to viscous forces, so it has no unit."
+   },
+   {
+    "q": "For flow through a pipe, the flow generally becomes turbulent when Reynolds number exceeds about:",
+    "options": [
+     "100",
+     "500",
+     "1000",
+     "2000"
+    ],
+    "answer": 3,
+    "explain": "Below ~2000 flow is streamline; above it, turbulence sets in (roughly 2000-3000 is transitional)."
+   },
+   {
+    "q": "With increase in temperature, the viscosity of a liquid and of a gas respectively:",
+    "options": [
+     "Liquid decreases, gas increases",
+     "Both decrease",
+     "Both increase",
+     "Liquid increases, gas decreases"
+    ],
+    "answer": 0,
+    "explain": "Heating weakens intermolecular attraction in liquids, but increases molecular momentum transfer in gases."
+   },
+   {
+    "q": "Critical velocity for streamline flow is v_c = K eta/(rho r). If eta is doubled, critical velocity:",
+    "options": [
+     "Becomes four times",
+     "Doubles",
+     "Halves",
+     "Remains same"
+    ],
+    "answer": 1,
+    "explain": "v_c is directly proportional to eta."
+   },
+   {
+    "q": "A steel ball of radius 1 mm moves at 0.01 m/s in oil of viscosity 0.1 Pa s. Stokes drag on it is about:",
+    "options": [
+     "6.3 x 10^-5 N",
+     "1.9 x 10^-6 N",
+     "1.9 x 10^-5 N",
+     "1.9 x 10^-4 N"
+    ],
+    "answer": 2,
+    "explain": "F = 6 pi eta r v = 6 x 3.14 x 0.1 x 10^-3 x 0.01 = 1.9 x 10^-5 N."
+   },
+   {
+    "q": "Kinematic viscosity is defined as eta/rho. Its SI unit is:",
+    "options": [
+     "kg m^-3",
+     "Pa s",
+     "m s^-1",
+     "m^2 s^-1"
+    ],
+    "answer": 3,
+    "explain": "eta/rho has unit (kg m^-1 s^-1)/(kg m^-3) = m^2 s^-1."
+   },
+   {
+    "q": "The SI unit of surface tension is:",
+    "options": [
+     "N/m",
+     "J/m",
+     "Pa",
+     "N m"
+    ],
+    "answer": 0,
+    "explain": "Surface tension = force/length, so unit is N/m (equivalently J/m^2)."
+   },
+   {
+    "q": "The dimensional formula of surface tension is:",
+    "options": [
+     "[M L T^-2]",
+     "[M T^-2]",
+     "[M L^2 T^-2]",
+     "[M L^-1 T^-2]"
+    ],
+    "answer": 1,
+    "explain": "Surface tension = F/l = [M L T^-2]/[L] = [M T^-2]."
+   },
+   {
+    "q": "Surface tension can also be defined as:",
+    "options": [
+     "Force per unit area",
+     "Energy per unit volume",
+     "Surface energy per unit area",
+     "Momentum per unit area"
+    ],
+    "answer": 2,
+    "explain": "Work done in increasing surface area = sigma x increase in area."
+   },
+   {
+    "q": "Excess pressure inside a liquid drop of radius R and surface tension sigma is:",
+    "options": [
+     "4 sigma/R",
+     "sigma/(2R)",
+     "sigma/R",
+     "2 sigma/R"
+    ],
+    "answer": 3,
+    "explain": "A drop has one free surface, so excess pressure = 2 sigma/R."
+   },
+   {
+    "q": "Excess pressure inside a soap bubble of radius R is:",
+    "options": [
+     "4 sigma/R",
+     "8 sigma/R",
+     "2 sigma/R",
+     "sigma/R"
+    ],
+    "answer": 0,
+    "explain": "A soap bubble has two surfaces (inner and outer), so excess pressure = 4 sigma/R."
+   },
+   {
+    "q": "A water drop of radius 1 mm has surface tension 0.072 N/m. Excess pressure inside it is:",
+    "options": [
+     "288 Pa",
+     "144 Pa",
+     "72 Pa",
+     "36 Pa"
+    ],
+    "answer": 1,
+    "explain": "Delta P = 2 sigma/R = 2 x 0.072/0.001 = 144 Pa."
+   },
+   {
+    "q": "A soap bubble of radius 2 cm has surface tension 0.03 N/m. Excess pressure inside it is:",
+    "options": [
+     "12 Pa",
+     "3 Pa",
+     "6 Pa",
+     "1.5 Pa"
+    ],
+    "answer": 2,
+    "explain": "Delta P = 4 sigma/R = 4 x 0.03/0.02 = 6 Pa."
+   },
+   {
+    "q": "Two soap bubbles have radii in ratio 1 : 2. The ratio of excess pressures inside them is:",
+    "options": [
+     "1 : 4",
+     "4 : 1",
+     "1 : 2",
+     "2 : 1"
+    ],
+    "answer": 3,
+    "explain": "Excess pressure is inversely proportional to R, so ratio is 2 : 1."
+   },
+   {
+    "q": "Height of capillary rise is given by h = 2 sigma cos(theta)/(r rho g), where theta is:",
+    "options": [
+     "Angle of contact",
+     "Angle of repose",
+     "Angle of incidence",
+     "Angle of the tube with vertical"
+    ],
+    "answer": 0,
+    "explain": "theta is the angle of contact between liquid and tube wall."
+   },
+   {
+    "q": "If the radius of a capillary tube is halved, the height of capillary rise:",
+    "options": [
+     "Remains same",
+     "Doubles",
+     "Becomes four times",
+     "Halves"
+    ],
+    "answer": 1,
+    "explain": "h is inversely proportional to tube radius r."
+   },
+   {
+    "q": "A capillary tube of insufficient length (shorter than h) is dipped in water. The water will:",
+    "options": [
+     "Overflow like a fountain",
+     "Not rise at all",
+     "Rise to the top and stay, meniscus becoming flatter",
+     "Rise and fall back"
+    ],
+    "answer": 2,
+    "explain": "Water rises to the top of the tube and the radius of curvature of the meniscus increases; it does not overflow."
+   },
+   {
+    "q": "Angle of contact for water with clean glass is:",
+    "options": [
+     "Obtuse (more than 90 degrees)",
+     "Exactly 90 degrees",
+     "180 degrees",
+     "Acute (less than 90 degrees)"
+    ],
+    "answer": 3,
+    "explain": "Water wets glass, so contact angle is acute (nearly 0 degrees for pure water)."
+   },
+   {
+    "q": "Angle of contact for mercury with glass is about:",
+    "options": [
+     "135 degrees",
+     "0 degrees",
+     "45 degrees",
+     "90 degrees"
+    ],
+    "answer": 0,
+    "explain": "Mercury does not wet glass; contact angle is obtuse, about 135-140 degrees."
+   },
+   {
+    "q": "The meniscus of mercury in a glass tube is:",
+    "options": [
+     "Concave",
+     "Convex",
+     "Flat",
+     "Cylindrical"
+    ],
+    "answer": 1,
+    "explain": "Mercury does not wet glass, so its surface curves upward at centre: convex meniscus."
+   },
+   {
+    "q": "With increase in temperature, surface tension of a liquid:",
+    "options": [
+     "First increases then decreases",
+     "Increases",
+     "Decreases and becomes zero at critical temperature",
+     "Remains constant"
+    ],
+    "answer": 2,
+    "explain": "Intermolecular attraction weakens on heating; sigma falls to zero at the critical temperature."
+   },
+   {
+    "q": "Adding detergent to water:",
+    "options": [
+     "Has no effect",
+     "Makes it zero immediately",
+     "Increases surface tension",
+     "Decreases surface tension"
+    ],
+    "answer": 3,
+    "explain": "Detergent molecules collect at the surface and lower sigma, helping water wet surfaces."
+   },
+   {
+    "q": "Work done in blowing a soap bubble from radius r to radius 2r (surface tension sigma) is:",
+    "options": [
+     "24 pi sigma r^2",
+     "4 pi sigma r^2",
+     "8 pi sigma r^2",
+     "12 pi sigma r^2"
+    ],
+    "answer": 0,
+    "explain": "Both surfaces count: W = sigma x 2 x 4 pi[(2r)^2 - r^2] = 24 pi sigma r^2."
+   },
+   {
+    "q": "Pressure of an ideal gas according to kinetic theory is P = (1/3) rho <v^2>, where <v^2> is:",
+    "options": [
+     "Square of mean speed",
+     "Mean square speed of molecules",
+     "Square of most probable speed",
+     "Speed of sound squared"
+    ],
+    "answer": 1,
+    "explain": "Kinetic theory gives P = (1/3) rho times mean square speed of molecules."
+   },
+   {
+    "q": "The rms speed of gas molecules is given by:",
+    "options": [
+     "sqrt(2RT/M)",
+     "sqrt(8RT/(pi M))",
+     "sqrt(3RT/M)",
+     "sqrt(RT/M)"
+    ],
+    "answer": 2,
+    "explain": "c_rms = sqrt(3RT/M) = sqrt(3kT/m)."
+   },
+   {
+    "q": "Rms speed of oxygen molecules at 300 K (M = 32 g/mol, R = 8.31 J/mol K) is about:",
+    "options": [
+     "680 m/s",
+     "968 m/s",
+     "279 m/s",
+     "483 m/s"
+    ],
+    "answer": 3,
+    "explain": "c_rms = sqrt(3 x 8.31 x 300/0.032) = about 483 m/s."
+   },
+   {
+    "q": "The correct order of most probable speed (v_mp), mean speed (v_mean) and rms speed (v_rms) is:",
+    "options": [
+     "v_mp < v_mean < v_rms",
+     "v_mean < v_mp < v_rms",
+     "All three are equal",
+     "v_rms < v_mean < v_mp"
+    ],
+    "answer": 0,
+    "explain": "v_mp = sqrt(2RT/M), v_mean = sqrt(8RT/pi M), v_rms = sqrt(3RT/M); so v_mp < v_mean < v_rms."
+   },
+   {
+    "q": "Ratio v_rms : v_mp for an ideal gas is:",
+    "options": [
+     "sqrt(2) : 1",
+     "sqrt(3/2) : 1",
+     "1 : sqrt(3/2)",
+     "3 : 2"
+    ],
+    "answer": 1,
+    "explain": "v_rms/v_mp = sqrt(3RT/M)/sqrt(2RT/M) = sqrt(3/2)."
+   },
+   {
+    "q": "If absolute temperature of a gas is doubled, rms speed of its molecules becomes:",
+    "options": [
+     "Double",
+     "Half",
+     "sqrt(2) times",
+     "4 times"
+    ],
+    "answer": 2,
+    "explain": "c_rms is proportional to sqrt(T), so it increases by sqrt(2)."
+   },
+   {
+    "q": "At the same temperature, ratio of rms speeds of hydrogen (M=2) and oxygen (M=32) is:",
+    "options": [
+     "16 : 1",
+     "1 : 16",
+     "1 : 4",
+     "4 : 1"
+    ],
+    "answer": 3,
+    "explain": "c_rms is proportional to 1/sqrt(M); ratio = sqrt(32/2) = 4."
+   },
+   {
+    "q": "Degrees of freedom of a diatomic gas at room temperature (ignoring vibration) is:",
+    "options": [
+     "5",
+     "6",
+     "7",
+     "3"
+    ],
+    "answer": 0,
+    "explain": "3 translational + 2 rotational = 5 degrees of freedom."
+   },
+   {
+    "q": "For a diatomic gas, gamma = Cp/Cv is:",
+    "options": [
+     "5/3",
+     "7/5",
+     "4/3",
+     "9/7"
+    ],
+    "answer": 1,
+    "explain": "gamma = 1 + 2/f = 1 + 2/5 = 7/5 = 1.4."
+   },
+   {
+    "q": "For a monatomic gas, gamma = Cp/Cv is:",
+    "options": [
+     "7/5",
+     "4/3",
+     "5/3",
+     "1"
+    ],
+    "answer": 2,
+    "explain": "f = 3, so gamma = 1 + 2/3 = 5/3 = 1.67."
+   },
+   {
+    "q": "According to law of equipartition of energy, average energy per degree of freedom per mole is:",
+    "options": [
+     "RT",
+     "(3/2) RT",
+     "(1/2) kT",
+     "(1/2) RT"
+    ],
+    "answer": 3,
+    "explain": "Per mole it is (1/2) RT; per molecule it is (1/2) kT."
+   },
+   {
+    "q": "Internal energy of 1 mole of a monatomic ideal gas at temperature T is:",
+    "options": [
+     "(3/2) RT",
+     "(5/2) RT",
+     "3 RT",
+     "(1/2) RT"
+    ],
+    "answer": 0,
+    "explain": "U = (f/2) RT = (3/2) RT for f = 3."
+   },
+   {
+    "q": "Mean free path of gas molecules is inversely proportional to:",
+    "options": [
+     "Temperature only",
+     "Number density of molecules",
+     "Molecular speed",
+     "Volume of container"
+    ],
+    "answer": 1,
+    "explain": "lambda = 1/(sqrt(2) pi d^2 n); more molecules per unit volume means shorter free path."
+   },
+   {
+    "q": "At constant temperature, if pressure of a gas is doubled, mean free path:",
+    "options": [
+     "Becomes four times",
+     "Doubles",
+     "Halves",
+     "Remains same"
+    ],
+    "answer": 2,
+    "explain": "Doubling pressure doubles number density n, so lambda = 1/(sqrt(2) pi d^2 n) halves."
+   },
+   {
+    "q": "Average kinetic energy per molecule of an ideal gas depends only on:",
+    "options": [
+     "Volume of gas",
+     "Mass of molecule",
+     "Pressure of gas",
+     "Absolute temperature"
+    ],
+    "answer": 3,
+    "explain": "Average KE = (3/2) kT, independent of molecular mass."
+   },
+   {
+    "q": "Hydrogen and oxygen are at the same temperature. Their molecules have:",
+    "options": [
+     "Same average kinetic energy",
+     "Same momentum",
+     "Same mean free path",
+     "Same rms speed"
+    ],
+    "answer": 0,
+    "explain": "Average KE = (3/2) kT is same at same T, though lighter H2 moves faster."
+   },
+   {
+    "q": "Rms speed of a gas at 27 degrees C becomes double at temperature:",
+    "options": [
+     "108 degrees C",
+     "927 degrees C",
+     "1200 degrees C",
+     "54 degrees C"
+    ],
+    "answer": 1,
+    "explain": "c_rms proportional to sqrt(T): T must become 4 x 300 = 1200 K = 927 degrees C."
+   }
+  ]
+ }
+}

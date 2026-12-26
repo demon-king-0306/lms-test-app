@@ -5,7 +5,7 @@ Pure Python standard library only: no pip installs needed.
 Run:  python3 app.py            (then open http://localhost:8000)
 Port: set PORT environment variable on hosting platforms.
 """
-import hashlib, hmac, json, os, random, secrets, sqlite3, time
+import glob, hashlib, hmac, json, os, random, secrets, sqlite3, time
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from http.cookies import SimpleCookie
 from urllib.parse import urlparse, parse_qs
@@ -26,20 +26,20 @@ DEFAULT_USERS = [
 # ---------- question bank ----------
 def load_chapters():
     chapters = {}
-    for fname in ("questions_bio.json", "questions_chem.json", "questions_extra.json"):
-        path = os.path.join(BASE, fname)
-        if os.path.exists(path):
-            with open(path, encoding="utf-8") as f:
-                data = json.load(f)
-            for key, ch in data.items():
-                if key in chapters:  # allow adding more questions later
-                    chapters[key]["questions"].extend(ch["questions"])
-                else:
-                    chapters[key] = ch
+    # Loads every questions_*.json file (bio, chem, physics, extra, ...),
+    # so a new subject is added by just dropping in a new file.
+    for path in sorted(glob.glob(os.path.join(BASE, "questions_*.json"))):
+        with open(path, encoding="utf-8") as f:
+            data = json.load(f)
+        for key, ch in data.items():
+            if key in chapters:  # allow adding more questions later
+                chapters[key]["questions"].extend(ch["questions"])
+            else:
+                chapters[key] = ch
     return chapters
 
 CHAPTERS = load_chapters()
-CHAPTER_ORDER = [k for k in ("movement", "plant", "bonding", "isomerism") if k in CHAPTERS]
+CHAPTER_ORDER = [k for k in ("movement", "plant", "bonding", "isomerism", "physics") if k in CHAPTERS]
 CHAPTER_ORDER += [k for k in CHAPTERS if k not in CHAPTER_ORDER]
 
 # ---------- database ----------
