@@ -39,7 +39,8 @@ def load_chapters():
     return chapters
 
 CHAPTERS = load_chapters()
-SUBJECT_ORDER = ["Physics", "Chemistry", "Biology", "Psychology", "Sociology",
+SUBJECT_ORDER = ["Physics", "Chemistry", "Biology", "Biotechnology",
+                 "Psychology", "Sociology",
                  "Physical Education", "Political Science", "Robotics"]
 CHAPTER_ORDER = [k for k in (
     # Physics (NCERT Class XI order; school combo chapter last)
@@ -54,6 +55,9 @@ CHAPTER_ORDER = [k for k in (
     "bio_structural_animals","bio_cell","bio_biomolecules","bio_cell_cycle",
     "bio_photosynthesis","bio_respiration_plants","bio_plant_growth","bio_breathing",
     "bio_circulation","bio_excretory","movement","bio_neural","bio_chemical_coord",
+    # Biotechnology (Hanshika's subject; Assessment II chapters first)
+    "biotech_gene_mapping","biotech_cancer_genetics","biotech_cell_culture",
+    "biotech_intro","biotech_rdna","biotech_microbial",
     # Phase-2 subjects (added when their question files land)
     "psy_methods","psy_development","psy_learning","psy_memory","psy_thinking","psy_emotions",
     "soc_concepts","soc_structure","soc_culture","soc_institutions",
@@ -420,7 +424,7 @@ async function login(){try{me=await api('/api/login',{method:'POST',body:JSON.st
 async function logout(){await api('/api/logout',{method:'POST',body:'{}'});me=null;showLogin();}
 
 let subjectsData=[], myAttempts=[];
-const subjectIcon={'Physics':'⚛️','Chemistry':'🧪','Biology':'🧬','Psychology':'🧠','Sociology':'👥','Physical Education':'🏃‍♀️','Political Science':'🏛️','Robotics':'🤖'};
+const subjectIcon={'Physics':'⚛️','Chemistry':'🧪','Biology':'🧬','Biotechnology':'🔬','Psychology':'🧠','Sociology':'👥','Physical Education':'🏃‍♀️','Political Science':'🏛️','Robotics':'🤖'};
 async function home(){
  const [{subjects},{attempts}]=await Promise.all([api('/api/chapters'),api('/api/my-attempts')]);
  subjectsData=subjects; myAttempts=attempts;
