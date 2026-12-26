@@ -39,8 +39,31 @@ def load_chapters():
     return chapters
 
 CHAPTERS = load_chapters()
-CHAPTER_ORDER = [k for k in ("movement", "plant", "bonding", "isomerism", "physics") if k in CHAPTERS]
+SUBJECT_ORDER = ["Physics", "Chemistry", "Biology", "Psychology", "Sociology",
+                 "Physical Education", "Political Science", "Robotics"]
+CHAPTER_ORDER = [k for k in (
+    # Physics (NCERT Class XI order; school combo chapter last)
+    "phy_units","phy_motion_straight","phy_motion_plane","phy_laws","phy_work",
+    "phy_rotation","phy_gravitation","phy_solids","phy_fluids","phy_thermal",
+    "phy_thermo","phy_ktg","phy_oscillations","phy_waves","physics",
+    # Chemistry
+    "chem_basic","chem_atom","chem_periodicity","bonding","chem_thermo",
+    "chem_equilibrium","chem_redox","chem_organic","isomerism","chem_hydrocarbons",
+    # Biology
+    "bio_living","plant","bio_animal_kingdom","bio_morphology","bio_anatomy_plants",
+    "bio_structural_animals","bio_cell","bio_biomolecules","bio_cell_cycle",
+    "bio_photosynthesis","bio_respiration_plants","bio_plant_growth","bio_breathing",
+    "bio_circulation","bio_excretory","movement","bio_neural","bio_chemical_coord",
+    # Phase-2 subjects (added when their question files land)
+    "psy_methods","psy_development","psy_learning","psy_memory","psy_thinking","psy_emotions",
+    "soc_concepts","soc_structure","soc_culture","soc_institutions",
+    "pe_nutrition","pe_bodytypes","pe_fitness","pe_yoga",
+    "polsci_constitution","polsci_freedom","polsci_justice","polsci_ussr",
+    "robotics_sbc","robotics_programming","robotics_motors","robotics_batteries",
+) if k in CHAPTERS]
 CHAPTER_ORDER += [k for k in CHAPTERS if k not in CHAPTER_ORDER]
+def subject_of(key):
+    return CHAPTERS.get(key, {}).get("subject", "General")
 
 # ---------- database ----------
 def db():
@@ -131,11 +154,16 @@ class Handler(BaseHTTPRequestHandler):
         if u.path == "/api/chapters":
             user = self.current_user()
             if not user: return self.send_json({"error": "not logged in"}, 401)
-            return self.send_json({"chapters": [
-                {"key": k, "title": CHAPTERS[k]["title"],
-                 "pool": len(CHAPTERS[k]["questions"]),
-                 "per_test": min(QUESTIONS_PER_TEST, len(CHAPTERS[k]["questions"])),
-                 "minutes": TEST_MINUTES} for k in CHAPTER_ORDER]})
+            subjects = []
+            for subj in SUBJECT_ORDER + sorted({subject_of(k) for k in CHAPTER_ORDER} - set(SUBJECT_ORDER)):
+                chs = [{"key": k, "title": CHAPTERS[k]["title"], "subject": subj,
+                        "pool": len(CHAPTERS[k]["questions"]),
+                        "per_test": min(QUESTIONS_PER_TEST, len(CHAPTERS[k]["questions"])),
+                        "minutes": TEST_MINUTES}
+                       for k in CHAPTER_ORDER if subject_of(k) == subj]
+                if chs:
+                    subjects.append({"subject": subj, "chapters": chs})
+            return self.send_json({"subjects": subjects})
         if u.path == "/api/my-attempts":
             user = self.current_user()
             if not user: return self.send_json({"error": "not logged in"}, 401)
@@ -162,10 +190,47 @@ class Handler(BaseHTTPRequestHandler):
             if not r: return self.send_json({"error": "not found"}, 404)
             out = self.attempt_row(r); out["details"] = json.loads(r["details"])
             return self.send_json(out)
+        if u.path in ("/api/teacher/export.csv", "/api/teacher/export.json"):
+            user = self.current_user()
+            if not user or user["role"] != "teacher":
+                return self.send_json({"error": "teacher only"}, 403)
+            conn = db()
+            rows = conn.execute(
+                "SELECT a.*, u.display, u.username FROM attempts a "
+                "JOIN users u ON u.id=a.user_id ORDER BY a.created").fetchall()
+            conn.close()
+            if u.path.endswith(".json"):
+                data = []
+                for r in rows:
+                    out = self.attempt_row(r); out["details"] = json.loads(r["details"])
+                    data.append(out)
+                body = json.dumps({"exported_at": int(time.time()), "attempts": data},
+                                  indent=1).encode()
+                ctype, fname = "application/json", "attempts-backup.json"
+            else:
+                import csv, io, datetime
+                buf = io.StringIO(); w = csv.writer(buf)
+                w.writerow(["date_ist","student","subject","chapter","score","total",
+                            "percent","time_taken_sec","tab_switches","end_reason"])
+                for r in rows:
+                    a = self.attempt_row(r)
+                    dt = datetime.datetime.fromtimestamp(
+                        r["created"], datetime.timezone(datetime.timedelta(hours=5, minutes=30)))
+                    w.writerow([dt.strftime("%Y-%m-%d %H:%M"), a["student"], a["subject"],
+                                a["chapter_title"], a["score"], a["total"],
+                                round(a["score"]*100/a["total"]) if a["total"] else 0,
+                                a["time_taken"], a["tab_switches"], a["end_reason"]])
+                body = buf.getvalue().encode(); ctype, fname = "text/csv", "attempts-history.csv"
+            self.send_response(200)
+            self.send_header("Content-Type", ctype)
+            self.send_header("Content-Disposition", f'attachment; filename="{fname}"')
+            self.send_header("Content-Length", str(len(body)))
+            self.end_headers(); self.wfile.write(body); return
         return self.send_json({"error": "not found"}, 404)
 
     def attempt_row(self, r):
         return {"id": r["id"], "chapter": r["chapter"],
+                "subject": subject_of(r["chapter"]),
                 "chapter_title": CHAPTERS.get(r["chapter"], {}).get("title", r["chapter"]),
                 "score": r["score"], "total": r["total"],
                 "time_taken": r["time_taken"], "tab_switches": r["tab_switches"],
@@ -220,7 +285,8 @@ class Handler(BaseHTTPRequestHandler):
             for q in picked:
                 order = list(range(len(q["options"]))); random.shuffle(order)
                 payload.append({"q": q["q"], "options": [q["options"][i] for i in order],
-                                "answer": order.index(q["answer"]), "explain": q.get("explain", "")})
+                                "answer": order.index(q["answer"]), "explain": q.get("explain", ""),
+                                "ncert": q.get("ncert", "")})
                 public.append({"q": q["q"], "options": payload[-1]["options"]})
             token = secrets.token_urlsafe(24)
             conn = db()
@@ -228,6 +294,7 @@ class Handler(BaseHTTPRequestHandler):
                          (token, user["id"], chapter, json.dumps(payload), int(time.time())))
             conn.commit(); conn.close()
             return self.send_json({"test_token": token, "chapter": chapter,
+                "subject": subject_of(chapter),
                 "chapter_title": CHAPTERS[chapter]["title"], "minutes": TEST_MINUTES,
                 "questions": public})
 
@@ -246,7 +313,7 @@ class Handler(BaseHTTPRequestHandler):
                 score += 1 if correct else 0
                 details.append({"q": q["q"], "options": q["options"], "given": given,
                                 "answer": q["answer"], "correct": correct,
-                                "explain": q["explain"]})
+                                "explain": q["explain"], "ncert": q.get("ncert", "")})
             now = int(time.time())
             time_taken = min(now - t["started"], TEST_MINUTES * 60 + 120)
             end_reason = data.get("end_reason") if data.get("end_reason") in (
@@ -260,6 +327,7 @@ class Handler(BaseHTTPRequestHandler):
             conn.commit(); attempt_id = cur.lastrowid; conn.close()
             return self.send_json({"attempt_id": attempt_id, "score": score,
                 "total": len(payload), "time_taken": time_taken,
+                "subject": subject_of(t["chapter"]),
                 "chapter_title": CHAPTERS[t["chapter"]]["title"], "details": details})
 
         if u.path == "/api/teacher/change-student-password":
@@ -351,24 +419,85 @@ async function login(){try{me=await api('/api/login',{method:'POST',body:JSON.st
  home();}catch(e){showLogin(e.message)}}
 async function logout(){await api('/api/logout',{method:'POST',body:'{}'});me=null;showLogin();}
 
+let subjectsData=[], myAttempts=[];
+const subjectIcon={'Physics':'⚛️','Chemistry':'🧪','Biology':'🧬','Psychology':'🧠','Sociology':'👥','Physical Education':'🏃‍♀️','Political Science':'🏛️','Robotics':'🤖'};
 async function home(){
- const [{chapters},{attempts}]=await Promise.all([api('/api/chapters'),api('/api/my-attempts')]);
- const best={}; attempts.forEach(a=>{if(!best[a.chapter]||a.score/a.total>best[a.chapter].score/best[a.chapter].total)best[a.chapter]=a});
+ const [{subjects},{attempts}]=await Promise.all([api('/api/chapters'),api('/api/my-attempts')]);
+ subjectsData=subjects; myAttempts=attempts;
  app.innerHTML=`<div class="topbar"><span>🌸 Hi, ${esc(me.display.split(' ')[0])}!</span>
  <button class="secondary" style="width:auto;padding:8px 14px" onclick="logout()">Logout</button></div>
- <div class="card"><h2>Pick a chapter 📚</h2><p class="sub">20 random questions • 20 minutes • new questions every time!</p>
- ${chapters.map(c=>`<button class="chapter" onclick="startTest('${c.key}')"><b>${esc(c.title)}</b>
- <span>${c.pool} questions in pool${best[c.key]?` • Best: ${best[c.key].score}/${best[c.key].total}`:''}</span></button>`).join('')}
+ <div class="card"><h2>Pick a subject 📚</h2><p class="sub">Class XI • NEET-level practice • 20 random questions per test • 20 minutes</p>
+ ${subjects.map((s,i)=>`<button class="chapter" onclick="subjectView(${i})"><b>${subjectIcon[s.subject]||'📖'} ${esc(s.subject)}</b>
+ <span>${s.chapters.length} chapter${s.chapters.length>1?'s':''} • ${s.chapters.reduce((n,c)=>n+c.pool,0)} questions</span></button>`).join('')}
  <p class="small">⚠️ Rules: copy-paste is off during the test. If you leave the tab 3 times, the test closes and submits automatically.</p></div>
  ${me.role==='teacher'?`<div class="card"><h2>👩‍🏫 Teacher view</h2>
  <button onclick="teacherView()">See all student attempts</button>
  <input id="newStudentPw" placeholder="New password for Hanshika">
  <button class="secondary" onclick="changeStudentPw()">Change Hanshika's password</button></div>`:''}
- <div class="card"><h2>My progress 📈</h2>${attempts.length?`<table>
- <tr><th>Chapter</th><th>Score</th><th>When</th></tr>
- ${attempts.slice(0,15).map(a=>`<tr><td>${esc(a.chapter_title)}</td>
+ <div class="card"><h2>My progress 📈</h2>
+ <button onclick="myReport()">History & progress report 📊</button>${attempts.length?`<table>
+ <tr><th>Subject — Chapter</th><th>Score</th><th>When</th></tr>
+ ${attempts.slice(0,15).map(a=>`<tr><td>${esc(a.subject)} — ${esc(a.chapter_title)}</td>
  <td><span class="badge">${a.score}/${a.total}</span></td><td>${fmtDate(a.created)}</td></tr>`).join('')}
  </table>`:'<p class="sub">No tests yet — your first attempt will appear here!</p>'}</div>`;}
+
+function subjectView(i){
+ const s=subjectsData[i];
+ const best={}; myAttempts.forEach(a=>{if(!best[a.chapter]||a.score/a.total>best[a.chapter].score/best[a.chapter].total)best[a.chapter]=a});
+ app.innerHTML=`<div class="topbar"><span>${subjectIcon[s.subject]||'📖'} ${esc(s.subject)}</span>
+ <button class="secondary" style="width:auto;padding:8px 14px" onclick="home()">← Subjects</button></div>
+ <div class="card"><h2>Pick a chapter</h2><p class="sub">20 random questions • 20 minutes • new questions every time!</p>
+ ${s.chapters.map(c=>`<button class="chapter" onclick="startTest('${c.key}')"><b>${esc(c.title)}</b>
+ <span>${c.pool} questions in pool${best[c.key]?` • Best: ${best[c.key].score}/${best[c.key].total}`:''}</span></button>`).join('')}
+ <p class="small">⚠️ Copy-paste is off during the test. Leave the tab 3 times and the test closes and submits automatically.</p></div>`;}
+
+
+function pct(a){return a.total?Math.round(a.score*100/a.total):0}
+function statsOf(list){ // list newest-first
+ const ps=list.map(pct);
+ return {n:list.length,best:Math.max(...ps),latest:ps[0],
+         avg:Math.round(ps.reduce((x,y)=>x+y,0)/ps.length)};}
+function reportHTML(attempts){
+ if(!attempts.length)return '<p class="sub">No attempts yet.</p>';
+ const bySubj={},byChap={},byDate={};
+ attempts.forEach(a=>{
+  (bySubj[a.subject]=bySubj[a.subject]||[]).push(a);
+  const ck=a.subject+' — '+a.chapter_title;(byChap[ck]=byChap[ck]||[]).push(a);
+  const d=new Date(a.created*1000).toLocaleDateString('en-IN',{weekday:'short',day:'numeric',month:'short',year:'numeric'});
+  (byDate[d]=byDate[d]||[]).push(a);});
+ const overall=statsOf(attempts);
+ const chrono=[...attempts].reverse();
+ const bars=chrono.map(a=>`<div title="${esc(a.subject)} — ${esc(a.chapter_title)}: ${pct(a)}% (${fmtDate(a.created)})"
+   style="flex:1;min-width:8px;display:flex;flex-direction:column;justify-content:flex-end;height:110px">
+   <div style="background:linear-gradient(180deg,#ec4899,#a855f7);border-radius:4px 4px 0 0;height:${Math.max(pct(a),3)}%"></div>
+   <div class="small" style="text-align:center;font-size:10px">${pct(a)}</div></div>`).join('');
+ const statRows=obj=>Object.entries(obj).map(([k,list])=>{const st=statsOf(list);
+   const first=pct(list[list.length-1]);
+   const trend=list.length>1?(st.latest>first?'📈 +'+(st.latest-first)+'%':st.latest<first?'📉 '+(st.latest-first)+'%':'➡️ 0%'):'—';
+   return `<tr><td>${esc(k)}</td><td>${st.n}</td><td>${st.best}%</td><td>${st.latest}%</td><td>${st.avg}%</td><td>${trend}</td></tr>`}).join('');
+ return `<div class="card"><h2>Overall summary 🌟</h2>
+ <p class="sub">${overall.n} attempt${overall.n>1?'s':''} • Best ${overall.best}% • Latest ${overall.latest}% • Average ${overall.avg}%</p>
+ <h3>Improvement trend (each bar = one test, oldest → latest)</h3>
+ <div style="display:flex;gap:3px;align-items:flex-end">${bars}</div></div>
+ <div class="card"><h2>Subject-wise progress</h2><table>
+ <tr><th>Subject</th><th>Attempts</th><th>Best</th><th>Latest</th><th>Average</th><th>Trend</th></tr>
+ ${statRows(bySubj)}</table></div>
+ <div class="card"><h2>Chapter-wise progress</h2><table>
+ <tr><th>Subject — Chapter</th><th>Attempts</th><th>Best</th><th>Latest</th><th>Average</th><th>Trend</th></tr>
+ ${statRows(byChap)}</table></div>
+ <div class="card"><h2>History (date-wise) 🗓️</h2>
+ ${Object.entries(byDate).map(([d,list])=>`<h3>${esc(d)}</h3><table>
+ <tr><th>Time</th><th>Subject — Chapter</th><th>Score</th><th>Time taken</th><th>Tab leaves</th></tr>
+ ${list.map(a=>`<tr><td>${new Date(a.created*1000).toLocaleTimeString('en-IN',{hour:'numeric',minute:'2-digit'})}</td>
+ <td>${esc(a.subject)} — ${esc(a.chapter_title)}</td>
+ <td><span class="badge">${a.score}/${a.total} (${pct(a)}%)</span></td>
+ <td>${fmtTime(a.time_taken)}</td><td>${a.tab_switches}${a.end_reason==='tab_switches'?' (closed)':a.end_reason==='time_up'?' (time up)':''}</td></tr>`).join('')}
+ </table>`).join('')}</div>`;}
+async function myReport(){
+ const {attempts}=await api('/api/my-attempts'); myAttempts=attempts;
+ app.innerHTML=`<div class="topbar"><span>📈 My History & Progress</span>
+ <button class="secondary" style="width:auto;padding:8px 14px" onclick="home()">← Back</button></div>`
+ +reportHTML(attempts);}
 
 async function startTest(chapter){
  test=await api('/api/start',{method:'POST',body:JSON.stringify({chapter})});
@@ -396,7 +525,7 @@ document.addEventListener('contextmenu',e=>{if(test)e.preventDefault()});
 document.addEventListener('copy',e=>{if(test)e.preventDefault()});
 
 function renderQ(){const q=test.questions[cur];
- app.innerHTML=`<div class="topbar"><span>${esc(test.chapter_title)}</span>
+ app.innerHTML=`<div class="topbar"><span>${esc(test.subject)} — ${esc(test.chapter_title)}</span>
  <span class="timer" id="timer">⏰ ${fmtTime(secondsLeft)}</span></div>
  <p class="small">Question ${cur+1} of ${test.questions.length} • Answered ${answers.filter(a=>a!==null).length} • Tab leaves: ${tabLeaves}/3</p>
  <div class="card"><h2>${esc(q.q)}</h2>
@@ -420,7 +549,7 @@ async function submitTest(reason){
   {test_token:t.test_token,answers,tab_switches:tabLeaves,end_reason:reason})});
  const pct=Math.round(r.score/r.total*100);
  app.innerHTML=`<div class="card" style="text-align:center"><div style="font-size:44px">${pct>=80?'🏆':pct>=50?'🌸':'💪'}</div>
- <h1>${r.score} / ${r.total}</h1><p class="sub">${esc(r.chapter_title)} • ${pct}% • Time taken ${fmtTime(r.time_taken)}
+ <h1>${r.score} / ${r.total}</h1><p class="sub">${esc(r.subject)} — ${esc(r.chapter_title)} • ${pct}% • Time taken ${fmtTime(r.time_taken)}
  ${reason==='tab_switches'?'<br>⚠️ Test was closed because the tab was left 3 times.':''}
  ${reason==='time_up'?'<br>⏰ Time was up, so the test submitted automatically.':''}</p>
  <button onclick="home()">Back to chapters</button></div>
@@ -429,13 +558,19 @@ async function submitTest(reason){
  <b>Q${i+1}. ${esc(d.q)}</b><br>
  Your answer: ${d.given===null?'<i>not answered</i>':esc(d.options[d.given])} ${d.correct?'✅':'❌'}<br>
  ${d.correct?'':`Correct answer: <b>${esc(d.options[d.answer])}</b><br>`}
- <span class="small">${esc(d.explain)}</span></div>`).join('')}</div>`;}
+ <span class="small">${esc(d.explain)}</span>
+ ${d.ncert?`<br><span class="small">📚 ${esc(d.ncert)}</span>`:''}</div>`).join('')}</div>`;}
 
 async function teacherView(){
  const {attempts}=await api('/api/teacher/attempts');
- const byCh={};attempts.forEach(a=>{(byCh[a.chapter_title]=byCh[a.chapter_title]||[]).push(a)});
+ const byCh={};attempts.forEach(a=>{const k=a.subject+' — '+a.chapter_title;(byCh[k]=byCh[k]||[]).push(a)});
  app.innerHTML=`<div class="topbar"><span>👩‍🏫 Teacher view</span>
  <button class="secondary" style="width:auto;padding:8px 14px" onclick="home()">← Back</button></div>
+ <div class="card"><h2>Backup / export 💾</h2>
+ <p class="sub">Download Hanshika's full attempt history. Do this before any app update — free hosting may clear old data on redeploy.</p>
+ <div class="row"><button onclick="location.href='/api/teacher/export.csv'">Download CSV</button>
+ <button class="secondary" onclick="location.href='/api/teacher/export.json'">Download JSON backup</button></div></div>`
+ +reportHTML(attempts)+`
  <div class="card"><h2>Chapter summary</h2>${Object.keys(byCh).length?`<table>
  <tr><th>Chapter</th><th>Attempts</th><th>Best</th><th>Latest</th></tr>
  ${Object.entries(byCh).map(([t,list])=>`<tr><td>${esc(t)}</td><td>${list.length}</td>
@@ -443,7 +578,7 @@ async function teacherView(){
  </table>`:'<p class="sub">No attempts yet.</p>'}</div>
  <div class="card"><h2>All attempts</h2>${attempts.length?`<table>
  <tr><th>Student</th><th>Chapter</th><th>Score</th><th>Tab leaves</th><th>When</th><th></th></tr>
- ${attempts.map(a=>`<tr><td>${esc(a.student)}</td><td>${esc(a.chapter_title)}</td>
+ ${attempts.map(a=>`<tr><td>${esc(a.student)}</td><td>${esc(a.subject)} — ${esc(a.chapter_title)}</td>
  <td><span class="badge">${a.score}/${a.total}</span></td><td>${a.tab_switches}${a.end_reason==='tab_switches'?' (closed)':''}</td>
  <td>${fmtDate(a.created)}</td><td><button class="secondary" style="width:auto;padding:6px 10px" onclick="attemptDetail(${a.id})">View</button></td></tr>`).join('')}
  </table>`:'<p class="sub">Hanshika has not given a test yet.</p>'}</div>`;}
@@ -451,12 +586,13 @@ async function attemptDetail(id){
  const a=await api('/api/teacher/attempt?id='+id);
  app.innerHTML=`<div class="topbar"><span>${esc(a.student)} — ${a.score}/${a.total}</span>
  <button class="secondary" style="width:auto;padding:8px 14px" onclick="teacherView()">← Back</button></div>
- <div class="card"><h2>${esc(a.chapter_title)}</h2>
+ <div class="card"><h2>${esc(a.subject)} — ${esc(a.chapter_title)}</h2>
  <p class="sub">${fmtDate(a.created)} • Time ${fmtTime(a.time_taken)} • Tab leaves ${a.tab_switches} • Ended: ${esc(a.end_reason)}</p>
  ${a.details.map((d,i)=>`<div class="review ${d.correct?'':'wrong'}"><b>Q${i+1}. ${esc(d.q)}</b><br>
  Her answer: ${d.given===null?'<i>not answered</i>':esc(d.options[d.given])} ${d.correct?'✅':'❌'}<br>
  ${d.correct?'':`Correct: <b>${esc(d.options[d.answer])}</b><br>`}
- <span class="small">${esc(d.explain)}</span></div>`).join('')}</div>`;}
+ <span class="small">${esc(d.explain)}</span>
+ ${d.ncert?`<br><span class="small">📚 ${esc(d.ncert)}</span>`:''}</div>`).join('')}</div>`;}
 async function changeStudentPw(){
  const pw=document.getElementById('newStudentPw').value;
  try{await api('/api/teacher/change-student-password',{method:'POST',body:JSON.stringify({password:pw})});
