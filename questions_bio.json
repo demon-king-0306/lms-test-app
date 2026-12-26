@@ -1,0 +1,1112 @@
+{
+  "movement": {
+    "title": "Biology — Movement and Locomotion",
+    "questions": [
+      {
+        "q": "Amoeboid movement in human leucocytes is brought about by:",
+        "options": [
+          "Flagella",
+          "Pseudopodia",
+          "Cilia",
+          "Muscle fibres"
+        ],
+        "answer": 1,
+        "explain": "WBCs/macrophages move by pseudopodia formed by protoplasmic streaming."
+      },
+      {
+        "q": "Which structure helps in ciliary movement in the fallopian tube?",
+        "options": [
+          "Stereocilia only",
+          "Microvilli",
+          "Pseudopodia",
+          "Cilia"
+        ],
+        "answer": 3,
+        "explain": "Ciliated epithelium moves the ovum towards the uterus."
+      },
+      {
+        "q": "The functional unit of contraction of a skeletal muscle fibre is:",
+        "options": [
+          "Myofibril",
+          "Fascicle",
+          "Sarcolemma",
+          "Sarcomere"
+        ],
+        "answer": 3,
+        "explain": "Sarcomere lies between two successive Z lines."
+      },
+      {
+        "q": "Assertion (A): A-band length remains unchanged during muscle contraction. Reason (R): Thick filaments do not shorten; thin filaments slide over them.",
+        "options": [
+          "Both true, R does not explain A",
+          "A true, R false",
+          "A false, R true",
+          "Both true, R explains A"
+        ],
+        "answer": 3,
+        "explain": "Sliding filament theory: filament lengths stay constant, overlap increases."
+      },
+      {
+        "q": "Which band contains only thin filaments?",
+        "options": [
+          "I band",
+          "H zone",
+          "A band",
+          "M line"
+        ],
+        "answer": 0,
+        "explain": "I band is light band of actin only; it shortens on contraction."
+      },
+      {
+        "q": "H zone is the central part of A band containing:",
+        "options": [
+          "Actin and myosin both",
+          "Only myosin",
+          "Only actin",
+          "Troponin only"
+        ],
+        "answer": 1,
+        "explain": "H zone has thick filaments only and shortens/disappears."
+      },
+      {
+        "q": "Ca2+ released for contraction is stored in:",
+        "options": [
+          "Mitochondria",
+          "T-tubule lumen only",
+          "Sarcoplasmic reticulum",
+          "Sarcolemma"
+        ],
+        "answer": 2,
+        "explain": "SR releases Ca2+ into sarcoplasm after depolarisation."
+      },
+      {
+        "q": "Ca2+ binds to which subunit of troponin?",
+        "options": [
+          "Tropomyosin",
+          "TnC",
+          "TnI",
+          "TnT"
+        ],
+        "answer": 1,
+        "explain": "TnC binds Ca2+, causing tropomyosin shift."
+      },
+      {
+        "q": "The neurotransmitter at neuromuscular junction is:",
+        "options": [
+          "Dopamine",
+          "Acetylcholine",
+          "Serotonin",
+          "Adrenaline"
+        ],
+        "answer": 1,
+        "explain": "Acetylcholine generates action potential in sarcolemma."
+      },
+      {
+        "q": "Power stroke occurs when:",
+        "options": [
+          "Myosin head bends and pulls actin, releasing ADP+Pi",
+          "ATP binds myosin",
+          "Cross-bridge breaks",
+          "Ca2+ is pumped back"
+        ],
+        "answer": 0,
+        "explain": "Bending of myosin head pulls thin filament inward."
+      },
+      {
+        "q": "ATP is required in muscle for:",
+        "options": [
+          "Only contraction",
+          "Only rigor",
+          "Only relaxation",
+          "Detachment of cross-bridge and pumping Ca2+ back"
+        ],
+        "answer": 3,
+        "explain": "ATP binding detaches myosin; ATP also powers SR Ca2+ pump."
+      },
+      {
+        "q": "Rigor mortis is due to:",
+        "options": [
+          "Lactic acid only",
+          "Absence of ATP, cross-bridges cannot detach",
+          "Excess Ca2+ pumping",
+          "Excess ATP"
+        ],
+        "answer": 1,
+        "explain": "After death ATP depletion locks actin-myosin."
+      },
+      {
+        "q": "Which is NOT a property of red muscle fibres?",
+        "options": [
+          "Anaerobic, quickly fatigued",
+          "Slow sustained contraction",
+          "High myoglobin",
+          "Many mitochondria"
+        ],
+        "answer": 0,
+        "explain": "Red fibres are aerobic and fatigue-resistant."
+      },
+      {
+        "q": "White muscle fibres are best suited for:",
+        "options": [
+          "Sustained posture",
+          "Aerobic endurance",
+          "Slow flight",
+          "Rapid, powerful, short contraction"
+        ],
+        "answer": 3,
+        "explain": "Low myoglobin, anaerobic, fast but fatigable."
+      },
+      {
+        "q": "Intercalated discs are characteristic of:",
+        "options": [
+          "Smooth muscle",
+          "Skeletal muscle",
+          "Visceral muscle of gut",
+          "Cardiac muscle"
+        ],
+        "answer": 3,
+        "explain": "They join branched cardiac fibres and aid impulse spread."
+      },
+      {
+        "q": "Smooth muscle fibres are:",
+        "options": [
+          "Branched and striated",
+          "Multinucleate and striated",
+          "Spindle-shaped, uninucleate, unstriated",
+          "Syncytial"
+        ],
+        "answer": 2,
+        "explain": "Visceral muscle is involuntary and unstriated."
+      },
+      {
+        "q": "Skeletal muscle fibre is called syncytium because:",
+        "options": [
+          "It lacks sarcolemma",
+          "It has one nucleus",
+          "It is multinucleate with shared sarcoplasm",
+          "It has intercalated discs"
+        ],
+        "answer": 2,
+        "explain": "Many nuclei in a common sarcoplasm."
+      },
+      {
+        "q": "Meromyosin head (HMM) has:",
+        "options": [
+          "ATPase activity and actin-binding site",
+          "Ca2+ storage",
+          "Only troponin",
+          "Only tail"
+        ],
+        "answer": 0,
+        "explain": "Myosin head is HMM; tail is LMM."
+      },
+      {
+        "q": "F-actin is a polymer of:",
+        "options": [
+          "Myosin",
+          "Troponin",
+          "Tropomyosin",
+          "G-actin"
+        ],
+        "answer": 3,
+        "explain": "Globular G-actin polymerises to filamentous F-actin."
+      },
+      {
+        "q": "Tropomyosin in relaxed muscle:",
+        "options": [
+          "Covers active sites on actin",
+          "Binds Ca2+",
+          "Exposes actin active sites",
+          "Hydrolyses ATP"
+        ],
+        "answer": 0,
+        "explain": "It masks myosin-binding sites until Ca2+ binds troponin."
+      },
+      {
+        "q": "Muscle fatigue during vigorous exercise is mainly due to accumulation of:",
+        "options": [
+          "CO2 only",
+          "Urea",
+          "Glycogen",
+          "Lactic acid"
+        ],
+        "answer": 3,
+        "explain": "Anaerobic respiration produces lactic acid."
+      },
+      {
+        "q": "Adult human skeleton has how many bones?",
+        "options": [
+          "260",
+          "80",
+          "206",
+          "300"
+        ],
+        "answer": 2,
+        "explain": "206 in adult; >300 at birth before fusion."
+      },
+      {
+        "q": "Axial skeleton comprises:",
+        "options": [
+          "26 bones",
+          "80 bones",
+          "22 bones",
+          "126 bones"
+        ],
+        "answer": 1,
+        "explain": "Skull, hyoid, ear ossicles, vertebral column, sternum, ribs = 80."
+      },
+      {
+        "q": "Appendicular skeleton comprises:",
+        "options": [
+          "126 bones",
+          "80 bones",
+          "60 bones",
+          "206 bones"
+        ],
+        "answer": 0,
+        "explain": "Girdles and limb bones total 126."
+      },
+      {
+        "q": "Smallest bone in human body is:",
+        "options": [
+          "Malleus",
+          "Stapes",
+          "Patella",
+          "Incus"
+        ],
+        "answer": 1,
+        "explain": "Stapes in middle ear is smallest."
+      },
+      {
+        "q": "Longest and strongest bone is:",
+        "options": [
+          "Humerus",
+          "Tibia",
+          "Femur",
+          "Fibula"
+        ],
+        "answer": 2,
+        "explain": "Femur of thigh is longest."
+      },
+      {
+        "q": "Only movable bone of skull is:",
+        "options": [
+          "Mandible",
+          "Zygomatic",
+          "Frontal",
+          "Maxilla"
+        ],
+        "answer": 0,
+        "explain": "Mandible forms temporomandibular joint."
+      },
+      {
+        "q": "Foramen magnum is present in:",
+        "options": [
+          "Occipital bone of cranium",
+          "Sternum",
+          "Sacrum",
+          "Scapula"
+        ],
+        "answer": 0,
+        "explain": "Spinal cord passes through it."
+      },
+      {
+        "q": "Vertebral formula of human is:",
+        "options": [
+          "C12 T7 L5 S1 Co1",
+          "C7 T10 L5 S5 Co4",
+          "C7 T12 L5 S1 Co1",
+          "C5 T12 L7 S1 Co1"
+        ],
+        "answer": 2,
+        "explain": "Cervical 7, thoracic 12, lumbar 5, sacral 1 fused, coccygeal 1 fused."
+      },
+      {
+        "q": "Atlas and axis are:",
+        "options": [
+          "Lumbar vertebrae",
+          "Fused sacral vertebrae",
+          "First two cervical vertebrae",
+          "First two thoracic vertebrae"
+        ],
+        "answer": 2,
+        "explain": "Atlas (C1) and axis (C2) allow head movement."
+      },
+      {
+        "q": "Floating ribs are pairs:",
+        "options": [
+          "1-7",
+          "8-10",
+          "11-12",
+          "9-10"
+        ],
+        "answer": 2,
+        "explain": "11th and 12th have no ventral attachment."
+      },
+      {
+        "q": "True ribs attach directly to sternum; they are pairs:",
+        "options": [
+          "1-7",
+          "8-10",
+          "11-12",
+          "1-10"
+        ],
+        "answer": 0,
+        "explain": "First seven pairs are vertebrosternal."
+      },
+      {
+        "q": "Pectoral girdle consists of:",
+        "options": [
+          "Clavicle and scapula",
+          "Ilium and ischium",
+          "Humerus and radius",
+          "Pubis and ilium"
+        ],
+        "answer": 0,
+        "explain": "Each half has clavicle + scapula."
+      },
+      {
+        "q": "Coxal bone is formed by fusion of:",
+        "options": [
+          "Ilium, ischium, pubis",
+          "Carpals",
+          "Clavicle, scapula, humerus",
+          "Femur, tibia, fibula"
+        ],
+        "answer": 0,
+        "explain": "Three bones fuse to form hip bone."
+      },
+      {
+        "q": "Number of carpals in one wrist is:",
+        "options": [
+          "14",
+          "8",
+          "7",
+          "5"
+        ],
+        "answer": 1,
+        "explain": "8 carpals, 5 metacarpals, 14 phalanges per hand."
+      },
+      {
+        "q": "Patella is a:",
+        "options": [
+          "Flat bone of skull",
+          "Sesamoid bone in knee",
+          "Ear ossicle",
+          "Long bone"
+        ],
+        "answer": 1,
+        "explain": "Kneecap protects knee joint."
+      },
+      {
+        "q": "Ball and socket joint is present in:",
+        "options": [
+          "Atlas-axis",
+          "Thumb",
+          "Elbow",
+          "Shoulder and hip"
+        ],
+        "answer": 3,
+        "explain": "Allows movement in many planes, maximum mobility."
+      },
+      {
+        "q": "Hinge joint example is:",
+        "options": [
+          "Wrist",
+          "Hip",
+          "Elbow/knee",
+          "Carpals"
+        ],
+        "answer": 2,
+        "explain": "Hinge allows movement in one plane."
+      },
+      {
+        "q": "Pivot joint between atlas and axis allows:",
+        "options": [
+          "Flexion only",
+          "Gliding",
+          "Abduction only",
+          "Rotation of head"
+        ],
+        "answer": 3,
+        "explain": "Dens of axis acts as pivot."
+      },
+      {
+        "q": "Saddle joint is present between:",
+        "options": [
+          "Femur and tibia",
+          "Carpal and metacarpal of thumb",
+          "Radius and ulna",
+          "Skull bones"
+        ],
+        "answer": 1,
+        "explain": "Allows thumb opposition."
+      },
+      {
+        "q": "Sutures of skull are:",
+        "options": [
+          "Synovial joints",
+          "Fibrous joints",
+          "Ball-socket",
+          "Cartilaginous joints"
+        ],
+        "answer": 1,
+        "explain": "Fibrous joints allow no movement."
+      },
+      {
+        "q": "Pubic symphysis is a:",
+        "options": [
+          "Fibrous joint",
+          "Synovial joint",
+          "Cartilaginous joint",
+          "Hinge joint"
+        ],
+        "answer": 2,
+        "explain": "Slight movement via fibrocartilage."
+      },
+      {
+        "q": "Assertion (A): Synovial joints are freely movable. Reason (R): Synovial fluid lubricates articular surfaces.",
+        "options": [
+          "A true R false",
+          "A false R true",
+          "Both true, R explains A",
+          "Both false"
+        ],
+        "answer": 2,
+        "explain": "Fluid-filled cavity reduces friction."
+      },
+      {
+        "q": "Myasthenia gravis is:",
+        "options": [
+          "Autoimmune block of acetylcholine receptors",
+          "Low Ca2+ spasm",
+          "Genetic dystrophy",
+          "Uric acid deposition"
+        ],
+        "answer": 0,
+        "explain": "Antibodies against ACh receptors cause weakness/fatigue."
+      },
+      {
+        "q": "Tetany is caused by:",
+        "options": [
+          "Estrogen loss",
+          "High uric acid",
+          "Low Ca2+ in body fluids",
+          "Viral infection"
+        ],
+        "answer": 2,
+        "explain": "Hypocalcaemia causes rapid muscle spasms."
+      },
+      {
+        "q": "Gout results from deposition of crystals of:",
+        "options": [
+          "Calcium oxalate",
+          "Cholesterol",
+          "Lactic acid",
+          "Uric acid in joints"
+        ],
+        "answer": 3,
+        "explain": "Especially big toe joint, severe pain."
+      },
+      {
+        "q": "Osteoporosis is characterised by:",
+        "options": [
+          "Increased bone mass",
+          "Decreased bone mass, fragile bones",
+          "Joint inflammation only",
+          "Muscle degeneration"
+        ],
+        "answer": 1,
+        "explain": "Common after menopause due to estrogen decline."
+      },
+      {
+        "q": "Duchenne muscular dystrophy is:",
+        "options": [
+          "Bacterial infection",
+          "Genetic progressive muscle degeneration",
+          "Low Ca2+ disorder",
+          "Autoimmune arthritis"
+        ],
+        "answer": 1,
+        "explain": "Inherited disorder causing skeletal muscle wasting."
+      },
+      {
+        "q": "Rheumatoid arthritis differs from osteoarthritis in being:",
+        "options": [
+          "Due to low Ca2+",
+          "Wear-and-tear only",
+          "Uric acid related",
+          "Autoimmune inflammation of joints"
+        ],
+        "answer": 3,
+        "explain": "Rheumatoid is autoimmune; osteoarthritis is degenerative."
+      },
+      {
+        "q": "Which sequence is correct for contraction?",
+        "options": [
+          "ACh → action potential → Ca2+ release → cross-bridge → power stroke",
+          "ATP hydrolysis → ACh → relaxation only",
+          "Ca2+ release → ACh release → cross-bridge",
+          "Power stroke → Ca2+ release → ACh"
+        ],
+        "answer": 0,
+        "explain": "Neural signal precedes Ca2+ release and cross-bridge cycling."
+      }
+    ]
+  },
+  "plant": {
+    "title": "Biology — Plant Kingdom: Virus, Viroids & Prions",
+    "questions": [
+      {
+        "q": "Viruses are described as obligate intracellular parasites because they:",
+        "options": [
+          "Respire independently",
+          "Replicate only inside living host cells",
+          "Are cellular",
+          "Have ribosomes"
+        ],
+        "answer": 1,
+        "explain": "They lack metabolic machinery outside host."
+      },
+      {
+        "q": "A virus contains:",
+        "options": [
+          "DNA or RNA, never both",
+          "Only protein",
+          "Only RNA always",
+          "DNA and RNA both always"
+        ],
+        "answer": 0,
+        "explain": "Nucleic acid is either DNA or RNA."
+      },
+      {
+        "q": "Protein coat of virus is called:",
+        "options": [
+          "Capsule",
+          "Capsid, made of capsomeres",
+          "Peptidoglycan",
+          "Plasmid"
+        ],
+        "answer": 1,
+        "explain": "Capsomeres are subunits of capsid."
+      },
+      {
+        "q": "Who crystallised TMV in 1935?",
+        "options": [
+          "Beijerinck",
+          "Stanley",
+          "Ivanowsky",
+          "Diener"
+        ],
+        "answer": 1,
+        "explain": "W.M. Stanley crystallised tobacco mosaic virus."
+      },
+      {
+        "q": "Ivanowsky (1892) showed TMV agent:",
+        "options": [
+          "Was a prion",
+          "Passed through bacterial filters",
+          "Was a bacterium",
+          "Had no nucleic acid"
+        ],
+        "answer": 1,
+        "explain": "Filterable agent smaller than bacteria."
+      },
+      {
+        "q": "TMV genome is:",
+        "options": [
+          "ssRNA",
+          "dsRNA",
+          "dsDNA",
+          "ssDNA"
+        ],
+        "answer": 0,
+        "explain": "Rod-shaped plant virus with single-stranded RNA."
+      },
+      {
+        "q": "Bacteriophage typically has:",
+        "options": [
+          "RNA only, no protein",
+          "Protein only",
+          "dsDNA, head-tail structure",
+          "ssRNA and envelope only"
+        ],
+        "answer": 2,
+        "explain": "Tadpole-shaped, infects bacteria."
+      },
+      {
+        "q": "HIV is a:",
+        "options": [
+          "Viroid",
+          "dsDNA virus",
+          "Prion",
+          "Retrovirus with ssRNA and reverse transcriptase"
+        ],
+        "answer": 3,
+        "explain": "It makes DNA from RNA in host."
+      },
+      {
+        "q": "Which is a dsDNA animal virus?",
+        "options": [
+          "Polio",
+          "HIV",
+          "Influenza",
+          "Herpes / Adenovirus"
+        ],
+        "answer": 3,
+        "explain": "Herpes and adenovirus have dsDNA; influenza/polio ssRNA."
+      },
+      {
+        "q": "Plant viruses mostly have:",
+        "options": [
+          "Both DNA+RNA",
+          "ssRNA",
+          "No nucleic acid",
+          "dsDNA"
+        ],
+        "answer": 1,
+        "explain": "Most plant viruses are ssRNA."
+      },
+      {
+        "q": "In lytic cycle, final step is:",
+        "options": [
+          "Silent replication",
+          "Reverse transcription",
+          "Lysis of host releasing virions",
+          "Integration as prophage"
+        ],
+        "answer": 2,
+        "explain": "Host cell bursts, dies."
+      },
+      {
+        "q": "Prophage is formed in:",
+        "options": [
+          "Lysogenic cycle",
+          "Lytic cycle",
+          "Prion replication",
+          "Viroid infection"
+        ],
+        "answer": 0,
+        "explain": "Viral DNA integrates into host DNA (e.g. lambda phage)."
+      },
+      {
+        "q": "Viroids were discovered by:",
+        "options": [
+          "Ivanowsky",
+          "T.O. Diener (1971)",
+          "Prusiner",
+          "Stanley"
+        ],
+        "answer": 1,
+        "explain": "Diener discovered viroids causing potato spindle tuber disease."
+      },
+      {
+        "q": "Viroid consists of:",
+        "options": [
+          "Protein only",
+          "DNA + capsid",
+          "Free infectious RNA, no protein coat",
+          "RNA + capsid"
+        ],
+        "answer": 2,
+        "explain": "Low molecular weight RNA only."
+      },
+      {
+        "q": "Potato spindle tuber disease is caused by:",
+        "options": [
+          "Bacterium",
+          "Prion",
+          "Virus",
+          "Viroid"
+        ],
+        "answer": 3,
+        "explain": "Classic viroid disease."
+      },
+      {
+        "q": "Prions are infectious:",
+        "options": [
+          "Proteins with abnormal folding, no nucleic acid",
+          "Lipids",
+          "RNA molecules",
+          "DNA viruses"
+        ],
+        "answer": 0,
+        "explain": "Misfolded protein propagates misfolding."
+      },
+      {
+        "q": "Mad cow disease (BSE) is caused by:",
+        "options": [
+          "TMV",
+          "Bacteriophage",
+          "Viroid",
+          "Prion"
+        ],
+        "answer": 3,
+        "explain": "Bovine spongiform encephalopathy is prion disease."
+      },
+      {
+        "q": "Creutzfeldt-Jakob disease in humans is caused by:",
+        "options": [
+          "Viroid",
+          "Influenza",
+          "Prion",
+          "Algae"
+        ],
+        "answer": 2,
+        "explain": "Human prion disease; scrapie in sheep, kuru in humans."
+      },
+      {
+        "q": "Assertion (A): Viruses are inert outside host. Reason (R): They lack enzymes/ribosomes for independent metabolism.",
+        "options": [
+          "A true R false",
+          "Both true, R explains A",
+          "Both false",
+          "A false R true"
+        ],
+        "answer": 1,
+        "explain": "Non-cellular, crystallisable outside host."
+      },
+      {
+        "q": "Correct match is:",
+        "options": [
+          "Viroid – protein only",
+          "Lichen – virus+fungus",
+          "Virus – nucleic acid + capsid",
+          "Prion – RNA only"
+        ],
+        "answer": 2,
+        "explain": "Virus = NA+capsid; viroid RNA; prion protein."
+      },
+      {
+        "q": "Lichen is symbiotic association of:",
+        "options": [
+          "Moss + fern",
+          "Virus + bacterium",
+          "Alga (phycobiont) + fungus (mycobiont)",
+          "Alga + bacterium only"
+        ],
+        "answer": 2,
+        "explain": "Alga makes food, fungus gives shelter/water."
+      },
+      {
+        "q": "Lichens are good pollution indicators because they are sensitive to:",
+        "options": [
+          "Oxygen",
+          "CO2",
+          "Nitrogen",
+          "SO2 air pollution"
+        ],
+        "answer": 3,
+        "explain": "They do not grow in SO2-polluted areas."
+      },
+      {
+        "q": "Amphibians of plant kingdom are:",
+        "options": [
+          "Gymnosperms",
+          "Bryophytes",
+          "Pteridophytes",
+          "Algae"
+        ],
+        "answer": 1,
+        "explain": "Need water for fertilisation, live on moist land."
+      },
+      {
+        "q": "First vascular plants are:",
+        "options": [
+          "Bryophytes",
+          "Algae",
+          "Gymnosperms",
+          "Pteridophytes"
+        ],
+        "answer": 3,
+        "explain": "Pteridophytes have xylem and phloem."
+      },
+      {
+        "q": "Naked seeds (no fruit) characterise:",
+        "options": [
+          "Gymnosperms",
+          "Bryophytes",
+          "Pteridophytes",
+          "Angiosperms"
+        ],
+        "answer": 0,
+        "explain": "Ovules not enclosed in ovary, e.g. Pinus, Cycas."
+      },
+      {
+        "q": "Double fertilisation is characteristic of:",
+        "options": [
+          "Ferns",
+          "Angiosperms",
+          "Mosses",
+          "Gymnosperms"
+        ],
+        "answer": 1,
+        "explain": "Syngamy + triple fusion in flowering plants."
+      },
+      {
+        "q": "Chlorophyceae store food as:",
+        "options": [
+          "Laminarin",
+          "Floridean starch",
+          "Starch, with pyrenoids",
+          "Mannitol"
+        ],
+        "answer": 2,
+        "explain": "Green algae: chl a+b, starch, pyrenoids."
+      },
+      {
+        "q": "Brown algae (Phaeophyceae) pigment responsible for colour is:",
+        "options": [
+          "Anthocyanin",
+          "Fucoxanthin",
+          "Chl b only",
+          "r-phycoerythrin"
+        ],
+        "answer": 1,
+        "explain": "Fucoxanthin masks chlorophyll."
+      },
+      {
+        "q": "Red algae are red due to:",
+        "options": [
+          "Chl d only",
+          "Carotene only",
+          "Fucoxanthin",
+          "r-Phycoerythrin"
+        ],
+        "answer": 3,
+        "explain": "Allows deep-water photosynthesis."
+      },
+      {
+        "q": "Agar is obtained from red algae such as:",
+        "options": [
+          "Volvox",
+          "Spirogyra",
+          "Laminaria",
+          "Gelidium / Gracilaria"
+        ],
+        "answer": 3,
+        "explain": "Red algae yield agar used in culture media."
+      },
+      {
+        "q": "Algin is obtained from:",
+        "options": [
+          "Bryophytes",
+          "Green algae",
+          "Red algae",
+          "Brown algae cell walls"
+        ],
+        "answer": 3,
+        "explain": "Algin is hydrocolloid from Phaeophyceae."
+      },
+      {
+        "q": "Which is a green alga?",
+        "options": [
+          "Spirogyra / Chlamydomonas",
+          "Sargassum",
+          "Laminaria",
+          "Porphyra"
+        ],
+        "answer": 0,
+        "explain": "Chlorophyceae examples."
+      },
+      {
+        "q": "Food reserve in Phaeophyceae is:",
+        "options": [
+          "Laminarin / mannitol",
+          "Floridean starch",
+          "Glycogen",
+          "Starch"
+        ],
+        "answer": 0,
+        "explain": "Brown algae store laminarin/mannitol."
+      },
+      {
+        "q": "Floridean starch is reserve in:",
+        "options": [
+          "Phaeophyceae",
+          "Rhodophyceae",
+          "Bryophytes",
+          "Chlorophyceae"
+        ],
+        "answer": 1,
+        "explain": "Red algae store floridean starch."
+      },
+      {
+        "q": "Marchantia is a:",
+        "options": [
+          "Gymnosperm",
+          "Fern",
+          "Liverwort (bryophyte)",
+          "Moss"
+        ],
+        "answer": 2,
+        "explain": "Funaria is moss; Marchantia liverwort."
+      },
+      {
+        "q": "Bryophytes lack:",
+        "options": [
+          "Chlorophyll",
+          "Gametophyte dominance",
+          "Alternation of generations",
+          "True vascular tissue, roots, stems, leaves"
+        ],
+        "answer": 3,
+        "explain": "Body is thalloid / leafy, rhizoids anchor."
+      },
+      {
+        "q": "Dominant phase in bryophytes is:",
+        "options": [
+          "Seed",
+          "Gametophyte (haploid)",
+          "Diploid plant",
+          "Sporophyte"
+        ],
+        "answer": 1,
+        "explain": "Main plant body is haploid gametophyte."
+      },
+      {
+        "q": "In pteridophytes, dominant phase is:",
+        "options": [
+          "Sporophyte differentiated into root, stem, leaves",
+          "Prothallus only",
+          "Thallus",
+          "Gametophyte"
+        ],
+        "answer": 0,
+        "explain": "Vascular sporophyte dominates; gametophyte is prothallus."
+      },
+      {
+        "q": "Selaginella and Salvinia are special because they are:",
+        "options": [
+          "Bryophytes",
+          "Homosporous algae",
+          "Heterosporous pteridophytes",
+          "Gymnosperms"
+        ],
+        "answer": 2,
+        "explain": "Produce micro- and megaspores, precursor to seed habit."
+      },
+      {
+        "q": "Equisetum is commonly called:",
+        "options": [
+          "Horsetail",
+          "Club moss",
+          "Maidenhair",
+          "Walking fern"
+        ],
+        "answer": 0,
+        "explain": "Pteridophyte Equisetum = horsetail."
+      },
+      {
+        "q": "Coralloid roots of Cycas are associated with:",
+        "options": [
+          "Rhizobium",
+          "Virus",
+          "Cyanobacteria (N2-fixing)",
+          "Mycorrhiza only"
+        ],
+        "answer": 2,
+        "explain": "Anabaena/Nostoc in coralloid roots fix nitrogen."
+      },
+      {
+        "q": "Pinus leaves are needle-like to:",
+        "options": [
+          "Increase transpiration",
+          "Store seeds",
+          "Attract pollinators",
+          "Reduce water loss / surface area"
+        ],
+        "answer": 3,
+        "explain": "Adaptation to dry/cold conditions, thick cuticle."
+      },
+      {
+        "q": "Gymnosperms are usually:",
+        "options": [
+          "Heterosporous, wind-pollinated, no fruit",
+          "With enclosed ovary",
+          "Without vascular tissue",
+          "Homosporous, water-pollinated"
+        ],
+        "answer": 0,
+        "explain": "Micro/megaspores, cones, naked ovules."
+      },
+      {
+        "q": "Ginkgo is notable as a:",
+        "options": [
+          "Red alga",
+          "Angiosperm",
+          "Living fossil gymnosperm",
+          "Fern"
+        ],
+        "answer": 2,
+        "explain": "Ginkgo biloba is ancient gymnosperm."
+      },
+      {
+        "q": "Angiosperms differ from gymnosperms in having:",
+        "options": [
+          "Ovules enclosed in ovary, fruit formation",
+          "No flowers",
+          "No vascular tissue",
+          "Naked ovules"
+        ],
+        "answer": 0,
+        "explain": "Seeds enclosed in fruit."
+      },
+      {
+        "q": "Assertion (A): Bryophytes need water for fertilisation. Reason (R): Male gametes are motile and swim to archegonium.",
+        "options": [
+          "A true R false",
+          "A false R true",
+          "Both false",
+          "Both true, R explains A"
+        ],
+        "answer": 3,
+        "explain": "Antherozoids swim in water film."
+      },
+      {
+        "q": "Which group has thalloid body, chlorophyll, mainly aquatic?",
+        "options": [
+          "Algae",
+          "Gymnosperms",
+          "Angiosperms",
+          "Bryophytes"
+        ],
+        "answer": 0,
+        "explain": "Algae lack true root/stem/leaf differentiation."
+      },
+      {
+        "q": "Sporangia on sporophylls forming strobili/cones occur in:",
+        "options": [
+          "Selaginella / Equisetum and gymnosperms",
+          "Algae",
+          "Mosses only",
+          "Lichens"
+        ],
+        "answer": 0,
+        "explain": "Compact sporophylls form cones/strobili."
+      },
+      {
+        "q": "Tricky: Which is NOT correct?",
+        "options": [
+          "Viroid smaller than virus, RNA only",
+          "Prion has RNA genome",
+          "Virus size 20-300 nm",
+          "TMV ssRNA rod-shaped"
+        ],
+        "answer": 1,
+        "explain": "Prions have no nucleic acid."
+      },
+      {
+        "q": "Antheridia and archegonia are sex organs in:",
+        "options": [
+          "Angiosperms only",
+          "Viruses",
+          "Bryophytes and pteridophytes",
+          "Algae only"
+        ],
+        "answer": 2,
+        "explain": "Male antheridium, female archegonium."
+      }
+    ]
+  }
+}

@@ -1,0 +1,7 @@
+services:
+  - type: web
+    name: chapter-test-practice
+    runtime: python
+    buildCommand: "echo no build needed"
+    startCommand: python3 app.py
+    plan: free
