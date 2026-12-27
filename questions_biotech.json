@@ -1,0 +1,3614 @@
+{
+ "biotech_gene_mapping_cancer": {
+  "subject": "Biotechnology",
+  "title": "Gene Mapping and Cancer Genetics",
+  "questions": [
+   {
+    "q": "Gene mapping primarily determines:",
+    "options": [
+     "The rate of protein synthesis in a cell",
+     "The position of genes on chromosomes and the distance between them",
+     "The number of ribosomes in a chromosome",
+     "The sequence of amino acids in every protein"
+    ],
+    "answer": 1,
+    "explain": "Gene mapping locates genes on chromosomes and estimates distances between them.",
+    "ncert": "Nootan ISC Biotechnology XI, Ch 9, p.164"
+   },
+   {
+    "q": "One centimorgan (1 cM) corresponds to:",
+    "options": [
+     "0.1% recombination",
+     "10% recombination",
+     "1% recombination",
+     "50% recombination"
+    ],
+    "answer": 2,
+    "explain": "A map distance of 1 cM equals 1% recombination between two loci.",
+    "ncert": "Nootan ISC Biotechnology XI, Ch 9, p.164"
+   },
+   {
+    "q": "Recombination frequency is calculated as:",
+    "options": [
+     "Parental offspring divided by total offspring, multiplied by 100",
+     "Recombinant offspring divided by total offspring, multiplied by 100",
+     "Total offspring divided by recombinant offspring, multiplied by 100",
+     "Recombinant offspring divided by parental offspring, multiplied by 10"
+    ],
+    "answer": 1,
+    "explain": "Recombination frequency is the percentage of recombinant offspring among all offspring.",
+    "ncert": "Nootan ISC Biotechnology XI, Ch 9, p.164"
+   },
+   {
+    "q": "Genes lying very close together on the same chromosome tend to be:",
+    "options": [
+     "Always separated by crossing over",
+     "Transferred to different chromosomes",
+     "Inherited together due to linkage",
+     "Expressed only in gametes"
+    ],
+    "answer": 2,
+    "explain": "Closely linked genes are rarely separated by crossing over, so they are usually inherited together.",
+    "ncert": "Nootan ISC Biotechnology XI, Ch 9, p.163"
+   },
+   {
+    "q": "As the distance between two genes on a chromosome increases, the frequency of crossing over between them generally:",
+    "options": [
+     "Decreases to zero",
+     "Becomes greater than 100%",
+     "Increases",
+     "Remains exactly 1%"
+    ],
+    "answer": 2,
+    "explain": "More distance provides more opportunity for crossing over and recombination.",
+    "ncert": "Nootan ISC Biotechnology XI, Ch 9, p.164"
+   },
+   {
+    "q": "The number of linkage groups in humans is:",
+    "options": [
+     "46",
+     "23",
+     "44",
+     "22"
+    ],
+    "answer": 1,
+    "explain": "Linkage groups equal the haploid chromosome number, which is 23 in humans.",
+    "ncert": "Nootan ISC Biotechnology XI, Ch 9, p.163"
+   },
+   {
+    "q": "Assertion (A): Closely linked genes tend to be inherited together. Reason (R): Crossing over is less likely to occur between genes that lie close together.",
+    "options": [
+     "A is false but R is true",
+     "A is true but R is false",
+     "A and R are true and R explains A",
+     "A and R are true but R does not explain A"
+    ],
+    "answer": 2,
+    "explain": "Rare crossing over between close genes keeps them together during inheritance.",
+    "ncert": "Nootan ISC Biotechnology XI, Ch 9, p.163"
+   },
+   {
+    "q": "Which statements are correct? I. Linked genes are on the same chromosome. II. Greater distance between genes means more recombination. III. Recombination frequency can be used to estimate map distance.",
+    "options": [
+     "I only",
+     "II and III only",
+     "I, II and III",
+     "I and II only"
+    ],
+    "answer": 2,
+    "explain": "All three statements correctly describe linkage and recombination mapping.",
+    "ncert": "Nootan ISC Biotechnology XI, Ch 9, p.164"
+   },
+   {
+    "q": "In which year did Bateson and Punnett first predict the idea of linkage?",
+    "options": [
+     "1906",
+     "1866",
+     "1910",
+     "1953"
+    ],
+    "answer": 0,
+    "explain": "Bateson and Punnett predicted linkage in 1906.",
+    "ncert": "Nootan ISC Biotechnology XI, Ch 9, p.163"
+   },
+   {
+    "q": "Bateson and Punnett noticed linked inheritance while studying which plant?",
+    "options": [
+     "Snapdragon",
+     "Tomato",
+     "Sweet pea",
+     "Maize"
+    ],
+    "answer": 2,
+    "explain": "Their flower-colour and pollen-shape work was in sweet pea.",
+    "ncert": "Nootan ISC Biotechnology XI, Ch 9, p.163"
+   },
+   {
+    "q": "Which pair of sweet-pea traits tended to stay together in Bateson and Punnett's cross?",
+    "options": [
+     "Flower colour and pollen shape",
+     "Pollen shape and leaf size",
+     "Flower colour and root length",
+     "Seed colour and plant height"
+    ],
+    "answer": 0,
+    "explain": "Purple flowers went with long pollen and red flowers with round pollen.",
+    "ncert": "Nootan ISC Biotechnology XI, Ch 9, p.163"
+   },
+   {
+    "q": "A sweet-pea strain has purple flowers with long pollen. Which combination is a parental combination for it?",
+    "options": [
+     "Red flowers and round pollen only in the other parent, never this one",
+     "Purple flowers and long pollen",
+     "Red flowers and long pollen",
+     "Purple flowers and round pollen"
+    ],
+    "answer": 1,
+    "explain": "The parental combination keeps the traits as they entered the cross.",
+    "ncert": "Nootan ISC Biotechnology XI, Ch 9, p.163"
+   },
+   {
+    "q": "What name did Bateson and Punnett give to the tendency of certain factors to remain together?",
+    "options": [
+     "Independent assortment",
+     "Coupling of factors",
+     "Crossing over",
+     "Segregation of alleles"
+    ],
+    "answer": 1,
+    "explain": "They spoke of the coupling of factors.",
+    "ncert": "Nootan ISC Biotechnology XI, Ch 9, p.163"
+   },
+   {
+    "q": "Who first clearly explained linkage, and in which year?",
+    "options": [
+     "T. H. Morgan, 1910",
+     "Bridge, 1925",
+     "Bateson, 1906",
+     "Sutton, 1903"
+    ],
+    "answer": 0,
+    "explain": "Morgan clearly explained linkage in 1910.",
+    "ncert": "Nootan ISC Biotechnology XI, Ch 9, p.163"
+   },
+   {
+    "q": "Morgan worked out the details of crossing over most thoroughly in which organism?",
+    "options": [
+     "Drosophila",
+     "Sweet pea",
+     "Maize",
+     "Mice"
+    ],
+    "answer": 0,
+    "explain": "His detailed crossing-over work was in Drosophila.",
+    "ncert": "Nootan ISC Biotechnology XI, Ch 9, p.164"
+   },
+   {
+    "q": "Genes described as linked are located:",
+    "options": [
+     "Only on sex chromosomes",
+     "On different chromosomes and always assort independently",
+     "On the same chromosome and tend to remain together in inheritance",
+     "Inside the same codon"
+    ],
+    "answer": 2,
+    "explain": "Linked genes lie on one chromosome and tend to be inherited together.",
+    "ncert": "Nootan ISC Biotechnology XI, Ch 9, p.163"
+   },
+   {
+    "q": "A chromosome can carry many genes because genes are:",
+    "options": [
+     "Present only at the centromere",
+     "Arranged along the length of the chromosome",
+     "Carried one per chromosome",
+     "All packed into a single locus"
+    ],
+    "answer": 1,
+    "explain": "Many genes lie in a line along each chromosome.",
+    "ncert": "Nootan ISC Biotechnology XI, Ch 9, p.163"
+   },
+   {
+    "q": "Linkage is an exception to which Mendelian principle?",
+    "options": [
+     "Law of Independent Assortment",
+     "Law of Unit Characters",
+     "Law of Dominance",
+     "Law of Segregation"
+    ],
+    "answer": 0,
+    "explain": "Linked genes do not assort independently.",
+    "ncert": "Nootan ISC Biotechnology XI, Ch 9, p.163"
+   },
+   {
+    "q": "How are genes arranged on a chromosome, according to the characteristics of linkage?",
+    "options": [
+     "Linearly, each with a definite order",
+     "Randomly, changing order every generation",
+     "In a circle with no fixed order",
+     "Only in pairs at the two ends"
+    ],
+    "answer": 0,
+    "explain": "Each linked gene has a definite place in a linear arrangement.",
+    "ncert": "Nootan ISC Biotechnology XI, Ch 9, p.163"
+   },
+   {
+    "q": "Linked genes characteristically tend to be:",
+    "options": [
+     "Transferred to a different species",
+     "Expressed only after fertilisation",
+     "Transmitted together from one generation to another",
+     "Lost in every second generation"
+    ],
+    "answer": 2,
+    "explain": "They pass together through successive generations.",
+    "ncert": "Nootan ISC Biotechnology XI, Ch 9, p.163"
+   },
+   {
+    "q": "Two linked genes lie extremely close together. Their linkage is expected to be:",
+    "options": [
+     "Reversed",
+     "Absent",
+     "Strong",
+     "Weak"
+    ],
+    "answer": 2,
+    "explain": "The smaller the distance between linked genes, the stronger the linkage.",
+    "ncert": "Nootan ISC Biotechnology XI, Ch 9, p.163"
+   },
+   {
+    "q": "As two genes on one chromosome are placed farther apart, their linkage generally becomes:",
+    "options": [
+     "Independent of distance",
+     "Complete in all cases",
+     "Stronger, because they cannot be separated",
+     "Weaker, because separation by crossing over is more likely"
+    ],
+    "answer": 3,
+    "explain": "Greater separation raises the chance of crossing over between them.",
+    "ncert": "Nootan ISC Biotechnology XI, Ch 9, p.163"
+   },
+   {
+    "q": "Who introduced the concept of linkage groups?",
+    "options": [
+     "Sutton",
+     "Punnett",
+     "Rous",
+     "Bateson"
+    ],
+    "answer": 0,
+    "explain": "Sutton introduced the concept of linkage groups.",
+    "ncert": "Nootan ISC Biotechnology XI, Ch 9, p.163"
+   },
+   {
+    "q": "The linkage-group concept introduced by Sutton was supported by:",
+    "options": [
+     "Bridge",
+     "Varmus",
+     "Bishop",
+     "Morgan"
+    ],
+    "answer": 3,
+    "explain": "Morgan supported Sutton's linkage-group concept.",
+    "ncert": "Nootan ISC Biotechnology XI, Ch 9, p.163"
+   },
+   {
+    "q": "All the linked genes present on one pair of homologous chromosomes form:",
+    "options": [
+     "One chiasma",
+     "One centimorgan",
+     "One linkage group",
+     "One allele"
+    ],
+    "answer": 2,
+    "explain": "Genes on a homologous pair constitute a linkage group.",
+    "ncert": "Nootan ISC Biotechnology XI, Ch 9, p.163"
+   },
+   {
+    "q": "The degree of linkage between two particular members of a linkage group is:",
+    "options": [
+     "Different in every single gamete",
+     "The same for every pair in the group",
+     "Always exactly 50 percent",
+     "Fairly constant, though it differs for different pairs of members"
+    ],
+    "answer": 3,
+    "explain": "Linkage strength is fairly constant for a given pair but varies between pairs.",
+    "ncert": "Nootan ISC Biotechnology XI, Ch 9, p.163"
+   },
+   {
+    "q": "Characters belonging to different linkage groups obey:",
+    "options": [
+     "Complete linkage",
+     "The coupling of factors",
+     "No Mendelian law",
+     "Mendel's second law, independent assortment"
+    ],
+    "answer": 3,
+    "explain": "Genes in different linkage groups assort independently.",
+    "ncert": "Nootan ISC Biotechnology XI, Ch 9, p.163"
+   },
+   {
+    "q": "The number of linkage groups in a species equals its:",
+    "options": [
+     "Number of gametes produced",
+     "Diploid chromosome number",
+     "Haploid chromosome number",
+     "Number of genes"
+    ],
+    "answer": 2,
+    "explain": "Linkage groups match the haploid set of chromosomes.",
+    "ncert": "Nootan ISC Biotechnology XI, Ch 9, p.163"
+   },
+   {
+    "q": "Maize has 2n = 20 chromosomes. How many linkage groups does it have?",
+    "options": [
+     "20",
+     "5",
+     "40",
+     "10"
+    ],
+    "answer": 3,
+    "explain": "The haploid number of maize is 10, so it has 10 linkage groups.",
+    "ncert": "Nootan ISC Biotechnology XI, Ch 9, p.163"
+   },
+   {
+    "q": "Drosophila has 2n = 8 chromosomes. Its number of linkage groups is:",
+    "options": [
+     "2",
+     "8",
+     "4",
+     "16"
+    ],
+    "answer": 2,
+    "explain": "Half of 8 is 4 linkage groups.",
+    "ncert": "Nootan ISC Biotechnology XI, Ch 9, p.163"
+   },
+   {
+    "q": "Pea has 2n = 14 chromosomes. How many linkage groups are expected in pea?",
+    "options": [
+     "3",
+     "28",
+     "14",
+     "7"
+    ],
+    "answer": 3,
+    "explain": "The haploid number is 7, giving 7 linkage groups.",
+    "ncert": "Nootan ISC Biotechnology XI, Ch 9, p.163"
+   },
+   {
+    "q": "Man has 2n = 46 chromosomes, so the number of linkage groups is:",
+    "options": [
+     "92",
+     "23",
+     "22",
+     "46"
+    ],
+    "answer": 1,
+    "explain": "The haploid number in man is 23.",
+    "ncert": "Nootan ISC Biotechnology XI, Ch 9, p.163"
+   },
+   {
+    "q": "If chromosomes in a species differ in size, their linkage groups will also differ because:",
+    "options": [
+     "All linkage groups must be equal",
+     "Big chromosomes carry big linkage groups and small chromosomes carry small ones",
+     "Small chromosomes carry no genes",
+     "Linkage groups depend only on the centromere"
+    ],
+    "answer": 1,
+    "explain": "Linkage-group size follows chromosome size.",
+    "ncert": "Nootan ISC Biotechnology XI, Ch 9, p.163"
+   },
+   {
+    "q": "A plant is found to have 12 linkage groups. Its haploid chromosome number is most likely:",
+    "options": [
+     "6",
+     "24",
+     "12",
+     "144"
+    ],
+    "answer": 2,
+    "explain": "The number of linkage groups equals the haploid number.",
+    "ncert": "Nootan ISC Biotechnology XI, Ch 9, p.163"
+   },
+   {
+    "q": "Complete linkage means linked genes are:",
+    "options": [
+     "Inherited only through the mother",
+     "Inherited together for two or more generations in succession",
+     "Never passed to offspring",
+     "Separated in every generation"
+    ],
+    "answer": 1,
+    "explain": "In complete linkage the genes stay together generation after generation.",
+    "ncert": "Nootan ISC Biotechnology XI, Ch 9, p.163"
+   },
+   {
+    "q": "Complete linkage occurs mainly because the genes are:",
+    "options": [
+     "At opposite ends of a long chromosome",
+     "On different chromosomes",
+     "In very close proximity to each other",
+     "Located in the cytoplasm"
+    ],
+    "answer": 2,
+    "explain": "Very close genes are rarely separated.",
+    "ncert": "Nootan ISC Biotechnology XI, Ch 9, p.163"
+   },
+   {
+    "q": "Complete linkage in nature is best described as:",
+    "options": [
+     "Found only in plants",
+     "Found in every mammal",
+     "The rule for all genes",
+     "Rare"
+    ],
+    "answer": 3,
+    "explain": "Complete linkage is rare in nature.",
+    "ncert": "Nootan ISC Biotechnology XI, Ch 9, p.163"
+   },
+   {
+    "q": "Why do all linked genes in male Drosophila show complete linkage?",
+    "options": [
+     "Male Drosophila has only one chromosome",
+     "Males produce no gametes",
+     "There is no crossing over in male Drosophila",
+     "Crossing over happens twice in males"
+    ],
+    "answer": 2,
+    "explain": "Absence of crossing over in males keeps linked genes together.",
+    "ncert": "Nootan ISC Biotechnology XI, Ch 9, p.163"
+   },
+   {
+    "q": "Complete linkage has been observed in:",
+    "options": [
+     "Maize and tomato",
+     "Female Drosophila only",
+     "Male Drosophila and some other insects",
+     "Mice and poultry"
+    ],
+    "answer": 2,
+    "explain": "Male Drosophila and some insects show complete linkage.",
+    "ncert": "Nootan ISC Biotechnology XI, Ch 9, p.163"
+   },
+   {
+    "q": "A red-eyed, long-winged female Drosophila is crossed with a purple-eyed, vestigial-winged male and the F1 is back-crossed. Under complete linkage the offspring ratio is:",
+    "options": [
+     "3 red long : 1 purple vestigial",
+     "1:1:1:1 of all four combinations",
+     "9:3:3:1",
+     "1 red long : 1 purple vestigial"
+    ],
+    "answer": 3,
+    "explain": "Only the two parental combinations appear, in equal numbers.",
+    "ncert": "Nootan ISC Biotechnology XI, Ch 9, p.163"
+   },
+   {
+    "q": "In the red-long and purple-vestigial Drosophila cross with complete linkage, which offspring type should NOT appear?",
+    "options": [
+     "Red-eyed with vestigial wings",
+     "Purple-eyed with vestigial wings",
+     "Both parental types",
+     "Red-eyed with long wings"
+    ],
+    "answer": 0,
+    "explain": "Red with vestigial is a recombinant type, absent under complete linkage.",
+    "ncert": "Nootan ISC Biotechnology XI, Ch 9, p.163"
+   },
+   {
+    "q": "Incomplete linkage occurs when linked genes are:",
+    "options": [
+     "Widely separated, so separation during crossing over is quite probable",
+     "Present in a single copy only",
+     "Extremely close together",
+     "On non-homologous chromosomes"
+    ],
+    "answer": 0,
+    "explain": "Wide separation makes crossing over between them likely.",
+    "ncert": "Nootan ISC Biotechnology XI, Ch 9, p.163"
+   },
+   {
+    "q": "Incomplete linkage has been observed in which set of organisms?",
+    "options": [
+     "Male Drosophila only",
+     "Bacteria and viruses",
+     "Sweet pea only",
+     "Maize, tomato, female Drosophila, mice, poultry and man"
+    ],
+    "answer": 3,
+    "explain": "Incomplete linkage is reported in all of these organisms.",
+    "ncert": "Nootan ISC Biotechnology XI, Ch 9, p.163"
+   },
+   {
+    "q": "In the Lathyrus example of incomplete linkage, the parental combinations were:",
+    "options": [
+     "Blue petal with long pollen, and red petal with round pollen",
+     "Only blue petal with long pollen",
+     "Blue petal with red petal, and long with round pollen",
+     "Blue petal with round pollen, and red petal with long pollen"
+    ],
+    "answer": 0,
+    "explain": "Blue-long and red-round were the parental combinations in Lathyrus.",
+    "ncert": "Nootan ISC Biotechnology XI, Ch 9, p.164"
+   },
+   {
+    "q": "When the Lathyrus F1 was back-crossed, the offspring included:",
+    "options": [
+     "No blue-petalled plants at all",
+     "Parental types plus some blue-round and red-long combinations",
+     "Only recombinant types",
+     "Only parental types"
+    ],
+    "answer": 1,
+    "explain": "Some recombinant combinations appeared along with the parental types.",
+    "ncert": "Nootan ISC Biotechnology XI, Ch 9, p.164"
+   },
+   {
+    "q": "Female Drosophila differs from male Drosophila in linkage because females show:",
+    "options": [
+     "Incomplete linkage, since crossing over can separate linked genes",
+     "Linkage only on one chromosome",
+     "No linkage at all",
+     "Complete linkage in all genes"
+    ],
+    "answer": 0,
+    "explain": "Crossing over in females allows incomplete linkage.",
+    "ncert": "Nootan ISC Biotechnology XI, Ch 9, p.163"
+   },
+   {
+    "q": "Crossing over is the exchange of segments between:",
+    "options": [
+     "Two non-homologous chromosomes in mitosis",
+     "A chromosome and a ribosome",
+     "Sister chromatids of different species",
+     "Homologous chromosomes during meiosis"
+    ],
+    "answer": 3,
+    "explain": "Homologous chromosomes exchange corresponding segments.",
+    "ncert": "Nootan ISC Biotechnology XI, Ch 9, p.164"
+   },
+   {
+    "q": "The pairing of homologous chromosomes at the start of meiotic prophase is called:",
+    "options": [
+     "Carcinogenesis",
+     "Synapsis",
+     "Segregation",
+     "Metastasis"
+    ],
+    "answer": 1,
+    "explain": "Pairing of homologues is synapsis.",
+    "ncert": "Nootan ISC Biotechnology XI, Ch 9, p.164"
+   },
+   {
+    "q": "Chiasmata are formed between homologous chromosomes at:",
+    "options": [
+     "Their crossing points, where the chromosomes twist around each other",
+     "The centromeres only",
+     "Points where DNA is destroyed",
+     "The ends of the spindle fibres"
+    ],
+    "answer": 0,
+    "explain": "Chiasmata mark the crossing points of homologues.",
+    "ncert": "Nootan ISC Biotechnology XI, Ch 9, p.164"
+   },
+   {
+    "q": "Each gamete carries a haploid set, so the zygote formed at fertilisation is:",
+    "options": [
+     "Haploid",
+     "Diploid, with one maternal and one paternal chromosome in each pair",
+     "Without homologous pairs",
+     "Triploid in all cases"
+    ],
+    "answer": 1,
+    "explain": "Fusion of two haploid gametes restores the diploid number.",
+    "ncert": "Nootan ISC Biotechnology XI, Ch 9, p.164"
+   },
+   {
+    "q": "The two members of a chromosome pair in a somatic cell are called homologous because they are:",
+    "options": [
+     "Joined permanently at the centromere",
+     "Both inherited from the mother",
+     "Identical copies made in the same gamete",
+     "Similar in number, size and form, one maternal and one paternal"
+    ],
+    "answer": 3,
+    "explain": "Homologues match in size and form, one from each parent.",
+    "ncert": "Nootan ISC Biotechnology XI, Ch 9, p.164"
+   },
+   {
+    "q": "Pairing of homologous chromosomes begins during:",
+    "options": [
+     "Metaphase of mitosis",
+     "Fertilisation",
+     "Prophase of the first reductional division of meiosis",
+     "Interphase of somatic cells"
+    ],
+    "answer": 2,
+    "explain": "Synapsis occurs in early meiotic prophase.",
+    "ncert": "Nootan ISC Biotechnology XI, Ch 9, p.164"
+   },
+   {
+    "q": "When homologues separate after crossing over, each resulting chromosome may be:",
+    "options": [
+     "Without any genes",
+     "Entirely new DNA made from scratch",
+     "Partly maternal and partly paternal in its gene content",
+     "Doubled in chromosome number"
+    ],
+    "answer": 2,
+    "explain": "Exchange makes recombinant chromosomes of mixed origin.",
+    "ncert": "Nootan ISC Biotechnology XI, Ch 9, p.164"
+   },
+   {
+    "q": "Crossing over is important in living organisms because it:",
+    "options": [
+     "Keeps every gene combination unchanged",
+     "Stops gamete formation",
+     "Produces new combinations of characteristics",
+     "Prevents all variation"
+    ],
+    "answer": 2,
+    "explain": "Recombination creates new trait combinations.",
+    "ncert": "Nootan ISC Biotechnology XI, Ch 9, p.164"
+   },
+   {
+    "q": "By estimating crossing-over frequency, Morgan was able to plot the positions of:",
+    "options": [
+     "Only 4 genes",
+     "All human genes",
+     "Genes in sweet pea only",
+     "Over 400 genes in Drosophila"
+    ],
+    "answer": 3,
+    "explain": "Morgan mapped over 400 Drosophila genes.",
+    "ncert": "Nootan ISC Biotechnology XI, Ch 9, p.164"
+   },
+   {
+    "q": "A chromosome map (gene map) is a graphic representation of:",
+    "options": [
+     "The relative positions and relative distances of genes on a chromosome",
+     "Protein structures in a chromosome",
+     "The exact DNA sequence of a chromosome",
+     "The shape of a cell nucleus"
+    ],
+    "answer": 0,
+    "explain": "It shows gene order and relative spacing.",
+    "ncert": "Nootan ISC Biotechnology XI, Ch 9, p.164"
+   },
+   {
+    "q": "A gene map is compared to a road map because it shows relative distances:",
+    "options": [
+     "In kilometres",
+     "Without giving the exact physical mileage",
+     "Only for roads between cities",
+     "With exact distances in base pairs"
+    ],
+    "answer": 1,
+    "explain": "Like a road map, it gives relative, not exact, distances.",
+    "ncert": "Nootan ISC Biotechnology XI, Ch 9, p.164"
+   },
+   {
+    "q": "Morgan's hypothesis states that crossing-over frequency between two genes is:",
+    "options": [
+     "Directly proportional to the physical distance between them",
+     "Unrelated to distance",
+     "Inversely proportional to their distance",
+     "Always equal to 1 percent"
+    ],
+    "answer": 0,
+    "explain": "More distance means more crossing over.",
+    "ncert": "Nootan ISC Biotechnology XI, Ch 9, p.164"
+   },
+   {
+    "q": "Two genes show 7 percent recombination. Their map distance is:",
+    "options": [
+     "7 centimorgans",
+     "0.7 centimorgans",
+     "70 centimorgans",
+     "7 base pairs"
+    ],
+    "answer": 0,
+    "explain": "One percent recombination equals one map unit or centimorgan.",
+    "ncert": "Nootan ISC Biotechnology XI, Ch 9, p.164"
+   },
+   {
+    "q": "Genes A, B and C lie on one chromosome with A-B = 10 percent and B-C = 15 percent recombination. The A-C distance is:",
+    "options": [
+     "150 percent",
+     "10 percent, with C between A and B",
+     "25 percent, with B between A and C",
+     "5 percent, with A between B and C"
+    ],
+    "answer": 2,
+    "explain": "The distances add: 10 + 15 = 25, so B lies in the middle.",
+    "ncert": "Nootan ISC Biotechnology XI, Ch 9, p.164"
+   },
+   {
+    "q": "In a cross, 30 of 1000 offspring are recombinant for two genes. The map distance is:",
+    "options": [
+     "97 centimorgans",
+     "0.3 centimorgans",
+     "30 centimorgans",
+     "3 centimorgans"
+    ],
+    "answer": 3,
+    "explain": "30/1000 = 3 percent recombination = 3 cM.",
+    "ncert": "Nootan ISC Biotechnology XI, Ch 9, p.164"
+   },
+   {
+    "q": "A test cross gives 45 recombinant offspring out of 300 total. Recombination frequency is:",
+    "options": [
+     "45 percent",
+     "6.7 percent",
+     "15 percent",
+     "85 percent"
+    ],
+    "answer": 2,
+    "explain": "45/300 x 100 = 15 percent.",
+    "ncert": "Nootan ISC Biotechnology XI, Ch 9, p.164"
+   },
+   {
+    "q": "Two genes are 12 cM apart. Among 500 offspring, about how many recombinants are expected?",
+    "options": [
+     "120",
+     "60",
+     "12",
+     "440"
+    ],
+    "answer": 1,
+    "explain": "12 percent of 500 is 60.",
+    "ncert": "Nootan ISC Biotechnology XI, Ch 9, p.164"
+   },
+   {
+    "q": "Distances are X-Y = 5 cM, Y-Z = 12 cM and X-Z = 17 cM. The gene in the middle is:",
+    "options": [
+     "X",
+     "None; they are on different chromosomes",
+     "Y",
+     "Z"
+    ],
+    "answer": 2,
+    "explain": "5 + 12 = 17, so Y lies between X and Z.",
+    "ncert": "Nootan ISC Biotechnology XI, Ch 9, p.164"
+   },
+   {
+    "q": "Distances are P-Q = 20 cM, Q-R = 8 cM and P-R = 12 cM. The correct order is:",
+    "options": [
+     "R-P-Q",
+     "Q-P-R",
+     "P-Q-R",
+     "P-R-Q"
+    ],
+    "answer": 3,
+    "explain": "P-R (12) + R-Q (8) = P-Q (20), so R is in the middle.",
+    "ncert": "Nootan ISC Biotechnology XI, Ch 9, p.164"
+   },
+   {
+    "q": "Gene pairs show recombination of 2, 9, 18 and 4 percent. Which pair is closest together?",
+    "options": [
+     "The pair with 2 percent recombination",
+     "The pair with 9 percent recombination",
+     "The pair with 18 percent recombination",
+     "All pairs are equally close"
+    ],
+    "answer": 0,
+    "explain": "The lowest recombination frequency means the smallest distance.",
+    "ncert": "Nootan ISC Biotechnology XI, Ch 9, p.164"
+   },
+   {
+    "q": "Which gene pair is expected to show the most crossing over?",
+    "options": [
+     "A pair 5 cM apart",
+     "A pair 30 cM apart",
+     "A pair showing complete linkage",
+     "A pair 1 cM apart"
+    ],
+    "answer": 1,
+    "explain": "Crossing over increases with distance between genes.",
+    "ncert": "Nootan ISC Biotechnology XI, Ch 9, p.164"
+   },
+   {
+    "q": "One limitation of chromosome maps is that they are:",
+    "options": [
+     "Accurate to a single base pair",
+     "Impossible to construct",
+     "Useful only in bacteria",
+     "Not very accurate"
+    ],
+    "answer": 3,
+    "explain": "Gene maps give approximate relative distances.",
+    "ncert": "Nootan ISC Biotechnology XI, Ch 9, p.164"
+   },
+   {
+    "q": "Recombination frequency is decreased in regions of:",
+    "options": [
+     "Heterochromatin",
+     "The cytoplasm",
+     "The nucleolus",
+     "Euchromatin only"
+    ],
+    "answer": 0,
+    "explain": "Heterochromatin lowers recombination frequency.",
+    "ncert": "Nootan ISC Biotechnology XI, Ch 9, p.164"
+   },
+   {
+    "q": "A crossover in one region affects a nearby region by:",
+    "options": [
+     "Reducing the frequency of another crossover nearby",
+     "Guaranteeing a second crossover",
+     "Preventing synapsis",
+     "Doubling the chromosome number"
+    ],
+    "answer": 0,
+    "explain": "One crossover reduces the chance of a nearby second crossover.",
+    "ncert": "Nootan ISC Biotechnology XI, Ch 9, p.164"
+   },
+   {
+    "q": "Towards the ends of chromosomes, recombination frequency generally:",
+    "options": [
+     "Stays exactly 1 percent",
+     "Increases",
+     "Becomes negative",
+     "Falls to zero"
+    ],
+    "answer": 1,
+    "explain": "Recombination is more frequent near chromosome ends.",
+    "ncert": "Nootan ISC Biotechnology XI, Ch 9, p.164"
+   },
+   {
+    "q": "Chromosome maps confirm that genes on a chromosome occur:",
+    "options": [
+     "Only at the centromere",
+     "In the cytoplasm",
+     "Scattered randomly through the cell",
+     "In a linear order"
+    ],
+    "answer": 3,
+    "explain": "Maps support the linear arrangement of genes.",
+    "ncert": "Nootan ISC Biotechnology XI, Ch 9, p.164"
+   },
+   {
+    "q": "Gene mapping shows that each gene occupies:",
+    "options": [
+     "No definite position",
+     "A fixed point or locus on its chromosome",
+     "The whole chromosome",
+     "A different chromosome in each generation"
+    ],
+    "answer": 1,
+    "explain": "Genes sit at fixed loci.",
+    "ncert": "Nootan ISC Biotechnology XI, Ch 9, p.164"
+   },
+   {
+    "q": "A practical use of chromosome maps in genetics is to:",
+    "options": [
+     "Sequence every protein directly",
+     "Measure blood pressure",
+     "Count ribosomes in a cell",
+     "Locate genes on specific chromosomes"
+    ],
+    "answer": 3,
+    "explain": "Maps help assign genes to particular chromosomes.",
+    "ncert": "Nootan ISC Biotechnology XI, Ch 9, p.164"
+   },
+   {
+    "q": "Knowing gene positions and distances helps a breeder to:",
+    "options": [
+     "Stop crossing over completely",
+     "Guarantee identical offspring",
+     "Predict dihybrid and trihybrid cross results and plan breeding programmes",
+     "Change chromosome number at will"
+    ],
+    "answer": 2,
+    "explain": "Map data let breeders predict recombination chances and outcomes.",
+    "ncert": "Nootan ISC Biotechnology XI, Ch 9, p.164"
+   },
+   {
+    "q": "Cancer begins when cells:",
+    "options": [
+     "Always undergo apoptosis",
+     "Divide uncontrollably and form a tumour",
+     "Stop dividing permanently",
+     "Lose their nucleus"
+    ],
+    "answer": 1,
+    "explain": "Cancer results from uncontrolled cell division that forms a tumour.",
+    "ncert": "Nootan ISC Biotechnology XI, Ch 9, p.164"
+   },
+   {
+    "q": "Metastasis refers to:",
+    "options": [
+     "Programmed cell death",
+     "Formation of new blood vessels",
+     "Repair of damaged DNA",
+     "Spread of cancer cells to distant sites via blood or lymph"
+    ],
+    "answer": 3,
+    "explain": "Metastasis is the spread of malignant cells to distant parts of the body.",
+    "ncert": "Nootan ISC Biotechnology XI, Ch 9, p.165"
+   },
+   {
+    "q": "An oncogene is best described as:",
+    "options": [
+     "A mutated proto-oncogene that is permanently switched ON",
+     "A gene that repairs all DNA damage",
+     "A gene found only in viruses",
+     "A gene that causes apoptosis"
+    ],
+    "answer": 0,
+    "explain": "Mutation converts a normal proto-oncogene into an oncogene that constantly promotes growth.",
+    "ncert": "Nootan ISC Biotechnology XI, Ch 9, p.165"
+   },
+   {
+    "q": "Apoptosis is:",
+    "options": [
+     "Uncontrolled cell division",
+     "Spread of tumour cells",
+     "Programmed cell death",
+     "Formation of blood vessels"
+    ],
+    "answer": 2,
+    "explain": "Apoptosis is the orderly, programmed death of a cell.",
+    "ncert": "Nootan ISC Biotechnology XI, Ch 9, p.165"
+   },
+   {
+    "q": "Assertion (A): Loss of a tumour suppressor gene can lead to cancer. Reason (R): Tumour suppressor genes act as brakes on cell division, so losing them removes growth control.",
+    "options": [
+     "A and R are true and R explains A",
+     "A and R are true but R does not explain A",
+     "A is true but R is false",
+     "A is false but R is true"
+    ],
+    "answer": 0,
+    "explain": "Removing the braking action of tumour suppressors permits uncontrolled division.",
+    "ncert": "Nootan ISC Biotechnology XI, Ch 9, p.165"
+   },
+   {
+    "q": "Assertion (A): Chemotherapy mainly targets rapidly dividing cells. Reason (R): Chemotherapy affects only cancer cells and never harms normal cells.",
+    "options": [
+     "A is true but R is false",
+     "A and R are true and R explains A",
+     "A and R are true but R does not explain A",
+     "A is false but R is true"
+    ],
+    "answer": 0,
+    "explain": "Chemotherapy also affects normal rapidly dividing cells, causing side effects.",
+    "ncert": "Nootan ISC Biotechnology XI, Ch 9, p.165"
+   },
+   {
+    "q": "Which statements are correct? I. Proto-oncogenes normally promote controlled growth. II. Tumour suppressor genes restrain cell division. III. Oncogenes result from loss of both copies of a gene.",
+    "options": [
+     "I, II and III",
+     "II and III only",
+     "I and II only",
+     "I only"
+    ],
+    "answer": 2,
+    "explain": "Oncogenes are gain-of-function mutations, while tumour suppressors restrain division.",
+    "ncert": "Nootan ISC Biotechnology XI, Ch 9, p.165"
+   },
+   {
+    "q": "Which statements about cancer diagnosis are correct? I. Biopsy examines tissue microscopically. II. CT, MRI and PET scans image tumours. III. Tumour markers in blood tests can aid diagnosis.",
+    "options": [
+     "I, II and III",
+     "I and II only",
+     "II and III only",
+     "I only"
+    ],
+    "answer": 0,
+    "explain": "Biopsy, imaging and tumour-marker blood tests all contribute to diagnosis.",
+    "ncert": "Nootan ISC Biotechnology XI, Ch 9, p.165"
+   },
+   {
+    "q": "In a healthy body, cells divide in a manner that is:",
+    "options": [
+     "Uncontrolled and continuous",
+     "Controlled and organised",
+     "Stopped permanently after birth",
+     "Random and purposeless"
+    ],
+    "answer": 1,
+    "explain": "Normal division is controlled and organised.",
+    "ncert": "Nootan ISC Biotechnology XI, Ch 9, p.164"
+   },
+   {
+    "q": "After normal cell division, cells usually undergo differentiation to:",
+    "options": [
+     "Lose all their genes",
+     "Become identical stem cells forever",
+     "Form a tumour",
+     "Form specialised cells that perform specific functions"
+    ],
+    "answer": 3,
+    "explain": "Differentiation produces specialised functional cells.",
+    "ncert": "Nootan ISC Biotechnology XI, Ch 9, p.164"
+   },
+   {
+    "q": "Cyclins are proteins that regulate the cell cycle by working with:",
+    "options": [
+     "Cyclin-dependent kinases (cdks)",
+     "Antibodies",
+     "Ribosomes",
+     "Restriction enzymes"
+    ],
+    "answer": 0,
+    "explain": "Cyclins act together with cdks.",
+    "ncert": "Nootan ISC Biotechnology XI, Ch 9, p.164"
+   },
+   {
+    "q": "Cyclin-dependent kinases (cdks) are best described as:",
+    "options": [
+     "Proteins found only in viruses",
+     "Enzymes that help control the cell cycle",
+     "Genes that cause cancer",
+     "Hormones that block division"
+    ],
+    "answer": 1,
+    "explain": "Cdks are enzymes controlling cell-cycle progress.",
+    "ncert": "Nootan ISC Biotechnology XI, Ch 9, p.164"
+   },
+   {
+    "q": "One important cell-cycle checkpoint lies between which phases?",
+    "options": [
+     "S and cytokinesis only",
+     "G1 and S phases",
+     "M and G0 only",
+     "Prophase and metaphase"
+    ],
+    "answer": 1,
+    "explain": "A checkpoint operates between G1 and S.",
+    "ncert": "Nootan ISC Biotechnology XI, Ch 9, p.164"
+   },
+   {
+    "q": "The second checkpoint named in the chapter lies between:",
+    "options": [
+     "G2 and M phases",
+     "S and G1 phases",
+     "M and S phases",
+     "G1 and G2 phases"
+    ],
+    "answer": 0,
+    "explain": "A checkpoint also operates between G2 and M.",
+    "ncert": "Nootan ISC Biotechnology XI, Ch 9, p.164"
+   },
+   {
+    "q": "When checkpoint control fails, cells may continue dividing:",
+    "options": [
+     "Only once and then stop forever",
+     "And immediately die in all cases",
+     "Into specialised cells faster than normal",
+     "Without proper differentiation, leading to uncontrolled growth"
+    ],
+    "answer": 3,
+    "explain": "Checkpoint failure permits division without proper differentiation.",
+    "ncert": "Nootan ISC Biotechnology XI, Ch 9, p.164"
+   },
+   {
+    "q": "Uncontrolled cell growth forming a mass is called a:",
+    "options": [
+     "Tumour or neoplasm",
+     "Linkage group",
+     "Plasmid",
+     "Chiasma"
+    ],
+    "answer": 0,
+    "explain": "A tumour, or neoplasm, results from uncontrolled growth.",
+    "ncert": "Nootan ISC Biotechnology XI, Ch 9, p.164"
+   },
+   {
+    "q": "A growing tumour can interfere with body function by:",
+    "options": [
+     "Compressing surrounding tissues",
+     "Strengthening nerve signals",
+     "Repairing damaged cells",
+     "Improving blood supply to organs"
+    ],
+    "answer": 0,
+    "explain": "Tumours compress the tissues around them.",
+    "ncert": "Nootan ISC Biotechnology XI, Ch 9, p.165"
+   },
+   {
+    "q": "Tumours may block which of the following in neighbouring tissues?",
+    "options": [
+     "Only the movement of ribosomes",
+     "Pollen formation",
+     "Photosynthesis",
+     "Blood flow or nerve signals"
+    ],
+    "answer": 3,
+    "explain": "They can block blood flow and nerve signals.",
+    "ncert": "Nootan ISC Biotechnology XI, Ch 9, p.165"
+   },
+   {
+    "q": "As a tumour grows, it may eventually:",
+    "options": [
+     "Restore normal differentiation",
+     "Damage or kill normal cells around it",
+     "Turn into healthy tissue",
+     "Shrink by itself in every case"
+    ],
+    "answer": 1,
+    "explain": "Tumour growth damages or kills normal cells.",
+    "ncert": "Nootan ISC Biotechnology XI, Ch 9, p.165"
+   },
+   {
+    "q": "Cancer cells detach from the original site and form secondary tumours elsewhere. This spread is called:",
+    "options": [
+     "Metastasis",
+     "Differentiation",
+     "Carcinogenesis",
+     "Synapsis"
+    ],
+    "answer": 0,
+    "explain": "Spread to distant sites is metastasis.",
+    "ncert": "Nootan ISC Biotechnology XI, Ch 9, p.165"
+   },
+   {
+    "q": "Cancer usually develops:",
+    "options": [
+     "Only in old age with no other cause",
+     "Only because of one external factor",
+     "Gradually, through both internal and external factors",
+     "Instantly from a single healthy cell division"
+    ],
+    "answer": 2,
+    "explain": "Cancer develops gradually from internal and external factors.",
+    "ncert": "Nootan ISC Biotechnology XI, Ch 9, p.165"
+   },
+   {
+    "q": "The process by which a cancer forms is called:",
+    "options": [
+     "Linkage",
+     "Apoptosis",
+     "Metastasis",
+     "Carcinogenesis"
+    ],
+    "answer": 3,
+    "explain": "Cancer formation is carcinogenesis.",
+    "ncert": "Nootan ISC Biotechnology XI, Ch 9, p.165"
+   },
+   {
+    "q": "Substances that can cause cancer are known as:",
+    "options": [
+     "Carcinogens",
+     "Tumour markers",
+     "Cyclins",
+     "Oncogenes"
+    ],
+    "answer": 0,
+    "explain": "Cancer-causing substances are carcinogens.",
+    "ncert": "Nootan ISC Biotechnology XI, Ch 9, p.165"
+   },
+   {
+    "q": "The most widely accepted cause of cancer is mutation in genes that:",
+    "options": [
+     "Control eye colour only",
+     "Determine blood group",
+     "Make ribosomes",
+     "Regulate cell division"
+    ],
+    "answer": 3,
+    "explain": "Mutations in division-regulating genes cause cancer.",
+    "ncert": "Nootan ISC Biotechnology XI, Ch 9, p.165"
+   },
+   {
+    "q": "Mutations leading to cancer may arise due to:",
+    "options": [
+     "A balanced diet",
+     "Environmental exposure or increased chances of mutation with age",
+     "Normal differentiation alone",
+     "Crossing over in every cell"
+    ],
+    "answer": 1,
+    "explain": "Exposure and ageing both raise mutation chances.",
+    "ncert": "Nootan ISC Biotechnology XI, Ch 9, p.165"
+   },
+   {
+    "q": "Which radiations are named as contributors to cancer development?",
+    "options": [
+     "Only radio waves",
+     "Only visible light",
+     "Sound waves",
+     "X-rays, ultraviolet rays and radioactive substances"
+    ],
+    "answer": 3,
+    "explain": "X-rays, UV and radioactive substances can contribute.",
+    "ncert": "Nootan ISC Biotechnology XI, Ch 9, p.165"
+   },
+   {
+    "q": "Which harmful chemicals are given as examples that increase cancer risk?",
+    "options": [
+     "Oxygen and nitrogen",
+     "Calcium and iron",
+     "Asbestos and benzene",
+     "Glucose and starch"
+    ],
+    "answer": 2,
+    "explain": "Asbestos and benzene are named chemical carcinogens.",
+    "ncert": "Nootan ISC Biotechnology XI, Ch 9, p.165"
+   },
+   {
+    "q": "Besides radiation and chemicals, which biological factor can contribute to cancer?",
+    "options": [
+     "Bacterial photosynthesis",
+     "Fungal spores in soil only",
+     "Normal gut bacteria in all cases",
+     "Viral infections"
+    ],
+    "answer": 3,
+    "explain": "Some viral infections contribute to cancer development.",
+    "ncert": "Nootan ISC Biotechnology XI, Ch 9, p.165"
+   },
+   {
+    "q": "A person may be at higher cancer risk from birth because of:",
+    "options": [
+     "A larger number of linkage groups",
+     "Complete linkage of all genes",
+     "Inherited genetic susceptibility",
+     "Extra cyclins in food"
+    ],
+    "answer": 2,
+    "explain": "Inherited susceptibility raises cancer risk.",
+    "ncert": "Nootan ISC Biotechnology XI, Ch 9, p.165"
+   },
+   {
+    "q": "A long lifespan increases cancer risk mainly because:",
+    "options": [
+     "Tumours cannot form in old cells",
+     "Cells stop dividing completely",
+     "There is more time for mutations to accumulate",
+     "Checkpoints become stronger"
+    ],
+    "answer": 2,
+    "explain": "Longer life means more chance for mutations to occur.",
+    "ncert": "Nootan ISC Biotechnology XI, Ch 9, p.165"
+   },
+   {
+    "q": "Proto-oncogenes are normal genes that play a role in:",
+    "options": [
+     "Promoting cell growth and division",
+     "Repairing every mutation",
+     "Producing antibodies",
+     "Stopping all cell division"
+    ],
+    "answer": 0,
+    "explain": "Proto-oncogenes normally promote growth and division.",
+    "ncert": "Nootan ISC Biotechnology XI, Ch 9, p.165"
+   },
+   {
+    "q": "Proto-oncogenes help cells divide by providing:",
+    "options": [
+     "Hormones from other organisms",
+     "Instructions to form chiasmata",
+     "Signals that always kill the cell",
+     "Positive growth signals"
+    ],
+    "answer": 3,
+    "explain": "They give positive signals for division.",
+    "ncert": "Nootan ISC Biotechnology XI, Ch 9, p.165"
+   },
+   {
+    "q": "Besides promoting division, some proto-oncogenes also help regulate:",
+    "options": [
+     "Blood clotting only",
+     "Cell death",
+     "Linkage groups",
+     "Pollen shape"
+    ],
+    "answer": 1,
+    "explain": "Some proto-oncogenes also regulate cell death.",
+    "ncert": "Nootan ISC Biotechnology XI, Ch 9, p.165"
+   },
+   {
+    "q": "When a proto-oncogene mutates and becomes overactive, it is called an:",
+    "options": [
+     "Carcinogen",
+     "Tumour suppressor gene",
+     "Checkpoint gene",
+     "Oncogene"
+    ],
+    "answer": 3,
+    "explain": "Mutated, overactive proto-oncogenes are oncogenes.",
+    "ncert": "Nootan ISC Biotechnology XI, Ch 9, p.165"
+   },
+   {
+    "q": "Oncogenes have the ability to transform:",
+    "options": [
+     "Plant cells into animal cells",
+     "Cancerous cells into normal cells",
+     "Gametes into somatic cells",
+     "Normal cells into cancerous cells"
+    ],
+    "answer": 3,
+    "explain": "Oncogenes convert normal cells into cancerous ones.",
+    "ncert": "Nootan ISC Biotechnology XI, Ch 9, p.165"
+   },
+   {
+    "q": "The activity of an oncogene in a cell can lead directly to:",
+    "options": [
+     "Programmed cell death in all cases",
+     "Complete linkage",
+     "Normal differentiation",
+     "Tumour formation"
+    ],
+    "answer": 3,
+    "explain": "Oncogenes can cause tumour formation.",
+    "ncert": "Nootan ISC Biotechnology XI, Ch 9, p.165"
+   },
+   {
+    "q": "Oncogenes were first discovered in:",
+    "options": [
+     "Bacteria in soil",
+     "Plant chloroplasts",
+     "Human red blood cells",
+     "Tumour-causing viruses, especially RNA viruses called retroviruses"
+    ],
+    "answer": 3,
+    "explain": "They were first found in tumour-causing retroviruses.",
+    "ncert": "Nootan ISC Biotechnology XI, Ch 9, p.165"
+   },
+   {
+    "q": "The Rous Sarcoma Virus (RSV), linked to oncogene discovery, was identified in:",
+    "options": [
+     "1953",
+     "1911",
+     "1906",
+     "1910"
+    ],
+    "answer": 1,
+    "explain": "RSV dates to 1911.",
+    "ncert": "Nootan ISC Biotechnology XI, Ch 9, p.165"
+   },
+   {
+    "q": "Rous Sarcoma Virus is capable of:",
+    "options": [
+     "Preventing all cancers",
+     "Causing crossing over",
+     "Repairing DNA",
+     "Inducing tumours"
+    ],
+    "answer": 3,
+    "explain": "RSV can induce tumours.",
+    "ncert": "Nootan ISC Biotechnology XI, Ch 9, p.165"
+   },
+   {
+    "q": "The scientist associated with the Rous Sarcoma Virus work is:",
+    "options": [
+     "Bateson",
+     "Sutton",
+     "T. H. Morgan",
+     "Peyton Rous"
+    ],
+    "answer": 3,
+    "explain": "Peyton Rous is associated with RSV.",
+    "ncert": "Nootan ISC Biotechnology XI, Ch 9, p.165"
+   },
+   {
+    "q": "J. Michael Bishop demonstrated that genes similar to viral oncogenes are:",
+    "options": [
+     "Present in normal cells",
+     "Present only in cancer cells",
+     "Found only in viruses",
+     "Absent from all animal cells"
+    ],
+    "answer": 0,
+    "explain": "Bishop showed similar genes exist in normal cells.",
+    "ncert": "Nootan ISC Biotechnology XI, Ch 9, p.165"
+   },
+   {
+    "q": "Harold Varmus and J. Michael Bishop called the oncogenes present in normal cells:",
+    "options": [
+     "Viral oncogenes (v-onc genes)",
+     "Tumour suppressor genes",
+     "Cellular oncogenes (c-onc genes)",
+     "Carcinogens"
+    ],
+    "answer": 2,
+    "explain": "Cellular oncogenes are termed c-onc genes.",
+    "ncert": "Nootan ISC Biotechnology XI, Ch 9, p.165"
+   },
+   {
+    "q": "Oncogenes carried by viruses are called:",
+    "options": [
+     "cdk genes",
+     "c-onc genes",
+     "Linkage genes",
+     "v-onc genes"
+    ],
+    "answer": 3,
+    "explain": "Viral oncogenes are v-onc genes.",
+    "ncert": "Nootan ISC Biotechnology XI, Ch 9, p.165"
+   },
+   {
+    "q": "A structural feature of v-onc genes is that they:",
+    "options": [
+     "Contain both exons and introns",
+     "Are made of protein",
+     "Lack introns",
+     "Occur only in plasmids"
+    ],
+    "answer": 2,
+    "explain": "v-onc genes lack introns.",
+    "ncert": "Nootan ISC Biotechnology XI, Ch 9, p.165"
+   },
+   {
+    "q": "In contrast to v-onc genes, c-onc genes contain:",
+    "options": [
+     "Both exons and introns",
+     "No exons",
+     "No DNA at all",
+     "Only introns"
+    ],
+    "answer": 0,
+    "explain": "c-onc genes have exons and introns.",
+    "ncert": "Nootan ISC Biotechnology XI, Ch 9, p.165"
+   },
+   {
+    "q": "Certain DNA viruses contribute to cancer by:",
+    "options": [
+     "Blocking all host genes permanently",
+     "Integrating their genetic material into the host cell",
+     "Destroying the host nucleus at once",
+     "Forming linkage groups"
+    ],
+    "answer": 1,
+    "explain": "DNA viruses can integrate into host DNA.",
+    "ncert": "Nootan ISC Biotechnology XI, Ch 9, p.165"
+   },
+   {
+    "q": "SV40 virus can cause transformation of a cell by:",
+    "options": [
+     "Producing cyclins",
+     "Inserting part of its genome into the host DNA",
+     "Stopping meiosis",
+     "Removing the host chromosomes"
+    ],
+    "answer": 1,
+    "explain": "SV40 inserts part of its genome into host DNA.",
+    "ncert": "Nootan ISC Biotechnology XI, Ch 9, p.165"
+   },
+   {
+    "q": "When a DNA virus infects permissive cells, the virus:",
+    "options": [
+     "Integrates and always causes cancer",
+     "Remains harmless as a plasmid forever",
+     "Stops replicating immediately",
+     "Multiplies and eventually causes cell death"
+    ],
+    "answer": 3,
+    "explain": "In permissive cells the virus multiplies and kills the cell.",
+    "ncert": "Nootan ISC Biotechnology XI, Ch 9, p.165"
+   },
+   {
+    "q": "In non-permissive cells, viral DNA may:",
+    "options": [
+     "Always be destroyed at once",
+     "Become part of the host genome and lead to abnormal cell growth",
+     "Prevent any further division",
+     "Turn into a chromosome of the host species"
+    ],
+    "answer": 1,
+    "explain": "Integrated viral DNA can drive abnormal growth.",
+    "ncert": "Nootan ISC Biotechnology XI, Ch 9, p.165"
+   },
+   {
+    "q": "Papillomaviruses contain genetic material in the form of:",
+    "options": [
+     "Double-stranded circular DNA",
+     "Linear double-stranded RNA",
+     "Single-stranded RNA only",
+     "Protein without DNA"
+    ],
+    "answer": 0,
+    "explain": "Papillomaviruses have double-stranded circular DNA.",
+    "ncert": "Nootan ISC Biotechnology XI, Ch 9, p.165"
+   },
+   {
+    "q": "Papillomaviruses in host cells usually:",
+    "options": [
+     "Kill every infected cell",
+     "Remain harmless and exist as plasmids",
+     "Integrate into every chromosome",
+     "Always cause cancer immediately"
+    ],
+    "answer": 1,
+    "explain": "They usually stay harmless as plasmids.",
+    "ncert": "Nootan ISC Biotechnology XI, Ch 9, p.165"
+   },
+   {
+    "q": "Papillomavirus DNA becomes dangerous when it:",
+    "options": [
+     "Stops replicating",
+     "Integrates into the host chromosome and disrupts regulation of cell division",
+     "Is removed from the cell",
+     "Stays as a plasmid"
+    ],
+    "answer": 1,
+    "explain": "Integration can disturb division control and lead to cancer.",
+    "ncert": "Nootan ISC Biotechnology XI, Ch 9, p.165"
+   },
+   {
+    "q": "Tumour suppressor genes act as regulators that:",
+    "options": [
+     "Control and restrain cell division",
+     "Cause metastasis directly",
+     "Promote unlimited division",
+     "Produce carcinogens"
+    ],
+    "answer": 0,
+    "explain": "They restrain and control division.",
+    "ncert": "Nootan ISC Biotechnology XI, Ch 9, p.165"
+   },
+   {
+    "q": "The products of tumour suppressor genes:",
+    "options": [
+     "Act as growth hormones",
+     "Inhibit cell division until division is required",
+     "Force cells to divide continuously",
+     "Destroy neighbouring cells"
+    ],
+    "answer": 1,
+    "explain": "Their products hold back division until it is needed.",
+    "ncert": "Nootan ISC Biotechnology XI, Ch 9, p.165"
+   },
+   {
+    "q": "Tumour suppressor genes ensure that cells divide:",
+    "options": [
+     "Never, even for repair",
+     "At all times",
+     "Only during meiosis",
+     "Only when necessary"
+    ],
+    "answer": 3,
+    "explain": "They permit division only when necessary.",
+    "ncert": "Nootan ISC Biotechnology XI, Ch 9, p.165"
+   },
+   {
+    "q": "Tumour suppressor control stops cell division when there is:",
+    "options": [
+     "A healthy neighbouring cell",
+     "Plenty of nutrients",
+     "A normal checkpoint signal to proceed",
+     "DNA damage or a lack of growth signals"
+    ],
+    "answer": 3,
+    "explain": "Damage or missing growth signals halt division.",
+    "ncert": "Nootan ISC Biotechnology XI, Ch 9, p.165"
+   },
+   {
+    "q": "Cancer can develop from tumour suppressor genes when they:",
+    "options": [
+     "Are copied into a virus",
+     "Move to another chromosome in every cell",
+     "Lose their function",
+     "Gain extra function"
+    ],
+    "answer": 2,
+    "explain": "Loss of suppressor function removes growth control.",
+    "ncert": "Nootan ISC Biotechnology XI, Ch 9, p.165"
+   },
+   {
+    "q": "Oncogenes and tumour suppressor genes differ because oncogenes usually act by:",
+    "options": [
+     "Lost function, while suppressors gain function",
+     "Both preventing division",
+     "Both acting only in viruses",
+     "Gained function, while tumour suppressor loss removes a brake on division"
+    ],
+    "answer": 3,
+    "explain": "Oncogenes are gain-of-function; suppressor loss removes restraint.",
+    "ncert": "Nootan ISC Biotechnology XI, Ch 9, p.165"
+   },
+   {
+    "q": "Cancer diagnosis is best described as a step-by-step process to:",
+    "options": [
+     "Measure linkage distances",
+     "Detect and confirm abnormal or cancerous cells in the body",
+     "Treat the tumour directly",
+     "Prevent all mutations"
+    ],
+    "answer": 1,
+    "explain": "Diagnosis detects and confirms cancerous cells.",
+    "ncert": "Nootan ISC Biotechnology XI, Ch 9, p.165"
+   },
+   {
+    "q": "Diagnosis usually begins with a physical examination checking for:",
+    "options": [
+     "Chiasmata",
+     "Unusual lumps or swelling",
+     "Linkage groups",
+     "Gene order"
+    ],
+    "answer": 1,
+    "explain": "Examination looks for lumps and swelling.",
+    "ncert": "Nootan ISC Biotechnology XI, Ch 9, p.165"
+   },
+   {
+    "q": "Symptoms that may prompt cancer investigation include:",
+    "options": [
+     "Weight loss and fatigue",
+     "Faster wound healing",
+     "Better eyesight",
+     "Improved appetite and energy"
+    ],
+    "answer": 0,
+    "explain": "Weight loss and fatigue are warning symptoms.",
+    "ncert": "Nootan ISC Biotechnology XI, Ch 9, p.165"
+   },
+   {
+    "q": "Imaging techniques used to locate tumours and judge their size and spread include:",
+    "options": [
+     "Microscopy of pollen",
+     "Only blood pressure measurement",
+     "X-rays, CT scans, MRI and PET scans",
+     "Only a stethoscope"
+    ],
+    "answer": 2,
+    "explain": "Imaging shows tumour location, size and spread.",
+    "ncert": "Nootan ISC Biotechnology XI, Ch 9, p.165"
+   },
+   {
+    "q": "Laboratory blood tests in cancer diagnosis help by detecting:",
+    "options": [
+     "Centimorgans",
+     "Tumour markers that may indicate cancer",
+     "Chiasmata",
+     "Linkage groups"
+    ],
+    "answer": 1,
+    "explain": "Blood tests can reveal tumour markers.",
+    "ncert": "Nootan ISC Biotechnology XI, Ch 9, p.165"
+   },
+   {
+    "q": "The most important and confirmatory step in cancer diagnosis is:",
+    "options": [
+     "Checking body temperature",
+     "Measuring weight",
+     "Biopsy, examining a small tissue sample under a microscope",
+     "Physical examination alone"
+    ],
+    "answer": 2,
+    "explain": "Biopsy confirms cancer by microscopic tissue examination.",
+    "ncert": "Nootan ISC Biotechnology XI, Ch 9, p.165"
+   },
+   {
+    "q": "In a biopsy, the doctor takes:",
+    "options": [
+     "A sample of hair only",
+     "An X-ray image",
+     "A small sample of tissue from the suspected area",
+     "Blood from a vein only"
+    ],
+    "answer": 2,
+    "explain": "A tissue sample is taken from the suspected area.",
+    "ncert": "Nootan ISC Biotechnology XI, Ch 9, p.165"
+   },
+   {
+    "q": "Endoscopy helps in diagnosis by:",
+    "options": [
+     "Blocking hormones",
+     "Directly observing internal organs with a flexible tube fitted with a camera",
+     "Killing cancer cells with rays",
+     "Measuring recombination frequency"
+    ],
+    "answer": 1,
+    "explain": "Endoscopy views internal organs directly.",
+    "ncert": "Nootan ISC Biotechnology XI, Ch 9, p.165"
+   },
+   {
+    "q": "The choice of cancer treatment depends mainly on:",
+    "options": [
+     "The type, stage and location of the disease",
+     "The patient's linkage groups",
+     "The number of chromosomes",
+     "Flower colour traits"
+    ],
+    "answer": 0,
+    "explain": "Treatment is chosen by type, stage and location.",
+    "ncert": "Nootan ISC Biotechnology XI, Ch 9, p.165"
+   },
+   {
+    "q": "Surgery is used in cancer treatment to:",
+    "options": [
+     "Spread cancer cells",
+     "Remove the tumour, especially when it is localised in early stages",
+     "Block hormones",
+     "Help the immune system"
+    ],
+    "answer": 1,
+    "explain": "Surgery removes a localised tumour.",
+    "ncert": "Nootan ISC Biotechnology XI, Ch 9, p.165"
+   },
+   {
+    "q": "Radiation therapy destroys cancer cells in a targeted area using:",
+    "options": [
+     "Drugs taken by mouth",
+     "Hormone blockers",
+     "High-energy rays",
+     "The patient's immune cells"
+    ],
+    "answer": 2,
+    "explain": "Radiation uses high-energy rays on the target area.",
+    "ncert": "Nootan ISC Biotechnology XI, Ch 9, p.165"
+   },
+   {
+    "q": "Chemotherapy works by using drugs that:",
+    "options": [
+     "Only block hormones",
+     "Kill rapidly dividing cells, though some normal cells may also be affected",
+     "Remove the tumour surgically",
+     "Act only on one specific molecule with no side effects"
+    ],
+    "answer": 1,
+    "explain": "Chemotherapy targets rapidly dividing cells.",
+    "ncert": "Nootan ISC Biotechnology XI, Ch 9, p.165"
+   },
+   {
+    "q": "Hormone therapy is used in certain cancers such as breast and prostate cancer to:",
+    "options": [
+     "Kill cells with high-energy rays",
+     "Block hormones that promote tumour growth",
+     "Boost the immune system directly",
+     "Remove the tumour"
+    ],
+    "answer": 1,
+    "explain": "It blocks growth-promoting hormones.",
+    "ncert": "Nootan ISC Biotechnology XI, Ch 9, p.166"
+   },
+   {
+    "q": "Targeted therapy is more precise and causes fewer side effects because it:",
+    "options": [
+     "Focuses on specific molecules involved in cancer development",
+     "Blocks all hormones in the body",
+     "Attacks every dividing cell equally",
+     "Uses surgery on a small area"
+    ],
+    "answer": 0,
+    "explain": "Targeted therapy acts on specific cancer molecules.",
+    "ncert": "Nootan ISC Biotechnology XI, Ch 9, p.166"
+   },
+   {
+    "q": "Immunotherapy treats cancer by:",
+    "options": [
+     "Using high-energy rays",
+     "Removing the tumour with surgery",
+     "Helping the body's immune system fight cancer cells",
+     "Blocking growth hormones"
+    ],
+    "answer": 2,
+    "explain": "Immunotherapy strengthens immune attack on cancer.",
+    "ncert": "Nootan ISC Biotechnology XI, Ch 9, p.166"
+   },
+   {
+    "q": "The chances of recovery from cancer are greatly improved by:",
+    "options": [
+     "Early diagnosis and a proper combination of treatments",
+     "Avoiding biopsy",
+     "Using only one treatment in every case",
+     "Delaying diagnosis until symptoms are severe"
+    ],
+    "answer": 0,
+    "explain": "Early detection plus combined treatment improves recovery.",
+    "ncert": "Nootan ISC Biotechnology XI, Ch 9, p.166"
+   },
+   {
+    "q": "Cancer treatment often involves:",
+    "options": [
+     "A combination of different treatment methods",
+     "Treatment chosen by linkage group",
+     "Only one method for every patient",
+     "No treatment after diagnosis"
+    ],
+    "answer": 0,
+    "explain": "Different methods are often combined.",
+    "ncert": "Nootan ISC Biotechnology XI, Ch 9, p.166"
+   }
+  ]
+ },
+ "biotech_cell_culture_technology": {
+  "subject": "Biotechnology",
+  "title": "Introduction to Cell Culture Technology",
+  "questions": [
+   {
+    "q": "Cell culture is best defined as:",
+    "options": [
+     "Growing whole plants in soil",
+     "Growing cells outside the body under controlled sterile conditions in a nutrient medium",
+     "Preserving dead cells in alcohol",
+     "Studying cells only under a microscope"
+    ],
+    "answer": 1,
+    "explain": "Cell culture maintains living cells in vitro in sterile nutrient medium under controlled conditions.",
+    "ncert": "Nootan ISC Biotechnology XI, Ch 10, p.175"
+   },
+   {
+    "q": "Who demonstrated callus formation in the decorticated regions of elm plants in 1756?",
+    "options": [
+     "P. Maheshwari",
+     "J. Van Overbeek",
+     "Gottlieb Haberlandt",
+     "Henri Louis Duhamel du Monceau"
+    ],
+    "answer": 3,
+    "explain": "Duhamel du Monceau showed callus formation on decorticated elm in 1756.",
+    "ncert": "Nootan ISC Biotechnology XI, Ch 10, p.175"
+   },
+   {
+    "q": "The concept of culturing isolated plant cells in artificial conditions was developed in 1902 by:",
+    "options": [
+     "F. C. Steward",
+     "Charles Chamberland",
+     "Gottlieb Haberlandt",
+     "Shipra Guha Mukherjee"
+    ],
+    "answer": 2,
+    "explain": "The German botanist Haberlandt proposed isolated-cell culture in 1902.",
+    "ncert": "Nootan ISC Biotechnology XI, Ch 10, p.175"
+   },
+   {
+    "q": "Who is regarded as the father of tissue culture?",
+    "options": [
+     "Henri Louis Duhamel du Monceau",
+     "P. Maheshwari",
+     "S. C. Maheshwari",
+     "Gottlieb Haberlandt"
+    ],
+    "answer": 3,
+    "explain": "Haberlandt is called the father of tissue culture.",
+    "ncert": "Nootan ISC Biotechnology XI, Ch 10, p.175"
+   },
+   {
+    "q": "During 1934-1940, which trio contributed to developments in plant tissue culture?",
+    "options": [
+     "Guha, Mukherjee and Maheshwari",
+     "Gautheret, White and Nobecourt",
+     "Murashige, Skoog and Gamborg",
+     "Steward, Reinert and Haberlandt"
+    ],
+    "answer": 1,
+    "explain": "Gautheret, White and Nobecourt advanced plant tissue culture in 1934-1940.",
+    "ncert": "Nootan ISC Biotechnology XI, Ch 10, p.175"
+   },
+   {
+    "q": "J. Van Overbeek and co-workers used which material for embryo development and callus formation in Datura?",
+    "options": [
+     "Yeast extract",
+     "Coconut milk",
+     "Fetal bovine serum",
+     "Agar"
+    ],
+    "answer": 1,
+    "explain": "Van Overbeek used coconut milk for Datura embryo development and callus formation.",
+    "ncert": "Nootan ISC Biotechnology XI, Ch 10, p.175"
+   },
+   {
+    "q": "Somatic embryo production in vitro was first discovered in 1959 by:",
+    "options": [
+     "Gautheret and Nobecourt",
+     "Guha and Mukherjee",
+     "White and Van Overbeek",
+     "Steward and Reinert"
+    ],
+    "answer": 3,
+    "explain": "Steward and Reinert reported somatic embryo production in vitro in 1959.",
+    "ncert": "Nootan ISC Biotechnology XI, Ch 10, p.175"
+   },
+   {
+    "q": "In India, work on plant culture was started by P. Maheshwari, who is regarded as:",
+    "options": [
+     "Father of genetics",
+     "Father of Plant Embryology",
+     "Father of microbiology",
+     "Father of tissue culture"
+    ],
+    "answer": 1,
+    "explain": "P. Maheshwari is regarded as the Father of Plant Embryology.",
+    "ncert": "Nootan ISC Biotechnology XI, Ch 10, p.175"
+   },
+   {
+    "q": "Haploid production through anther and pollen cultures was first achieved by:",
+    "options": [
+     "Murashige and Skoog",
+     "S. C. Maheshwari and Shipra Guha Mukherjee",
+     "Steward and Reinert",
+     "Gautheret and White"
+    ],
+    "answer": 1,
+    "explain": "Guha Mukherjee with S. C. Maheshwari first succeeded in haploid production via anther/pollen culture.",
+    "ncert": "Nootan ISC Biotechnology XI, Ch 10, p.175"
+   },
+   {
+    "q": "An explant is:",
+    "options": [
+     "A frozen cell line",
+     "A small piece of tissue placed in culture medium",
+     "An antibody",
+     "A type of incubator"
+    ],
+    "answer": 1,
+    "explain": "An explant is a tissue fragment from which culture is initiated.",
+    "ncert": "Nootan ISC Biotechnology XI, Ch 10, p.175"
+   },
+   {
+    "q": "Which of these can serve as an explant?",
+    "options": [
+     "Only dried seeds in soil",
+     "Leaf, stem, hypocotyl or cotyledon pieces",
+     "Only dead bark",
+     "Only a whole mature tree"
+    ],
+    "answer": 1,
+    "explain": "Healthy leaf, stem, hypocotyl and cotyledon pieces can all act as explants.",
+    "ncert": "Nootan ISC Biotechnology XI, Ch 10, p.175"
+   },
+   {
+    "q": "The first successful callus culture was obtained in 1939 by:",
+    "options": [
+     "Guha and Mukherjee",
+     "Haberlandt alone",
+     "White, Nobecourt and Gautheret",
+     "Steward and Reinert"
+    ],
+    "answer": 2,
+    "explain": "White, Nobecourt and Gautheret obtained the first successful callus culture in 1939.",
+    "ncert": "Nootan ISC Biotechnology XI, Ch 10, p.176"
+   },
+   {
+    "q": "Callus is best described as:",
+    "options": [
+     "An undifferentiated, usually parenchymatous mass of cells",
+     "A differentiated root system",
+     "A single haploid cell",
+     "A sterile liquid medium"
+    ],
+    "answer": 0,
+    "explain": "Callus is an undifferentiated mass of cells, usually parenchymatous.",
+    "ncert": "Nootan ISC Biotechnology XI, Ch 10, p.176"
+   },
+   {
+    "q": "A major advantage of callus is that it can be:",
+    "options": [
+     "Grown only in soil",
+     "Frozen at room temperature",
+     "Kept without any medium",
+     "Maintained for a long time by sub-culturing on fresh medium"
+    ],
+    "answer": 3,
+    "explain": "Callus can be maintained long-term by sub-culturing onto fresh medium of the same composition.",
+    "ncert": "Nootan ISC Biotechnology XI, Ch 10, p.176"
+   },
+   {
+    "q": "Calluses that break easily into fragments are described as:",
+    "options": [
+     "Recalcitrant",
+     "Heavily lignified",
+     "Friable",
+     "Totipotent"
+    ],
+    "answer": 2,
+    "explain": "Fragile calluses that break easily into fragments are friable cultures.",
+    "ncert": "Nootan ISC Biotechnology XI, Ch 10, p.176"
+   },
+   {
+    "q": "Culture of isolated individual cells obtained from an explant, tissue or callus in liquid medium is called:",
+    "options": [
+     "Cell suspension culture",
+     "Organ culture",
+     "Explant culture only",
+     "Mass cultivation only"
+    ],
+    "answer": 0,
+    "explain": "Individual cells in suspension medium form a cell suspension culture.",
+    "ncert": "Nootan ISC Biotechnology XI, Ch 10, p.176"
+   },
+   {
+    "q": "Enzymes used to obtain cell suspensions include:",
+    "options": [
+     "Amylase and lipase only",
+     "Restriction endonucleases",
+     "Trypsin and pepsin only",
+     "Pectinases and macerozymes"
+    ],
+    "answer": 3,
+    "explain": "Pectinases and macerozymes are used enzymatically for cell suspension.",
+    "ncert": "Nootan ISC Biotechnology XI, Ch 10, p.176"
+   },
+   {
+    "q": "Protoplasts are plant cells:",
+    "options": [
+     "Without cell walls",
+     "That are always haploid",
+     "Without nuclei",
+     "With thick lignified walls"
+    ],
+    "answer": 0,
+    "explain": "Protoplasts are cells lacking cell walls.",
+    "ncert": "Nootan ISC Biotechnology XI, Ch 10, p.176"
+   },
+   {
+    "q": "Protoplasts can be obtained by enzymatic methods that are:",
+    "options": [
+     "Only by autoclaving",
+     "Only by freezing",
+     "Sequential (two-step) or simultaneous (one-step)",
+     "Only by flame sterilisation"
+    ],
+    "answer": 2,
+    "explain": "Enzymatic protoplast isolation may be sequential or simultaneous.",
+    "ncert": "Nootan ISC Biotechnology XI, Ch 10, p.176"
+   },
+   {
+    "q": "Organ culture differs from cell culture because organ culture maintains:",
+    "options": [
+     "The structure and function of a whole organ or organ part in vitro",
+     "Only bacteria",
+     "Dead tissue",
+     "Only single isolated cells"
+    ],
+    "answer": 0,
+    "explain": "Organ culture preserves organ structure and function in vitro.",
+    "ncert": "Nootan ISC Biotechnology XI, Ch 10, p.176"
+   },
+   {
+    "q": "Which of these can be used in organ culture?",
+    "options": [
+     "Only soil samples",
+     "Only mature wood",
+     "Only dried leaves",
+     "Embryo, root, ovary, ovule, endosperm, seed, anther, meristem or nucellus"
+    ],
+    "answer": 3,
+    "explain": "Many isolated organs, from embryo to nucellus, can be organ-cultured.",
+    "ncert": "Nootan ISC Biotechnology XI, Ch 10, p.176"
+   },
+   {
+    "q": "Mass cultivation of plant cells is carried out in:",
+    "options": [
+     "Petri dishes only",
+     "Desiccators",
+     "Haemocytometers",
+     "Bioreactors or fermentors such as airlift and stirred tank types"
+    ],
+    "answer": 3,
+    "explain": "Large-scale plant cell cultivation uses bioreactors/fermentors.",
+    "ncert": "Nootan ISC Biotechnology XI, Ch 10, p.176"
+   },
+   {
+    "q": "Barriers in mass cultivation of plant cells include:",
+    "options": [
+     "Complete genetic stability",
+     "Slow growth rate and genetic instability of the cells",
+     "No need for nutrients",
+     "Excessively fast growth"
+    ],
+    "answer": 1,
+    "explain": "Slow growth and genetic instability limit mass cultivation.",
+    "ncert": "Nootan ISC Biotechnology XI, Ch 10, p.176"
+   },
+   {
+    "q": "Bhabha Atomic Research Centre, Bombay worked on oil palm and sandalwood, with oil palm micropropagation sponsored by:",
+    "options": [
+     "Grasim",
+     "DOE",
+     "Tata Tea",
+     "DBT"
+    ],
+    "answer": 3,
+    "explain": "BARC's oil palm micropropagation was sponsored by DBT.",
+    "ncert": "Nootan ISC Biotechnology XI, Ch 10, p.177"
+   },
+   {
+    "q": "Which institute worked on cardamom, turmeric, pomegranate, ginger and sugarcane, including high-curcumin types?",
+    "options": [
+     "Rubber Research Institute, Kerala",
+     "Cardamom Research Institute, Kerala",
+     "Tata Tea Ltd., Kerala",
+     "National Chemical Laboratory, Pune"
+    ],
+    "answer": 3,
+    "explain": "NCL Pune handled those crops, high curcumin, embryo-rescue hybrids and haploids.",
+    "ncert": "Nootan ISC Biotechnology XI, Ch 10, p.177"
+   },
+   {
+    "q": "The National Bureau of Plant Genetic Resources (NBPGR), New Delhi hosts which DBT-sponsored facility?",
+    "options": [
+     "An oil palm plantation",
+     "A tea estate laboratory",
+     "A sugarcane somaclone unit",
+     "National Facility for Plant Tissue Culture Repository (NFPTCR)"
+    ],
+    "answer": 3,
+    "explain": "NBPGR hosts the DBT-sponsored NFPTCR.",
+    "ncert": "Nootan ISC Biotechnology XI, Ch 10, p.177"
+   },
+   {
+    "q": "Somaclones of sugarcane were released by:",
+    "options": [
+     "Sugarcane Research Institute, Coimbatore",
+     "EID Parry and Co., Madras",
+     "Excel India Ltd., Bombay",
+     "Deejay Hatcheries, Bangalore"
+    ],
+    "answer": 0,
+    "explain": "The Sugarcane Research Institute, Coimbatore released sugarcane somaclones.",
+    "ncert": "Nootan ISC Biotechnology XI, Ch 10, p.177"
+   },
+   {
+    "q": "A primary culture is obtained:",
+    "options": [
+     "From an immortalised cell line",
+     "Directly from tissue taken from an organism",
+     "Only from bacteria",
+     "After freezing in liquid nitrogen"
+    ],
+    "answer": 1,
+    "explain": "Primary culture starts directly from cells isolated from living tissue.",
+    "ncert": "Nootan ISC Biotechnology XI, Ch 10, p.175"
+   },
+   {
+    "q": "A table top centrifuge works on the principle of:",
+    "options": [
+     "Evaporation under vacuum",
+     "Absorption of light",
+     "Filtration through a membrane",
+     "Sedimentation, with centrifugal acceleration separating denser substances radially outward"
+    ],
+    "answer": 3,
+    "explain": "Centrifugation uses sedimentation; denser material moves outward to the tube bottom.",
+    "ncert": "Nootan ISC Biotechnology XI, Ch 10, p.177"
+   },
+   {
+    "q": "Fixed-angle centrifuges hold sample containers:",
+    "options": [
+     "Horizontally at all speeds",
+     "Swinging freely outward",
+     "At a constant angle relative to the central axis",
+     "Without any vessels"
+    ],
+    "answer": 2,
+    "explain": "Fixed-angle rotors keep tubes at a constant angle to the axis.",
+    "ncert": "Nootan ISC Biotechnology XI, Ch 10, p.177"
+   },
+   {
+    "q": "Swinging head centrifuges differ because the containers:",
+    "options": [
+     "Stay at a fixed angle",
+     "Are hinged and swing outward as the centrifuge spins",
+     "Are absent",
+     "Rotate in the opposite direction"
+    ],
+    "answer": 1,
+    "explain": "Swinging-head buckets hinge outward during spinning; they suit high-volume work.",
+    "ncert": "Nootan ISC Biotechnology XI, Ch 10, p.178"
+   },
+   {
+    "q": "Which is a use of a centrifuge?",
+    "options": [
+     "Measuring pH",
+     "Separating cream from milk and isolating small molecules from large ones",
+     "Counting colonies on agar",
+     "Sterilising media by steam"
+    ],
+    "answer": 1,
+    "explain": "Centrifuges separate by size/weight, e.g. cream from milk and small from large molecules.",
+    "ncert": "Nootan ISC Biotechnology XI, Ch 10, p.178"
+   },
+   {
+    "q": "Work with sterile cell cultures is usually done in a:",
+    "options": [
+     "Water bath",
+     "Laminar air flow hood",
+     "Fume hood for chemicals only",
+     "Centrifuge"
+    ],
+    "answer": 1,
+    "explain": "A laminar air flow hood provides filtered sterile air over the work area.",
+    "ncert": "Nootan ISC Biotechnology XI, Ch 10, p.178"
+   },
+   {
+    "q": "In a laminar air flow cabinet, air is drawn through which filter before blowing over the user/work area?",
+    "options": [
+     "Sand filter",
+     "Charcoal filter only",
+     "Paper coffee filter",
+     "HEPA (High Efficiency Particulate Air) filter"
+    ],
+    "answer": 3,
+    "explain": "LAF air passes through a HEPA filter in smooth laminar flow.",
+    "ncert": "Nootan ISC Biotechnology XI, Ch 10, p.178"
+   },
+   {
+    "q": "The UV-C germicidal lamp in a laminar flow cabinet is used to:",
+    "options": [
+     "Count cells",
+     "Adjust pH",
+     "Warm the culture to 37 degrees C",
+     "Sterilise the shell/chamber before use"
+    ],
+    "answer": 3,
+    "explain": "The UV-C lamp pre-sterilises the LAF chamber.",
+    "ncert": "Nootan ISC Biotechnology XI, Ch 10, p.178"
+   },
+   {
+    "q": "Class I laminar flow hoods:",
+    "options": [
+     "Have no filter",
+     "Use a sealed glove box for pathogens",
+     "Protect the operator and the culture to some extent, with air from the front released through the top",
+     "Are the most common for tissue culture"
+    ],
+    "answer": 2,
+    "explain": "Class I hoods give partial protection; air enters from front and exits at top.",
+    "ncert": "Nootan ISC Biotechnology XI, Ch 10, p.178"
+   },
+   {
+    "q": "Class II hoods, the most common LAF type today, protect:",
+    "options": [
+     "Only the operator",
+     "Neither operator nor culture",
+     "Only highly pathogenic microbes",
+     "Both the operator and the culture, with filtered air entering through the top"
+    ],
+    "answer": 3,
+    "explain": "Class II hoods protect operator and culture and are most commonly used.",
+    "ncert": "Nootan ISC Biotechnology XI, Ch 10, p.178"
+   },
+   {
+    "q": "Class III hoods are used for:",
+    "options": [
+     "Weighing chemicals",
+     "Incubating cultures",
+     "Highly pathogenic microbes, with a physical glass/Perspex barrier separating worker from inoculation area",
+     "Routine plant explant transfer only"
+    ],
+    "answer": 2,
+    "explain": "Class III hoods, with a sealed barrier, handle highly pathogenic microbes.",
+    "ncert": "Nootan ISC Biotechnology XI, Ch 10, p.178"
+   },
+   {
+    "q": "A pH meter measures pH through:",
+    "options": [
+     "A coloured filter set",
+     "A HEPA filter",
+     "A rotating rotor",
+     "A glass electrode/probe whose thin-walled bulb senses hydrogen ion activity"
+    ],
+    "answer": 3,
+    "explain": "The glass electrode senses H+ activity around its bulb tip.",
+    "ncert": "Nootan ISC Biotechnology XI, Ch 10, p.178"
+   },
+   {
+    "q": "For accurate pH measurement, the meter should be calibrated:",
+    "options": [
+     "Once a year with water",
+     "At the start of each day, with at least two standard buffers spanning the range",
+     "With a single buffer only, always",
+     "Never, since glass electrodes are perfectly reproducible"
+    ],
+    "answer": 1,
+    "explain": "Daily calibration with at least two buffers (e.g. pH 4 and 10) is recommended.",
+    "ncert": "Nootan ISC Biotechnology XI, Ch 10, p.178"
+   },
+   {
+    "q": "Assertion (A): Autoclaving sterilises glassware and media. Reason (R): Steam under pressure at about 121 degrees C kills microbes including spores.",
+    "options": [
+     "A is true but R is false",
+     "A is false but R is true",
+     "A and R are true and R explains A",
+     "A and R are true but R does not explain A"
+    ],
+    "answer": 2,
+    "explain": "Pressurised steam is the sterilising principle of an autoclave.",
+    "ncert": "Nootan ISC Biotechnology XI, Ch 10, p.179"
+   },
+   {
+    "q": "The autoclave was invented in 1879 by:",
+    "options": [
+     "The Kraft brothers",
+     "Henri Nestle",
+     "Charles Chamberland",
+     "Louis-Charles Malassez"
+    ],
+    "answer": 2,
+    "explain": "Charles Chamberland invented the autoclave in 1879.",
+    "ncert": "Nootan ISC Biotechnology XI, Ch 10, p.179"
+   },
+   {
+    "q": "Standard autoclave conditions in the chapter are:",
+    "options": [
+     "100 degrees C at atmospheric pressure for 5 minutes",
+     "160 degrees C dry heat for 2 hours",
+     "121 degrees C, 15 psi saturated steam, for about 15-20 minutes depending on load",
+     "37 degrees C for 24 hours"
+    ],
+    "answer": 2,
+    "explain": "Autoclaving uses 121 degrees C and 15 psi saturated steam.",
+    "ncert": "Nootan ISC Biotechnology XI, Ch 10, p.179"
+   },
+   {
+    "q": "The vortex mixer was invented by:",
+    "options": [
+     "The Kraft brothers (Jack A. and Harold D. Kraft)",
+     "Henri Nestle",
+     "Louis-Charles Malassez",
+     "Charles Chamberland"
+    ],
+    "answer": 0,
+    "explain": "Jack and Harold Kraft invented the vortex mixer for Scientific Industries.",
+    "ncert": "Nootan ISC Biotechnology XI, Ch 10, p.179"
+   },
+   {
+    "q": "A vortex mixer mixes small vials because:",
+    "options": [
+     "Air bubbles rise through a column",
+     "Steam is forced through the sample",
+     "An off-centre cupped rubber piece oscillates rapidly, transmitting circular motion to the liquid",
+     "A magnetic bar spins inside"
+    ],
+    "answer": 2,
+    "explain": "The oscillating rubber cup creates a vortex in the liquid.",
+    "ncert": "Nootan ISC Biotechnology XI, Ch 10, p.179"
+   },
+   {
+    "q": "Standard hot air oven settings given in the chapter are:",
+    "options": [
+     "15 psi at 121 degrees C",
+     "37 degrees C overnight",
+     "1.5-2 hours at 160 degrees C, or 15-30 minutes at 300 degrees C",
+     "-196 degrees C for 1 hour"
+    ],
+    "answer": 2,
+    "explain": "Hot air oven: 160 degrees C for 1.5-2 h or 300 degrees C for 15-30 min.",
+    "ncert": "Nootan ISC Biotechnology XI, Ch 10, p.179"
+   },
+   {
+    "q": "Hot air ovens sterilise by dry heat and are suitable for:",
+    "options": [
+     "Culture media with agar",
+     "Glassware, metallic instruments and powders that withstand high temperature",
+     "Heat-labile enzymes",
+     "Linen, which chars, and surgical sharps, which lose sharpness"
+    ],
+    "answer": 1,
+    "explain": "Dry heat suits glassware, metal instruments and powders; linen burns and sharps blunt.",
+    "ncert": "Nootan ISC Biotechnology XI, Ch 10, p.179"
+   },
+   {
+    "q": "If a hot air oven door is opened before time:",
+    "options": [
+     "The load freezes",
+     "Sterilisation speeds up",
+     "Nothing changes",
+     "Heat escapes and sterilisation remains incomplete"
+    ],
+    "answer": 3,
+    "explain": "Opening early lets heat escape, leaving the process incomplete.",
+    "ncert": "Nootan ISC Biotechnology XI, Ch 10, p.179"
+   },
+   {
+    "q": "A magnetic stirrer mixes liquid by:",
+    "options": [
+     "Steam pressure",
+     "An oscillating rubber cup",
+     "A rotating magnetic field spinning a stir bar immersed in the liquid",
+     "Bubbling air from a sparger"
+    ],
+    "answer": 2,
+    "explain": "A rotating magnet/electromagnets spin the immersed stir bar.",
+    "ncert": "Nootan ISC Biotechnology XI, Ch 10, p.179"
+   },
+   {
+    "q": "An electronic weighing balance can measure mass with precision up to:",
+    "options": [
+     "10 g",
+     "0.1 mg",
+     "0.1 kg",
+     "1 g"
+    ],
+    "answer": 1,
+    "explain": "Analytical electronic balances measure up to 0.1 mg precision.",
+    "ncert": "Nootan ISC Biotechnology XI, Ch 10, p.180"
+   },
+   {
+    "q": "Microfiltration is a low-pressure separation using membranes with:",
+    "options": [
+     "Metal sieves only",
+     "Pores of 1 mm",
+     "No pores at all",
+     "Very open pore structures, commonly 0.22 micrometre for sterilisation"
+    ],
+    "answer": 3,
+    "explain": "Microfiltration membranes (0.22, 0.45, 0.5 micrometre) are used, usually 0.22 micrometre.",
+    "ncert": "Nootan ISC Biotechnology XI, Ch 10, p.180"
+   },
+   {
+    "q": "Microfiltration/membrane filtration is used to sterilise:",
+    "options": [
+     "Glassware",
+     "Metal forceps",
+     "Heat-labile substances such as enzymes, proteins, vitamins and hormones in medium",
+     "Agar powder"
+    ],
+    "answer": 2,
+    "explain": "Membrane filtration sterilises labile medium components that heat would destroy.",
+    "ncert": "Nootan ISC Biotechnology XI, Ch 10, p.180"
+   },
+   {
+    "q": "In microfiltration, the filtrate becomes microbe-free because:",
+    "options": [
+     "The liquid is boiled",
+     "UV light kills microbes in the filtrate",
+     "Bacteria and large suspended solids are retained while sugars, proteins, salts and small molecules pass",
+     "All molecules are retained"
+    ],
+    "answer": 2,
+    "explain": "The membrane retains bacteria/colloids but lets small molecules through.",
+    "ncert": "Nootan ISC Biotechnology XI, Ch 10, p.180"
+   },
+   {
+    "q": "Animal cell culture is usually maintained at:",
+    "options": [
+     "37 degrees C in a humidified 5% CO2 incubator",
+     "0 degrees C in a refrigerator",
+     "25 degrees C in open air",
+     "100 degrees C in an autoclave"
+    ],
+    "answer": 0,
+    "explain": "Mammalian cells need about 37 degrees C and 5% CO2 for physiological pH.",
+    "ncert": "Nootan ISC Biotechnology XI, Ch 10, p.181"
+   },
+   {
+    "q": "The main role of 5% CO2 in an incubator is to:",
+    "options": [
+     "Sterilise the medium",
+     "Provide nitrogen for proteins",
+     "Stop all cell division",
+     "Maintain pH with the bicarbonate buffer system"
+    ],
+    "answer": 3,
+    "explain": "CO2 equilibrates with bicarbonate to buffer medium pH.",
+    "ncert": "Nootan ISC Biotechnology XI, Ch 10, p.181"
+   },
+   {
+    "q": "In an inverted microscope:",
+    "options": [
+     "Light source and condenser are above the stage pointing down, and objectives below the stage point up through the vessel bottom",
+     "There is no light source",
+     "Cells are viewed from the side",
+     "Objectives are above the stage as usual"
+    ],
+    "answer": 0,
+    "explain": "Inverted microscopes view cells through the bottom of the culture vessel.",
+    "ncert": "Nootan ISC Biotechnology XI, Ch 10, p.181"
+   },
+   {
+    "q": "The two bioreactor types described are:",
+    "options": [
+     "Continuous stirred tank and bubble column (sparged tank) bioreactors",
+     "Depth and absolute",
+     "Fixed-angle and swinging head",
+     "Class I and Class II"
+    ],
+    "answer": 0,
+    "explain": "The chapter describes stirred tank (STR) and bubble column/sparged bioreactors.",
+    "ncert": "Nootan ISC Biotechnology XI, Ch 10, p.181"
+   },
+   {
+    "q": "Advantages of stirred tank reactors (STRs) include:",
+    "options": [
+     "Efficient gas transfer, good mixing, easy temperature control and easy maintenance of sterile conditions",
+     "No need for agitation",
+     "Zero energy consumption",
+     "No foam formation ever"
+    ],
+    "answer": 0,
+    "explain": "STRs mix well, transfer gas efficiently and are easy to operate/control.",
+    "ncert": "Nootan ISC Biotechnology XI, Ch 10, p.181"
+   },
+   {
+    "q": "Disadvantages of a stirred tank bioreactor include:",
+    "options": [
+     "No commercial availability",
+     "High energy consumption, continuous agitation of medium and large foam production",
+     "Poor mixing",
+     "Inability to control temperature"
+    ],
+    "answer": 1,
+    "explain": "STRs use much energy, need continuous agitation and produce much foam.",
+    "ncert": "Nootan ISC Biotechnology XI, Ch 10, p.181"
+   },
+   {
+    "q": "In a bubble column (sparged) bioreactor, air/gas is introduced:",
+    "options": [
+     "Through a HEPA filter into a flask",
+     "At the base through perforated pipes/plates or metal microporous spargers",
+     "Through a rotating impeller shaft",
+     "From the top by a vortex mixer"
+    ],
+    "answer": 1,
+    "explain": "Spargers at the base bubble air through the column; height:diameter is about 4:6.",
+    "ncert": "Nootan ISC Biotechnology XI, Ch 10, p.181"
+   },
+   {
+    "q": "Advantages of a sparged tank bioreactor include:",
+    "options": [
+     "Ideal for aerobic culture, low energy use, no agitator shaft and faster heat removal than STR",
+     "No need to sterilise air",
+     "Low air requirement",
+     "A built-in bubble breaker"
+    ],
+    "answer": 0,
+    "explain": "Sparged tanks suit aerobic culture with low energy and no agitator shaft.",
+    "ncert": "Nootan ISC Biotechnology XI, Ch 10, p.182"
+   },
+   {
+    "q": "Disadvantages of a sparged tank bioreactor include:",
+    "options": [
+     "Poor heat removal",
+     "Greater air input, air must be sterilised, high pressure needed to deliver air and no bubble-breaker provision",
+     "Unsuitable for aerobic culture",
+     "High agitator energy use"
+    ],
+    "answer": 1,
+    "explain": "Sparged tanks need more sterile air at high pressure and lack a bubble breaker.",
+    "ncert": "Nootan ISC Biotechnology XI, Ch 10, p.182"
+   },
+   {
+    "q": "The body of a fermentor is made of stainless steel because the material must:",
+    "options": [
+     "Resist corrosion and tolerate high temperature and pressure",
+     "Dissolve slowly to feed cells",
+     "Be transparent",
+     "Conduct electricity to the medium"
+    ],
+    "answer": 0,
+    "explain": "Stainless steel resists corrosion, heat and pressure.",
+    "ncert": "Nootan ISC Biotechnology XI, Ch 10, p.182"
+   },
+   {
+    "q": "Baffles in a bioreactor are small metallic strips, about 1/10th of vessel dimension, that:",
+    "options": [
+     "Measure pH",
+     "Add antifoam",
+     "Heat the culture",
+     "Increase turbulence for aeration and oxygen supply into the medium"
+    ],
+    "answer": 3,
+    "explain": "Baffles create turbulence, improving aeration/oxygen supply.",
+    "ncert": "Nootan ISC Biotechnology XI, Ch 10, p.182"
+   },
+   {
+    "q": "Impellers (agitators) in a bioreactor, nearly half the vessel diameter, are responsible for:",
+    "options": [
+     "Removing foam",
+     "Proper mixing of nutrient medium and cells",
+     "Cooling the jacket",
+     "Sterilising incoming air"
+    ],
+    "answer": 1,
+    "explain": "Impellers mix medium and cells.",
+    "ncert": "Nootan ISC Biotechnology XI, Ch 10, p.182"
+   },
+   {
+    "q": "The sparger in a bioreactor is located at the bottom and is responsible for:",
+    "options": [
+     "Adding acid/base",
+     "Harvesting product",
+     "Measuring temperature",
+     "Entry of air into the liquid medium"
+    ],
+    "answer": 3,
+    "explain": "The sparger introduces air at the fermentor base.",
+    "ncert": "Nootan ISC Biotechnology XI, Ch 10, p.182"
+   },
+   {
+    "q": "The antifoam control system works when:",
+    "options": [
+     "pH falls below 5",
+     "Foam touches a probe, completing a circuit that activates a pump supplying antifoaming agent",
+     "Temperature rises",
+     "Cells reach confluency"
+    ],
+    "answer": 1,
+    "explain": "Foam contacting the probe triggers antifoam addition.",
+    "ncert": "Nootan ISC Biotechnology XI, Ch 10, p.182"
+   },
+   {
+    "q": "pH control in a fermentor is needed because:",
+    "options": [
+     "Cells prefer pH 1",
+     "Acid/base reservoirs sterilise the broth",
+     "Nutrient use and metabolite production change pH, affecting physiology and fermentation efficiency",
+     "pH never changes"
+    ],
+    "answer": 2,
+    "explain": "A pH probe plus acid/base addition maintains medium pH.",
+    "ncert": "Nootan ISC Biotechnology XI, Ch 10, p.182"
+   },
+   {
+    "q": "Temperature control in a fermentor counters heat from:",
+    "options": [
+     "Frozen medium",
+     "Sunlight only",
+     "The HEPA filter",
+     "Motor operation and microbial metabolism/cell density increase, using thermostatic heating and cooling water through the jacket"
+    ],
+    "answer": 3,
+    "explain": "Cooling water in the jacket removes metabolic/motor heat.",
+    "ncert": "Nootan ISC Biotechnology XI, Ch 10, p.182"
+   },
+   {
+    "q": "T-flasks for animal culture are made of:",
+    "options": [
+     "Borosilicate glass only",
+     "Stainless steel",
+     "High-quality optically clear polystyrene, treated for optimal cell attachment, in T25, T75, T175 and T225 sizes",
+     "Agar"
+    ],
+    "answer": 2,
+    "explain": "T-flasks are clear polystyrene, surface-treated, in T25-T225 sizes.",
+    "ncert": "Nootan ISC Biotechnology XI, Ch 10, p.183"
+   },
+   {
+    "q": "A spectrophotometer measures:",
+    "options": [
+     "Intensity of light as a function of wavelength, following Beer's and Lambert's laws",
+     "Mass to 0.1 mg",
+     "Colony number on agar",
+     "pH of a liquid"
+    ],
+    "answer": 0,
+    "explain": "Spectrophotometers measure transmittance/reflectance vs wavelength (Beer-Lambert).",
+    "ncert": "Nootan ISC Biotechnology XI, Ch 10, p.183"
+   },
+   {
+    "q": "In a spectrophotometer, white light is split into monochromatic beams by:",
+    "options": [
+     "A sparger",
+     "A HEPA filter",
+     "A prism, with deuterium/hydrogen lamp for UV and tungsten bulb for visible light",
+     "A rotor"
+    ],
+    "answer": 2,
+    "explain": "A prism disperses light; lamps cover UV and visible ranges.",
+    "ncert": "Nootan ISC Biotechnology XI, Ch 10, p.183"
+   },
+   {
+    "q": "Visible-range spectrophotometry uses wavelengths of about:",
+    "options": [
+     "400-700 nm, with samples in glass, plastic or quartz cuvettes",
+     "0.22 micrometre",
+     "121 degrees C",
+     "-196 degrees C"
+    ],
+    "answer": 0,
+    "explain": "Visible light is 400-700 nm; cuvette material depends on region.",
+    "ncert": "Nootan ISC Biotechnology XI, Ch 10, p.183"
+   },
+   {
+    "q": "Vacuum evaporation, invented by Henri Nestle in 1866, works by:",
+    "options": [
+     "Reducing pressure below the liquid's vapour pressure so it evaporates/boils at lower temperature",
+     "Freezing in liquid nitrogen",
+     "Filtering through 0.22 micrometre membranes",
+     "Heating to 300 degrees C"
+    ],
+    "answer": 0,
+    "explain": "Lowered pressure lowers boiling point, e.g. water boiling at room temperature.",
+    "ncert": "Nootan ISC Biotechnology XI, Ch 10, p.183"
+   },
+   {
+    "q": "A desiccator keeps substances dry using in its lower compartment:",
+    "options": [
+     "Freshly calcined quicklime, calcined calcium chloride or anhydrous copper sulphate",
+     "Agar",
+     "Liquid nitrogen",
+     "Coconut milk"
+    ],
+    "answer": 0,
+    "explain": "Desiccants in the lower compartment absorb water vapour; the ground-glass rim is greased for sealing.",
+    "ncert": "Nootan ISC Biotechnology XI, Ch 10, p.183"
+   },
+   {
+    "q": "A colorimeter measures absorbance of particular wavelengths and is based on:",
+    "options": [
+     "Sedimentation",
+     "Laminar airflow",
+     "Cryopreservation",
+     "The Beer-Lambert law: solute concentration is proportional to absorbance"
+    ],
+    "answer": 3,
+    "explain": "Colorimetry applies Beer-Lambert to find solute concentration.",
+    "ncert": "Nootan ISC Biotechnology XI, Ch 10, p.183"
+   },
+   {
+    "q": "Essential parts of a colorimeter include:",
+    "options": [
+     "HEPA filter and UV lamp",
+     "Baffles and cooling jacket",
+     "Light source, adjustable aperture, coloured filters, cuvette, detector/photoresistor and meter",
+     "Rotor, sparger and impeller"
+    ],
+    "answer": 2,
+    "explain": "Colorimeter: lamp, aperture, filters, cuvette, detector and meter.",
+    "ncert": "Nootan ISC Biotechnology XI, Ch 10, p.184"
+   },
+   {
+    "q": "A binocular microscope has:",
+    "options": [
+     "A haemocytometer grid",
+     "Two ocular lenses (eye-pieces), objective turret/revolving nose-piece, focus wheel, frame, light source, diaphragm/condenser and stage",
+     "One eye-piece and a sparger",
+     "A HEPA filter"
+    ],
+    "answer": 1,
+    "explain": "Binocular microscopes share standard structural components listed in the chapter.",
+    "ncert": "Nootan ISC Biotechnology XI, Ch 10, p.184"
+   },
+   {
+    "q": "The haemocytometer was invented by:",
+    "options": [
+     "Charles Chamberland",
+     "Henri Nestle",
+     "Gottlieb Haberlandt",
+     "Louis-Charles Malassez"
+    ],
+    "answer": 3,
+    "explain": "Malassez invented the haemocytometer counting chamber.",
+    "ncert": "Nootan ISC Biotechnology XI, Ch 10, p.184"
+   },
+   {
+    "q": "In a haemocytometer, cells can be counted per unit volume because:",
+    "options": [
+     "Colonies grow on the grid",
+     "Electrical resistance changes",
+     "The ruled area is known and chamber depth is known, giving each square a defined volume",
+     "The dye stains only live cells"
+    ],
+    "answer": 2,
+    "explain": "Known area (1 x 1 mm squares, subdivided) and depth define the volume; raised edges hold the coverslip 0.1 mm above the grid.",
+    "ncert": "Nootan ISC Biotechnology XI, Ch 10, p.184"
+   },
+   {
+    "q": "A colony counter estimates micro-organism density by:",
+    "options": [
+     "Freezing the sample",
+     "Measuring absorbance",
+     "Counting colonies on an agar plate after dilutions are spread and incubated; each colony marks one original organism",
+     "Weighing the plate"
+    ],
+    "answer": 2,
+    "explain": "Dilution plating plus colony counting, extrapolated by dilution, estimates concentration (about 100-1000 colonies countable per plate).",
+    "ncert": "Nootan ISC Biotechnology XI, Ch 10, p.184"
+   },
+   {
+    "q": "Micropipettes, made of borosilicate, aluminosilicate or quartz, require calibration because:",
+    "options": [
+     "They sterilise liquids",
+     "They count cells",
+     "They adjust pH",
+     "Accuracy and precision of volume measurement decide test-result quality"
+    ],
+    "answer": 3,
+    "explain": "Pipette calibration ensures correct precise volume handling.",
+    "ncert": "Nootan ISC Biotechnology XI, Ch 10, p.185"
+   },
+   {
+    "q": "A micro-centrifuge typically accommodates plastic tubes of capacity:",
+    "options": [
+     "T25 to T225",
+     "1 litre only",
+     "250 microlitres to 2.0 ml",
+     "50-300 litres"
+    ],
+    "answer": 2,
+    "explain": "Micro-centrifuge tubes range from 250 microlitres to 2.0 ml.",
+    "ncert": "Nootan ISC Biotechnology XI, Ch 10, p.185"
+   },
+   {
+    "q": "Micro-centrifuges separate small samples such as blood cells on the basis of:",
+    "options": [
+     "Fluorescence",
+     "Absorbance",
+     "Density, using centripetal acceleration/sedimentation",
+     "pH"
+    ],
+    "answer": 2,
+    "explain": "Like all centrifuges, they separate by density via sedimentation.",
+    "ncert": "Nootan ISC Biotechnology XI, Ch 10, p.185"
+   },
+   {
+    "q": "Basic tissue-culture facilities include a washing/storage area with:",
+    "options": [
+     "Only a CO2 incubator",
+     "Only a bioreactor",
+     "Large sink with hot/cold water, distillation apparatus, washing machine, pipette washer, drier and cleaning brushes",
+     "A desiccator and colorimeter"
+    ],
+    "answer": 2,
+    "explain": "Washing/storage needs sink, distillation, washer, drier and brushes.",
+    "ncert": "Nootan ISC Biotechnology XI, Ch 10, p.185"
+   },
+   {
+    "q": "The culture room should maintain generally:",
+    "options": [
+     "121 degrees C steam",
+     "-196 degrees C",
+     "25 degrees C, relative humidity 20-98%, proper light, ventilation and air circulation",
+     "37 degrees C and 5% CO2 for plant cultures"
+    ],
+    "answer": 2,
+    "explain": "Plant culture rooms run near 25 degrees C with controlled humidity/light/ventilation.",
+    "ncert": "Nootan ISC Biotechnology XI, Ch 10, p.185"
+   },
+   {
+    "q": "Glassware such as Petri plates, vials and culture tubes is sterilised in a hot air oven at:",
+    "options": [
+     "25 degrees C with UV only",
+     "121 degrees C, 15 psi",
+     "37 degrees C overnight",
+     "160-180 degrees C for 2-4 hours"
+    ],
+    "answer": 3,
+    "explain": "Glassware dry-heat sterilisation: 160-180 degrees C for 2-4 hours.",
+    "ncert": "Nootan ISC Biotechnology XI, Ch 10, p.185"
+   },
+   {
+    "q": "Metallic instruments like forceps, scalpels and needles are sterilised by:",
+    "options": [
+     "Flame sterilisation (incineration) then cooling in 95% ethanol, or by autoclaving",
+     "Washing in coconut milk",
+     "Freezing in liquid nitrogen",
+     "Exposure to sunlight"
+    ],
+    "answer": 0,
+    "explain": "Instruments are flame-sterilised and cooled in 95% ethanol.",
+    "ncert": "Nootan ISC Biotechnology XI, Ch 10, p.185"
+   },
+   {
+    "q": "Assertion (A): Aseptic technique is essential in cell culture. Reason (R): Contaminating microbes grow faster than animal cells and can destroy the culture.",
+    "options": [
+     "A is true but R is false",
+     "A is false but R is true",
+     "A and R are true and R explains A",
+     "A and R are true but R does not explain A"
+    ],
+    "answer": 2,
+    "explain": "Fast-growing microbes outcompete cultured cells, so sterility is essential; rooms are cleaned with detergent, 2% sodium hypochlorite and 95% ethanol or UV.",
+    "ncert": "Nootan ISC Biotechnology XI, Ch 10, p.185"
+   },
+   {
+    "q": "Nutrient medium in its container, plugged with cotton or sealed, is sterilised by:",
+    "options": [
+     "UV light alone",
+     "Hot air oven at 300 degrees C",
+     "Autoclaving at 15 psi and 121 degrees C for 30 minutes",
+     "Filtration through filter paper only"
+    ],
+    "answer": 2,
+    "explain": "Media are autoclaved at 121 degrees C, 15 psi, 30 minutes.",
+    "ncert": "Nootan ISC Biotechnology XI, Ch 10, p.186"
+   },
+   {
+    "q": "Match the filter: depth filters trap particles in a filamentous matrix (glass wool/asbestos/filter paper), while absolute filters:",
+    "options": [
+     "Use a rotating drum",
+     "Are used only for lactose",
+     "Have no pores",
+     "Have specific pores smaller than the particles, removing bacteria from medium"
+    ],
+    "answer": 3,
+    "explain": "Depth filters trap within the matrix; absolute filters have pores smaller than particles.",
+    "ncert": "Nootan ISC Biotechnology XI, Ch 10, p.186"
+   },
+   {
+    "q": "Rotary drum vacuum filters, separating broth particles of 0.5-10 micrometres, are used for:",
+    "options": [
+     "Counting blood cells",
+     "Removing lactose",
+     "Yeast cells and filamentous fungi, with biomass deposited as a removable cake on the rotating drum",
+     "Sterilising enzymes"
+    ],
+    "answer": 2,
+    "explain": "Rotary drum filters harvest yeast/filamentous fungi as filter cake.",
+    "ncert": "Nootan ISC Biotechnology XI, Ch 10, p.186"
+   },
+   {
+    "q": "Membrane filtration is needed for enzymes, antibiotics and amino acids because they:",
+    "options": [
+     "Cannot be autoclaved or dry-heated without denaturing/becoming non-functional",
+     "Are gases",
+     "Are too large to dissolve",
+     "Need 121 degrees C"
+    ],
+    "answer": 0,
+    "explain": "Heat-labile medium components are filter-sterilised instead.",
+    "ncert": "Nootan ISC Biotechnology XI, Ch 10, p.186"
+   },
+   {
+    "q": "Correct particle-size ranges are:",
+    "options": [
+     "Microfiltration smallest, reverse osmosis largest",
+     "Microfiltration 0.1-10 micrometres, ultrafiltration 0.001-0.1 micrometres, reverse osmosis 0.00001-0.001 micrometres",
+     "All three identical",
+     "Ultrafiltration 0.5-10 mm"
+    ],
+    "answer": 1,
+    "explain": "Micro > ultra > reverse osmosis in particle size handled.",
+    "ncert": "Nootan ISC Biotechnology XI, Ch 10, p.186"
+   },
+   {
+    "q": "Ultrafiltration separates compounds of molecular weight greater than 1000, such as enzymes, while reverse osmosis separates:",
+    "options": [
+     "Yeast cake",
+     "Compounds below molecular weight 1000, such as lactose",
+     "Agar",
+     "Whole cells and viruses"
+    ],
+    "answer": 1,
+    "explain": "Reverse osmosis handles small solutes like lactose.",
+    "ncert": "Nootan ISC Biotechnology XI, Ch 10, p.186"
+   },
+   {
+    "q": "Plant cells growing in vitro are mainly heterotrophic, so culture medium must supply:",
+    "options": [
+     "No carbon source",
+     "Only sunlight",
+     "Nutrients and essential components enabling totipotency, growth and morphogenesis",
+     "Only soil minerals"
+    ],
+    "answer": 2,
+    "explain": "In vitro plant tissues need supplied nutrients to grow and differentiate.",
+    "ncert": "Nootan ISC Biotechnology XI, Ch 10, p.186"
+   },
+   {
+    "q": "Inorganic nutrients required at more than 0.5 mmol/litre are macronutrients; those below are micronutrients. Which set is correctly given as medium salts?",
+    "options": [
+     "Only NaCl and agar",
+     "Only sucrose and glucose",
+     "KNO3, KH2PO4, NaH2PO4, CaCl2.2H2O, (NH4)2SO4, FeSO4, ZnSO4.7H2O, KI, MgSO4.7H2O",
+     "Only DMSO and glycerol"
+    ],
+    "answer": 2,
+    "explain": "The chapter lists these inorganic salts; Mn, Mo, B, Cu, Co, Ni are also supplied and chelated iron/copper are critical.",
+    "ncert": "Nootan ISC Biotechnology XI, Ch 10, p.186"
+   },
+   {
+    "q": "The usual carbon and energy source in plant culture medium is:",
+    "options": [
+     "Sucrose (sometimes glucose); rarely fructose, lactose, maltose, galactose or raffinose",
+     "Coconut milk only",
+     "DMSO",
+     "Agar"
+    ],
+    "answer": 0,
+    "explain": "Sucrose is the standard carbon/energy source for heterotrophic plant cells.",
+    "ncert": "Nootan ISC Biotechnology XI, Ch 10, p.187"
+   },
+   {
+    "q": "Vitamin B complex is essential in medium because vitamins:",
+    "options": [
+     "Replace sucrose",
+     "Solidify the medium",
+     "Sterilise the medium",
+     "Act as coenzymes in metabolic activities; vitamin E, folic acid, ascorbic acid, myo-inositol and para-aminobenzoic acid may also be needed"
+    ],
+    "answer": 3,
+    "explain": "Vitamins serve coenzyme roles in metabolism.",
+    "ncert": "Nootan ISC Biotechnology XI, Ch 10, p.187"
+   },
+   {
+    "q": "Amino acids in culture medium:",
+    "options": [
+     "Stimulate cell growth, help establish cell lines and act as a nitrogen source",
+     "Solidify medium",
+     "Act as cryoprotectants only",
+     "Lower pH to 1"
+    ],
+    "answer": 0,
+    "explain": "Amino acids support growth/establishment and supply nitrogen.",
+    "ncert": "Nootan ISC Biotechnology XI, Ch 10, p.187"
+   },
+   {
+    "q": "Organic extracts supplemented to medium include:",
+    "options": [
+     "Only streptomycin",
+     "Only phenol red",
+     "Only agar and sucrose",
+     "Casein protein, coconut milk, yeast/malt extract, orange/tomato juice, potato extract and ground banana; activated charcoal removes toxic substances"
+    ],
+    "answer": 3,
+    "explain": "Complex organic extracts enrich medium; charcoal adsorbs inhibitors.",
+    "ncert": "Nootan ISC Biotechnology XI, Ch 10, p.187"
+   },
+   {
+    "q": "Antibiotics are added to culture medium to:",
+    "options": [
+     "Reduce bacterial contamination, e.g. streptomycin and kanamycin in plant medium",
+     "Lower the temperature",
+     "Replace serum",
+     "Make cells immortal"
+    ],
+    "answer": 0,
+    "explain": "Antibiotics such as streptomycin/kanamycin suppress microbes.",
+    "ncert": "Nootan ISC Biotechnology XI, Ch 10, p.187"
+   },
+   {
+    "q": "Auxins such as IAA, IPA, IBA, NAA, NOA, p-CPA, 2,4-D and 2,4,5-T are mainly used to:",
+    "options": [
+     "Induce only shoot buds",
+     "Facilitate cell division and root differentiation/initiation and callus induction",
+     "Freeze cells",
+     "Measure absorbance"
+    ],
+    "answer": 1,
+    "explain": "Auxins promote division, rooting and callus; IBA/NAA also enhance anthocyanin in carrot, while 2,4-D inhibits alkaloid/shikonin production.",
+    "ncert": "Nootan ISC Biotechnology XI, Ch 10, p.187"
+   },
+   {
+    "q": "Cytokinins such as BAP, 2ip, kinetin and zeatin are used for:",
+    "options": [
+     "Sterilising explants",
+     "Cell division and differentiation, promoting secondary metabolites and inhibiting anthraquinone production in Morinda",
+     "Cryoprotection",
+     "Root initiation only"
+    ],
+    "answer": 1,
+    "explain": "Cytokinins drive division/differentiation and secondary metabolism.",
+    "ncert": "Nootan ISC Biotechnology XI, Ch 10, p.187"
+   },
+   {
+    "q": "Gibberellins (GA3 most commonly used) and ABA in medium:",
+    "options": [
+     "Neither affects growth",
+     "Both only sterilise medium",
+     "GA3 induces plantlet formation from adventive embryos and usually inhibits adventitious root/shoot formation; ABA can stimulate or inhibit callus growth and induces embryogenesis",
+     "GA3 freezes cells; ABA thaws them"
+    ],
+    "answer": 2,
+    "explain": "GA3 promotes plantlet formation; ABA modulates callus and induces embryogenesis.",
+    "ncert": "Nootan ISC Biotechnology XI, Ch 10, p.187"
+   },
+   {
+    "q": "Agar, the commonest solidifying agent, is a polysaccharide obtained from seaweeds such as Gelidium and Gracilaria and:",
+    "options": [
+     "Is not digested by plant enzymes, does not react with medium constituents and stays stable at culture temperature",
+     "Is digested as carbon source",
+     "Melts at 25 degrees C",
+     "Replaces growth regulators"
+    ],
+    "answer": 0,
+    "explain": "Agar gels medium without reacting or being digested; gelatin, phytagel, gelrite and agarose are alternatives.",
+    "ncert": "Nootan ISC Biotechnology XI, Ch 10, p.187"
+   },
+   {
+    "q": "Optimum pH for most plant cultures is 5.0-6.0; specifically:",
+    "options": [
+     "Both pH 2.0",
+     "Both pH 10.0",
+     "MS pH 7.0, White's pH 5.5",
+     "MS medium pH 5.5-5.8, while White's medium has pH 7.0"
+    ],
+    "answer": 3,
+    "explain": "MS is pH 5.5-5.8 and White's medium pH 7.0; pH affects ion uptake.",
+    "ncert": "Nootan ISC Biotechnology XI, Ch 10, p.187"
+   },
+   {
+    "q": "White's medium and MS medium:",
+    "options": [
+     "White's was among the earliest media, for root culture; MS (Murashige and Skoog) is widely used for organogenesis and regeneration",
+     "MS was developed by Gamborg",
+     "White's is for animal cells; MS for fungi",
+     "Both are microbial broths"
+    ],
+    "answer": 0,
+    "explain": "White's: early root-culture medium. MS: Murashige-Skoog, widely used.",
+    "ncert": "Nootan ISC Biotechnology XI, Ch 10, p.189"
+   },
+   {
+    "q": "B5 medium (Gamborg), N6 medium (Chu) and Nitsch's medium are respectively designed for:",
+    "options": [
+     "Animal suspension; fungal culture; root culture",
+     "Only microbial culture",
+     "Cell suspension/callus and protoplast culture; cereal anther culture; anther cultures",
+     "Cryopreservation; thawing; hardening"
+    ],
+    "answer": 2,
+    "explain": "B5-Gamborg, N6-Chu for cereal anthers, Nitsch for anther cultures.",
+    "ncert": "Nootan ISC Biotechnology XI, Ch 10, p.189"
+   },
+   {
+    "q": "Synthetic (defined) microbial medium contains lab-synthesised chemicals, e.g. Czapek Dox for fungi; semi-synthetic/differential medium contains:",
+    "options": [
+     "Only agar and water",
+     "Synthetic chemicals plus natural complex compounds, e.g. nutrient broth, brain-heart infusion broth with beef/yeast extract, peptone or casein",
+     "Only FBS",
+     "Only natural extracts"
+    ],
+    "answer": 1,
+    "explain": "Semi-synthetic media mix defined chemicals with natural complex ingredients.",
+    "ncert": "Nootan ISC Biotechnology XI, Ch 10, p.190"
+   },
+   {
+    "q": "Natural (complex) microbial medium is obtained from:",
+    "options": [
+     "Polystyrene flasks",
+     "Pure lab chemicals only",
+     "Liquid nitrogen",
+     "Natural complex compounds such as soyabean seed extract broth, V8 juice extract, vegetable broth or soil extract broth"
+    ],
+    "answer": 3,
+    "explain": "Natural media use complex natural extracts.",
+    "ncert": "Nootan ISC Biotechnology XI, Ch 10, p.190"
+   },
+   {
+    "q": "LB (Luria-Bertani) broth per litre contains:",
+    "options": [
+     "Agar 15 g only",
+     "Tryptone 10 g, NaCl 10 g, yeast extract 5 g in water to 1 L, pH adjusted to 7.0",
+     "Sucrose 30 g and MS salts",
+     "FBS 5-20%"
+    ],
+    "answer": 1,
+    "explain": "LB: tryptone 10 g, NaCl 10 g, yeast extract 5 g/L, pH 7.0, autoclaved 20 min at 15 psi; agar added makes LB agar.",
+    "ncert": "Nootan ISC Biotechnology XI, Ch 10, p.190"
+   },
+   {
+    "q": "DMEM (Dulbecco's Modified Eagle Medium) is:",
+    "options": [
+     "A widely used animal-cell medium with higher amino acids, vitamins and glucose, often with phenol red, for adherent cells like fibroblasts, epithelial cells, HEK-293 and HeLa",
+     "A fungal synthetic medium",
+     "A cryoprotectant",
+     "A plant root medium"
+    ],
+    "answer": 0,
+    "explain": "DMEM supports rapid growth of many adherent/continuous lines in low- or high-glucose forms.",
+    "ncert": "Nootan ISC Biotechnology XI, Ch 10, p.190"
+   },
+   {
+    "q": "Phenol red in culture medium acts as a:",
+    "options": [
+     "Cryoprotectant",
+     "pH indicator",
+     "Antibiotic",
+     "Growth factor"
+    ],
+    "answer": 1,
+    "explain": "Phenol red changes colour with pH, giving DMEM its pink colour.",
+    "ncert": "Nootan ISC Biotechnology XI, Ch 10, p.190"
+   },
+   {
+    "q": "A yellow colour of phenol-red medium usually indicates:",
+    "options": [
+     "Acidic pH, often from cell metabolism or contamination",
+     "Alkaline pH",
+     "Sterility",
+     "Freezing"
+    ],
+    "answer": 0,
+    "explain": "Phenol red turns yellow at acidic pH.",
+    "ncert": "Nootan ISC Biotechnology XI, Ch 10, p.191"
+   },
+   {
+    "q": "RPMI-1640 (Roswell Park Memorial Institute medium) is specially designed for:",
+    "options": [
+     "Suspension cells, particularly human lymphocytes and other blood/immune cells such as T-cells, B-cells and hybridomas",
+     "Plant anther culture",
+     "Fungal culture",
+     "Adherent fibroblasts only"
+    ],
+    "answer": 0,
+    "explain": "RPMI-1640 suits freely growing immune/suspension cells, unlike adherent-cell DMEM.",
+    "ncert": "Nootan ISC Biotechnology XI, Ch 10, p.191"
+   },
+   {
+    "q": "Which component is commonly added to culture medium to supply growth factors and hormones?",
+    "options": [
+     "Trypsin",
+     "Agar",
+     "Phenol red",
+     "Fetal bovine serum"
+    ],
+    "answer": 3,
+    "explain": "FBS supplies growth factors, hormones, proteins and attachment factors.",
+    "ncert": "Nootan ISC Biotechnology XI, Ch 10, p.191"
+   },
+   {
+    "q": "FBS is added to DMEM/RPMI typically at:",
+    "options": [
+     "100%, replacing medium",
+     "0.001%",
+     "50-98%",
+     "5-20%, as a supplement, not a complete medium by itself"
+    ],
+    "answer": 3,
+    "explain": "FBS from fetal calf blood is used at 5-20% to support growth/survival.",
+    "ncert": "Nootan ISC Biotechnology XI, Ch 10, p.191"
+   },
+   {
+    "q": "Adherent cells in culture:",
+    "options": [
+     "Attach to the surface of the culture vessel",
+     "Grow only in blood",
+     "Do not need medium",
+     "Always float freely"
+    ],
+    "answer": 0,
+    "explain": "Adherent/anchorage-dependent cells attach and spread on a surface.",
+    "ncert": "Nootan ISC Biotechnology XI, Ch 10, p.191"
+   },
+   {
+    "q": "Which cells are typically grown in suspension culture?",
+    "options": [
+     "Blood cells such as lymphocytes",
+     "Neurons only",
+     "Skin fibroblasts",
+     "Liver cells only"
+    ],
+    "answer": 0,
+    "explain": "Blood-derived cells naturally grow floating in suspension.",
+    "ncert": "Nootan ISC Biotechnology XI, Ch 10, p.191"
+   },
+   {
+    "q": "Preparation of culture medium involves:",
+    "options": [
+     "Mixing in open air with tap water",
+     "Freezing at -196 degrees C",
+     "Flame-sterilising the liquid",
+     "Selecting components in ratio under aseptic conditions, adding agar/sugar/supplements, making volume with distilled/double-distilled water and autoclaving at 121 degrees C, 15 psi for 30 min-1 h"
+    ],
+    "answer": 3,
+    "explain": "Medium prep: aseptic mixing, distilled water, autoclave 121 degrees C/15 psi.",
+    "ncert": "Nootan ISC Biotechnology XI, Ch 10, p.191"
+   },
+   {
+    "q": "The correct order of the plant cell-culture process is:",
+    "options": [
+     "Incubation, selection, transfer to field, sterilisation",
+     "Selection of explant, sterilisation, inoculation/transfer, incubation, regeneration, hardening, plantlet transfer",
+     "Regeneration, sterilisation, selection, incubation",
+     "Hardening, selection, freezing, inoculation"
+    ],
+    "answer": 1,
+    "explain": "Process: select, sterilise, inoculate, incubate, regenerate, harden, transfer.",
+    "ncert": "Nootan ISC Biotechnology XI, Ch 10, p.191"
+   },
+   {
+    "q": "Explants cannot be autoclaved or incinerated, so they are surface-sterilised with:",
+    "options": [
+     "Liquid nitrogen",
+     "Sodium hypochlorite, mercuric chloride (HgCl2) or ethanol, then washed 6-7 times in distilled/double-distilled water",
+     "Steam at 121 degrees C",
+     "Hot air at 180 degrees C"
+    ],
+    "answer": 1,
+    "explain": "Surface sterilisation with disinfectants plus repeated washing protects living explants.",
+    "ncert": "Nootan ISC Biotechnology XI, Ch 10, p.191"
+   },
+   {
+    "q": "Inoculation is done in the laminar air flow transfer area, and cultures are incubated at:",
+    "options": [
+     "37 degrees C, 5% CO2",
+     "121 degrees C",
+     "25 degrees C, relative humidity 50-60%, with light/photoperiod as required, until dedifferentiation and re-differentiation form new plants",
+     "-79 degrees C"
+    ],
+    "answer": 2,
+    "explain": "Plant cultures incubate near 25 degrees C, 50-60% RH.",
+    "ncert": "Nootan ISC Biotechnology XI, Ch 10, p.191"
+   },
+   {
+    "q": "Hardening of plantlets means:",
+    "options": [
+     "Slow, gradual acclimatisation to field environmental conditions before transfer to soil/field",
+     "Autoclaving plantlets",
+     "Keeping plantlets permanently in medium",
+     "Freezing plantlets"
+    ],
+    "answer": 0,
+    "explain": "Hardening acclimatises plantlets gradually; fully acclimatised plantlets go to the field.",
+    "ncert": "Nootan ISC Biotechnology XI, Ch 10, p.191"
+   },
+   {
+    "q": "Germplasm is:",
+    "options": [
+     "A sterilising agent",
+     "A single seed",
+     "The sum of all genes in a crop and its related species, represented by collections of strains/species and used as raw material for breeding",
+     "A type of medium"
+    ],
+    "answer": 2,
+    "explain": "Germplasm is the total genetic material available for crop improvement.",
+    "ncert": "Nootan ISC Biotechnology XI, Ch 10, p.192"
+   },
+   {
+    "q": "Germplasm conservation is difficult conventionally because:",
+    "options": [
+     "Seeds never lose viability",
+     "All crops are clonal",
+     "Many crops give recalcitrant/short-lived seeds, clonal seeds lose heterogeneity, and roots/tubers lose viability and need large, expensive cold storage",
+     "Storage is free"
+    ],
+    "answer": 2,
+    "explain": "Recalcitrant seeds, clonal crops and bulky propagules make seed storage inadequate.",
+    "ncert": "Nootan ISC Biotechnology XI, Ch 10, p.192"
+   },
+   {
+    "q": "Approaches to germplasm conservation include freeze preservation, desiccated somatic embryos/artificial seeds, slow growth cultures and:",
+    "options": [
+     "DNA clones or gene clones, supported internationally by IBPGR",
+     "Growing in LB broth",
+     "Flame sterilisation",
+     "Autoclaving seeds"
+    ],
+    "answer": 0,
+    "explain": "IBPGR supports collection, conservation and use of plant genetic resources.",
+    "ncert": "Nootan ISC Biotechnology XI, Ch 10, p.192"
+   },
+   {
+    "q": "Cryopreservation ('kryos' = frost) preserves cells/tissues by:",
+    "options": [
+     "Growing rapidly at 37 degrees C",
+     "Bringing them to zero-metabolism, non-dividing state at very low temperature using cryoprotectants",
+     "Heating to 121 degrees C",
+     "Drying at 160 degrees C"
+    ],
+    "answer": 1,
+    "explain": "Cryopreservation halts metabolism in the frozen state.",
+    "ncert": "Nootan ISC Biotechnology XI, Ch 10, p.192"
+   },
+   {
+    "q": "Cryopreservation temperatures are:",
+    "options": [
+     "All at 4 degrees C",
+     "-20 degrees C for all",
+     "121 degrees C",
+     "Solid CO2 -79 degrees C, low-temperature deep freezer -80 degrees C, vapour-phase nitrogen -150 degrees C, liquid nitrogen -196 degrees C (most commonly used)"
+    ],
+    "answer": 3,
+    "explain": "Liquid nitrogen at -196 degrees C is most commonly used.",
+    "ncert": "Nootan ISC Biotechnology XI, Ch 10, p.192"
+   },
+   {
+    "q": "Cryopreservation of cells is done in:",
+    "options": [
+     "A refrigerator at 4 degrees C",
+     "Liquid nitrogen at about -196 degrees C",
+     "Dry sand",
+     "Boiling water"
+    ],
+    "answer": 1,
+    "explain": "Liquid nitrogen halts metabolism for long-term storage.",
+    "ncert": "Nootan ISC Biotechnology XI, Ch 10, p.192"
+   },
+   {
+    "q": "Assertion (A): DMSO is added before freezing cells. Reason (R): DMSO acts as a cryoprotectant and reduces damaging ice-crystal formation.",
+    "options": [
+     "A is false but R is true",
+     "A and R are true but R does not explain A",
+     "A and R are true and R explains A",
+     "A is true but R is false"
+    ],
+    "answer": 2,
+    "explain": "DMSO, glycerol, mannitol and sorbitol are cryoprotectants; DMSO/glycerol are most used.",
+    "ncert": "Nootan ISC Biotechnology XI, Ch 10, p.192"
+   },
+   {
+    "q": "Precautions in cryopreservation include preventing intracellular ice crystals and noting that:",
+    "options": [
+     "Ice crystals are harmless",
+     "High intracellular solute concentration can damage cells, solutes may leak during freezing, cryoprotectants affect viability and physiological status of material matters",
+     "Cryoprotectants never affect viability",
+     "Any tissue stage works equally"
+    ],
+    "answer": 1,
+    "explain": "Ice injury, solute effects and material status all affect survival.",
+    "ncert": "Nootan ISC Biotechnology XI, Ch 10, p.192"
+   },
+   {
+    "q": "For cryopreservation, meristematic cells and suspension cultures are best selected in:",
+    "options": [
+     "Dead tissue",
+     "Field-grown mature wood",
+     "Stationary phase only",
+     "Late lag phase or log phase, after developing sterile cultures"
+    ],
+    "answer": 3,
+    "explain": "Late lag/log phase cells are most suited for freezing.",
+    "ncert": "Nootan ISC Biotechnology XI, Ch 10, p.193"
+   },
+   {
+    "q": "Cryoprotectants protect during freezing/thawing by:",
+    "options": [
+     "Solidifying medium",
+     "Heating cells",
+     "Sterilising cells",
+     "Reducing freezing point and supercooling point of water, retarding ice-crystal formation; DMSO, glycerol, ethylene/propylene glycol, sucrose, mannose, glucose, proline, acetamide and mannitol are used"
+    ],
+    "answer": 3,
+    "explain": "Cryoprotectants lower freezing/supercooling points and limit ice damage.",
+    "ncert": "Nootan ISC Biotechnology XI, Ch 10, p.193"
+   },
+   {
+    "q": "Slow freezing cools at 0.5-5 degrees C/minute from 0 to -100 degrees C before liquid nitrogen; rapid freezing drops:",
+    "options": [
+     "1 degree C per day",
+     "-30 to -100 degrees C/minute, forming small ice crystals; stepwise freezing combines both and dry freezing uses dehydrated cells",
+     "To 121 degrees C",
+     "Only to 25 degrees C"
+    ],
+    "answer": 1,
+    "explain": "Slow, rapid, stepwise and dry freezing are the chapter's methods.",
+    "ncert": "Nootan ISC Biotechnology XI, Ch 10, p.193"
+   },
+   {
+    "q": "Frozen cells are stored between -70 and -196 degrees C, but above about -130 degrees C:",
+    "options": [
+     "Metabolism is zero at -70 degrees C",
+     "Ice crystals form inside cells and reduce viability, so long-term storage near -150 degrees C in liquid nitrogen is most suitable",
+     "Thawing is unnecessary",
+     "Cells grow faster"
+    ],
+    "answer": 1,
+    "explain": "Storage must stay very cold to avoid intracellular ice.",
+    "ncert": "Nootan ISC Biotechnology XI, Ch 10, p.193"
+   },
+   {
+    "q": "Thawing cryopreserved material is done by:",
+    "options": [
+     "Plunging ampoules into a warm bath at 37-45 degrees C with vigorous swirling, then moving to 5-25 degrees C water to avoid heat damage",
+     "Flame heating",
+     "Slow warming at room temperature for a week",
+     "Autoclaving"
+    ],
+    "answer": 0,
+    "explain": "Rapid thawing at 37-45 degrees C, then cooler water, protects cells.",
+    "ncert": "Nootan ISC Biotechnology XI, Ch 10, p.193"
+   },
+   {
+    "q": "After thawing, germplasm is washed to remove cryoprotectants, recultured in fresh medium, and viability is best judged by:",
+    "options": [
+     "Entry into cell division and regrowth in reculture, leading to plant regeneration with growth promoters",
+     "Colour of medium alone",
+     "Weight of ampoule",
+     "pH of liquid nitrogen"
+    ],
+    "answer": 0,
+    "explain": "Regrowth/division is the best viability indicator.",
+    "ncert": "Nootan ISC Biotechnology XI, Ch 10, p.193"
+   },
+   {
+    "q": "Applications of cryopreservation include preserving germplasm as:",
+    "options": [
+     "Seeds, cells, tissues, explants and callus in inactive state for long periods, regenerating new plants when conditions suit",
+     "Only animal embryos",
+     "Only microbial broth",
+     "Only dead specimens"
+    ],
+    "answer": 0,
+    "explain": "Cryopreserved germplasm can regenerate whole new organisms.",
+    "ncert": "Nootan ISC Biotechnology XI, Ch 10, p.193"
+   },
+   {
+    "q": "Cell sorting is needed because animals/plants contain mixed cell types; uniform cells are isolated by:",
+    "options": [
+     "Agar solidification",
+     "Autoclaving tissue",
+     "Proteolytic enzymes or agents binding/chelating calcium ions involved in cell adhesion, then gentle shaking to single cells",
+     "Freezing tissue"
+    ],
+    "answer": 2,
+    "explain": "Enzymes/Ca2+ chelation break adhesion to release single cells.",
+    "ncert": "Nootan ISC Biotechnology XI, Ch 10, p.188"
+   },
+   {
+    "q": "FACS (fluorescence activated cell sorter) sorts cells labelled with:",
+    "options": [
+     "Antibodies/immunoglobulin proteins coupled to fluorescent dye, using laser detection and charged droplets deflected in an electric field",
+     "Phenol red",
+     "Trypan blue only",
+     "Agar"
+    ],
+    "answer": 0,
+    "explain": "FACS detects fluorescence and deflects charged droplets into collectors.",
+    "ncert": "Nootan ISC Biotechnology XI, Ch 10, p.188"
+   },
+   {
+    "q": "Haemocytometer counting counts cells in a known volume under a microscope; it is accurate but:",
+    "options": [
+     "Only for colonies",
+     "Based on electrical resistance",
+     "Instant and distinguishes viability",
+     "Tedious/time-consuming and cannot distinguish living from dead cells; pectinase/chromic acid may disrupt cells first"
+    ],
+    "answer": 3,
+    "explain": "Direct microscopic counting gives total number, not viability.",
+    "ncert": "Nootan ISC Biotechnology XI, Ch 10, p.188"
+   },
+   {
+    "q": "Electronic particle counters count cells by:",
+    "options": [
+     "Change in electrical resistance as cells pass through a tube connected to microcomputers; rapid but cannot distinguish living/dead cells or clumps",
+     "Absorbance at 400-700 nm",
+     "Colony growth on agar",
+     "Fluorescence of FDA"
+    ],
+    "answer": 0,
+    "explain": "Particle counters sense resistance changes as cells pass.",
+    "ncert": "Nootan ISC Biotechnology XI, Ch 10, p.188"
+   },
+   {
+    "q": "Culture-based counting estimates viable cells because a viable cell can:",
+    "options": [
+     "Multiply and form a colony on agar or turbidity in liquid/broth medium",
+     "Stain blue",
+     "Fluoresce green",
+     "Change pH instantly"
+    ],
+    "answer": 0,
+    "explain": "Colony/turbidity formation indicates viable, multiplying cells.",
+    "ncert": "Nootan ISC Biotechnology XI, Ch 10, p.188"
+   },
+   {
+    "q": "Most Probable Number (MPN) / multiple tube count involves:",
+    "options": [
+     "Measuring resistance",
+     "Diluting sample, transferring known volumes to liquid-medium tubes, incubating, and comparing growth/turbidity tubes with tabulated values",
+     "Laser sorting",
+     "Counting squares on a grid"
+    ],
+    "answer": 1,
+    "explain": "MPN estimates numbers statistically from positive tubes.",
+    "ncert": "Nootan ISC Biotechnology XI, Ch 10, p.189"
+   },
+   {
+    "q": "In the trypan blue exclusion test:",
+    "options": [
+     "Nuclei of healthy cells are seen",
+     "Living cells with intact membranes exclude dye and stay colourless; dead cells with damaged membranes stain blue",
+     "Living cells stain blue; dead stay colourless",
+     "All cells fluoresce green"
+    ],
+    "answer": 1,
+    "explain": "Membrane integrity determines trypan blue exclusion.",
+    "ncert": "Nootan ISC Biotechnology XI, Ch 10, p.188"
+   },
+   {
+    "q": "Evan's blue staining (0.025% w/v) similarly:",
+    "options": [
+     "Stains only living cells green",
+     "Stains dead/damaged cells, not living/viable cells",
+     "Counts colonies",
+     "Sorts cells by charge"
+    ],
+    "answer": 1,
+    "explain": "Evan's blue marks dead/damaged cells.",
+    "ncert": "Nootan ISC Biotechnology XI, Ch 10, p.189"
+   },
+   {
+    "q": "Fluorescein diacetate (FDA) viability testing works because:",
+    "options": [
+     "Esterase in living cells cleaves FDA, accumulating fluorescein that emits green fluorescence under UV light",
+     "FDA stains damaged membranes blue",
+     "FDA changes resistance",
+     "Dead cells cleave FDA"
+    ],
+    "answer": 0,
+    "explain": "FDA green fluorescence indicates viable cells with active esterase.",
+    "ncert": "Nootan ISC Biotechnology XI, Ch 10, p.189"
+   },
+   {
+    "q": "Phase contrast microscopy assesses viability by:",
+    "options": [
+     "Observing presence of healthy nuclei in cultured cells",
+     "Deflecting droplets",
+     "Counting colonies",
+     "Measuring absorbance"
+    ],
+    "answer": 0,
+    "explain": "Healthy nuclei under phase contrast indicate viable cells.",
+    "ncert": "Nootan ISC Biotechnology XI, Ch 10, p.189"
+   }
+  ]
+ }
+}

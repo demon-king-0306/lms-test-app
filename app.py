@@ -39,7 +39,7 @@ def load_chapters():
     return chapters
 
 CHAPTERS = load_chapters()
-SUBJECT_ORDER = ["Physics", "Chemistry", "Biology"]
+SUBJECT_ORDER = ["Physics", "Chemistry", "Biology", "Biotechnology"]
 CHAPTER_ORDER = [k for k in (
     # Physics (NCERT Class XI order; school combo chapter last)
     "phy_units","phy_motion_straight","phy_motion_plane","phy_laws","phy_work",
@@ -413,7 +413,7 @@ async function login(){try{me=await api('/api/login',{method:'POST',body:JSON.st
 async function logout(){await api('/api/logout',{method:'POST',body:'{}'});me=null;showLogin();}
 
 let subjectsData=[], myAttempts=[];
-const subjectIcon={'Physics':'⚛️','Chemistry':'🧪','Biology':'🧬'};
+const subjectIcon={'Physics':'⚛️','Chemistry':'🧪','Biology':'🧬','Biotechnology':'🔬'};
 async function home(){
  const [{subjects},{attempts}]=await Promise.all([api('/api/chapters'),api('/api/my-attempts')]);
  subjectsData=subjects; myAttempts=attempts;
